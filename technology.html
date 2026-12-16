@@ -1,25 +1,43 @@
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>প্রযুক্তি শিক্ষা | Technology - Md Rifat Ahmed</title>
-<meta name="description" content="বাংলায় সহজভাবে প্রযুক্তি শিখুন। কম্পিউটার, ইন্টারনেট, AI, Excel, সফটওয়্যার, সাইবার নিরাপত্তা এবং ওয়েব ডেভেলপমেন্টের ব্যবহারিক গাইড।">
-<meta name="keywords" content="Technology Bangla, Computer Learning, AI Bangla, Cybersecurity, Excel Tutorial, HTML CSS, Web Development, Digital Skills">
+<title>প্রযুক্তি শিক্ষা একাডেমি | Technology Learning Academy - Md Rifat Ahmed</title>
+
+<meta name="description" content="নতুনদের জন্য সম্পূর্ণ বাংলা প্রযুক্তি শিক্ষা। কম্পিউটার, Microsoft Excel, AI, Cyber Security, Software, HTML, CSS ও Web Development শিখুন সহজভাবে।">
+
+<meta name="keywords" content="Technology Learning Bangla, Computer Basics, Excel Tutorial Bangla, AI Learning, Cyber Security, HTML CSS, Web Development, Digital Skills">
+
 <meta name="author" content="Md Rifat Ahmed">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#071d35">
 
 <link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/technology.html">
 
-<meta property="og:type" content="article">
-<meta property="og:title" content="প্রযুক্তি শিক্ষা | Technology - Md Rifat Ahmed">
-<meta property="og:description" content="কম্পিউটার, AI, Excel, ইন্টারনেট ও আধুনিক প্রযুক্তি সম্পর্কে সহজ বাংলা ও ইংরেজি শিক্ষা।">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Technology Learning Academy | Md Rifat Ahmed">
+<meta property="og:description" content="প্রযুক্তি শিখুন সহজ বাংলায়। কম্পিউটার, Excel, AI, Cyber Security ও Web Development-এর ব্যবহারিক গাইড।">
 <meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/technology.html">
 <meta property="og:site_name" content="Md Rifat Ahmed – Personal & Online Business">
 
 <style>
+:root {
+    --navy: #071d35;
+    --navy-light: #102a43;
+    --blue: #1769aa;
+    --blue-light: #2196c8;
+    --gold: #f0c040;
+    --white: #ffffff;
+    --background: #f3f6fa;
+    --text: #263445;
+    --muted: #65758b;
+    --border: #e3eaf2;
+    --shadow: 0 8px 28px rgba(7,29,53,.07);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -28,130 +46,252 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 85px;
+    scroll-padding-top: 100px;
 }
 
 body {
     font-family: Arial, "Noto Sans Bengali", sans-serif;
-    background: #f3f6fa;
-    color: #263445;
+    background: var(--background);
+    color: var(--text);
     line-height: 1.85;
 }
 
 a {
-    transition: 0.2s ease;
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--navy);
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: #041426;
+    color: #dbe8f5;
+    padding: 8px 15px;
+    font-size: 12px;
+    text-align: center;
+    letter-spacing: .2px;
 }
 
 /* HEADER */
 
-header {
-    background: linear-gradient(135deg, #071d35, #1769aa, #2196c8);
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(125deg, #071d35 5%, #103d67 52%, #1769aa 100%);
     color: white;
+    padding: 78px 20px 82px;
     text-align: center;
-    padding: 65px 18px;
 }
 
-.header-tag {
+.hero:before,
+.hero:after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255,255,255,.045);
+    pointer-events: none;
+}
+
+.hero:before {
+    width: 330px;
+    height: 330px;
+    top: -170px;
+    right: -60px;
+}
+
+.hero:after {
+    width: 250px;
+    height: 250px;
+    bottom: -150px;
+    left: -60px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero-label {
     display: inline-block;
-    background: rgba(255,255,255,0.13);
-    border: 1px solid rgba(255,255,255,0.3);
-    padding: 6px 17px;
+    border: 1px solid rgba(255,255,255,.35);
+    background: rgba(255,255,255,.10);
+    color: #ffe18a;
+    padding: 7px 18px;
     border-radius: 30px;
-    margin-bottom: 17px;
     font-size: 13px;
-    letter-spacing: 0.4px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
-header h1 {
-    font-size: 36px;
-    margin-bottom: 12px;
-    line-height: 1.4;
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.35;
+    margin-bottom: 16px;
+    font-weight: 800;
 }
 
-header p {
-    color: #e7f4ff;
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    max-width: 760px;
+    margin: auto;
+    color: #e2edf8;
     font-size: 16px;
-    margin-top: 5px;
+}
+
+.hero-description-en {
+    color: #c6d9eb;
+    margin-top: 9px;
+    font-size: 14px;
+}
+
+.hero-buttons {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .25s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-gold:hover {
+    background: #ffdb70;
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255,255,255,.65);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
 }
 
 /* NAVIGATION */
 
-nav {
-    background: #102a43;
-    text-align: center;
-    padding: 13px 10px;
+.main-nav {
+    background: var(--navy-light);
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 5px 8px;
-    font-size: 14px;
+.nav-inner {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: #eaf3fc;
+    padding: 14px 10px;
+    font-size: 13px;
     display: inline-block;
-    padding: 4px 0;
+    transition: .2s;
 }
 
-nav a:hover {
-    color: #f0c040;
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--gold);
+    background: rgba(255,255,255,.055);
 }
 
-/* MAIN CONTAINER */
+/* PAGE LAYOUT */
 
 .container {
-    max-width: 1100px;
-    margin: 32px auto;
-    padding: 0 18px;
+    max-width: 1160px;
+    margin: 35px auto;
+    padding: 0 20px;
 }
 
 .breadcrumb {
-    font-size: 14px;
-    margin-bottom: 22px;
-    color: #64748b;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 24px;
 }
 
 .breadcrumb a {
-    color: #1769aa;
-    text-decoration: none;
+    font-weight: bold;
 }
 
-/* CONTENT SECTIONS */
+/* SECTION */
 
 .section {
-    background: white;
-    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 32px;
     margin-bottom: 25px;
-    border-radius: 14px;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.045);
-    border: 1px solid #e9eef4;
+    box-shadow: var(--shadow);
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading .eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
 }
 
 .section h2 {
-    color: #1769aa;
-    font-size: 23px;
-    margin-bottom: 17px;
-    border-bottom: 2px solid #e6eff8;
-    padding-bottom: 11px;
+    color: var(--navy-light);
+    font-size: 25px;
     line-height: 1.5;
+    margin-bottom: 14px;
 }
 
 .section h3 {
-    color: #102a43;
+    color: var(--navy-light);
     font-size: 18px;
-    margin: 20px 0 9px;
+    margin: 21px 0 10px;
 }
 
 .section p {
-    margin-bottom: 13px;
+    margin-bottom: 14px;
 }
 
 .section ul,
 .section ol {
-    padding-left: 25px;
-    margin: 13px 0;
+    padding-left: 24px;
+    margin: 12px 0 18px;
 }
 
 .section li {
@@ -159,52 +299,148 @@ nav a:hover {
 }
 
 .section a {
-    color: #1769aa;
-    text-decoration: none;
     font-weight: 600;
 }
 
-.section a:hover {
-    text-decoration: underline;
-}
-
-/* ENGLISH TEXT */
-
 .english {
     color: #526477;
-    background: #f5f8fc;
-    padding: 15px 17px;
-    border-left: 4px solid #2196c8;
+    background: #f4f8fc;
+    border-left: 4px solid var(--blue-light);
+    padding: 15px 18px;
     border-radius: 7px;
-    margin: 14px 0 17px;
+    margin: 16px 0;
+    font-size: 14px;
 }
 
-/* TOPIC CARDS */
+/* INTRODUCTION */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.intro-highlight {
+    background: linear-gradient(140deg, #eff7ff, #f9fbff);
+    border: 1px solid #dceafa;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.intro-highlight h3 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+.intro-highlight ul {
+    margin-bottom: 0;
+}
+
+/* QUICK STATS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.stat-card {
+    background: #f5f9fd;
+    border: 1px solid #e1ebf5;
+    border-radius: 11px;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.stat-card strong {
+    display: block;
+    color: var(--blue);
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+
+.stat-card span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* TABLE OF CONTENTS */
+
+.toc {
+    background: linear-gradient(145deg, #ffffff, #f5f9fd);
+}
+
+.toc-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 25px;
+    list-style: none;
+    padding: 0 !important;
+}
+
+.toc-list li {
+    margin: 0;
+}
+
+.toc-list a {
+    display: block;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 13px;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.toc-list a:hover {
+    border-color: var(--blue-light);
+    background: #eff7ff;
+    transform: translateX(3px);
+}
+
+/* TOPIC GRID */
 
 .topic-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
-    gap: 17px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
     margin-top: 20px;
 }
 
 .topic-card {
-    background: #f5f9fd;
-    padding: 21px;
-    border-radius: 11px;
-    border: 1px solid #e1ebf5;
-    transition: transform 0.2s, box-shadow 0.2s;
+    background: #f8fbfe;
+    border: 1px solid #e2ebf4;
+    border-radius: 12px;
+    padding: 22px;
+    transition: .25s;
+    height: 100%;
 }
 
 .topic-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 7px 18px rgba(23,105,170,0.10);
+    transform: translateY(-5px);
+    border-color: #b9d8f1;
+    box-shadow: 0 10px 25px rgba(23,105,170,.10);
+}
+
+.topic-icon {
+    width: 43px;
+    height: 43px;
+    background: #e6f2ff;
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 21px;
+    margin-bottom: 14px;
 }
 
 .topic-card h3 {
-    color: #1769aa;
-    margin-top: 0;
-    margin-bottom: 9px;
+    color: var(--blue);
+    margin: 0 0 9px;
+    font-size: 17px;
 }
 
 .topic-card p {
@@ -212,63 +448,90 @@ nav a:hover {
     margin-bottom: 9px;
 }
 
-/* TABLE OF CONTENTS */
-
-.toc {
-    background: #ffffff;
-    border: 1px solid #dce7f1;
+.topic-card .english {
+    padding: 10px;
+    margin: 10px 0 0;
+    font-size: 12px;
 }
 
-.toc h2 {
-    color: #102a43;
+/* LEARNING STEPS */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
 }
 
-.toc ol {
-    columns: 2;
-    column-gap: 40px;
-    padding-left: 25px;
+.step-card {
+    display: flex;
+    gap: 14px;
+    background: #f6f9fd;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
 }
 
-.toc li {
-    break-inside: avoid;
-    margin-bottom: 9px;
+.step-number {
+    min-width: 36px;
+    height: 36px;
+    background: var(--blue);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
 }
 
-.toc a {
-    color: #1769aa;
-    text-decoration: none;
-    font-weight: 500;
+.step-card h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
 }
 
-.toc a:hover {
-    color: #0b3d68;
-    text-decoration: underline;
+.step-card p {
+    margin: 0;
+    font-size: 14px;
 }
 
 /* NOTICE */
 
 .notice {
-    background: #fff8e7;
-    border-left: 4px solid #e5a900;
-    padding: 18px;
+    background: #fff8e8;
+    border-left: 4px solid #e2a900;
     border-radius: 8px;
+    padding: 19px;
+    margin: 20px 0;
+    color: #594819;
+}
+
+.info-box {
+    background: #edf7ff;
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 18px;
     margin: 18px 0;
 }
 
-/* CODE EXAMPLES */
+/* CODE */
+
+.code-title {
+    color: var(--blue);
+    font-weight: bold;
+    margin: 17px 0 8px;
+}
 
 .code-example {
-    background: #102a43;
-    color: #e7f4ff;
-    padding: 20px;
+    background: #091c30;
+    color: #e6f2ff;
+    padding: 21px;
     border-radius: 10px;
     overflow-x: auto;
-    margin: 15px 0;
+    margin: 12px 0 19px;
     font-family: Consolas, monospace;
-    font-size: 14px;
+    font-size: 13px;
+    line-height: 1.85;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
-    line-height: 1.8;
 }
 
 /* TABLE */
@@ -276,48 +539,98 @@ nav a:hover {
 .table-wrap {
     overflow-x: auto;
     margin: 18px 0;
-    border-radius: 8px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
 }
 
 table {
     width: 100%;
     min-width: 480px;
     border-collapse: collapse;
-    text-align: center;
     background: white;
+    text-align: center;
 }
 
 th {
-    background: #1769aa;
+    background: var(--navy-light);
     color: white;
 }
 
 th, td {
-    padding: 12px;
-    border: 1px solid #dce5ed;
+    padding: 13px;
+    border: 1px solid var(--border);
 }
 
 tbody tr:nth-child(even) {
-    background: #f5f9fd;
+    background: #f4f8fc;
 }
 
-/* LEARNING PLAN */
+/* RESOURCE LINKS */
 
-.plan-number {
-    display: inline-block;
-    background: #1769aa;
-    color: white;
-    padding: 4px 12px;
-    border-radius: 20px;
+.resource-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+    margin-top: 20px;
+}
+
+.resource-item {
+    display: block;
+    padding: 17px;
+    background: #f5f9fd;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: .2s;
+}
+
+.resource-item:hover {
+    background: #edf6ff;
+    border-color: #b8d7f0;
+    transform: translateY(-2px);
+}
+
+.resource-item strong {
+    display: block;
+    color: var(--blue);
+    margin-bottom: 4px;
+}
+
+.resource-item span {
+    display: block;
+    color: var(--muted);
     font-size: 13px;
+    font-weight: normal;
+}
+
+/* PLAN */
+
+.plan-card {
+    background: #f5f9fd;
+    border: 1px solid var(--border);
+    padding: 21px;
+    border-radius: 11px;
+}
+
+.plan-label {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 30px;
+    font-size: 12px;
     margin-bottom: 10px;
+}
+
+.plan-card h3 {
+    margin: 0 0 9px;
+    color: var(--navy-light);
 }
 
 /* FAQ */
 
 .faq-item {
-    padding: 17px 0;
-    border-bottom: 1px solid #e5edf5;
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
 }
 
 .faq-item:last-child {
@@ -325,106 +638,118 @@ tbody tr:nth-child(even) {
 }
 
 .faq-item h3 {
-    margin-top: 0;
-    color: #1769aa;
+    margin: 0 0 8px;
+    color: var(--blue);
+    font-size: 17px;
 }
 
 .faq-item p {
-    margin-bottom: 0;
+    margin: 0;
 }
 
 /* AUTHOR */
 
 .author-box {
-    background: #f5f9fd;
-    border: 1px solid #e1ebf5;
-    border-radius: 12px;
-    padding: 23px;
+    background: linear-gradient(130deg, #edf6ff, #ffffff);
+    border: 1px solid #d9e9f8;
+    border-radius: 14px;
+    padding: 27px;
     margin-bottom: 25px;
 }
 
-.author-box h3 {
-    color: #1769aa;
-    margin-bottom: 9px;
-}
-
-.author-box a {
-    color: #1769aa;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-/* CALL TO ACTION */
-
-.cta {
-    background: linear-gradient(135deg, #102a43, #1769aa);
-    color: white;
-    text-align: center;
-    padding: 40px 22px;
-    border-radius: 14px;
-    margin-bottom: 28px;
-}
-
-.cta h2 {
+.author-box h2 {
+    color: var(--navy-light);
+    font-size: 22px;
     margin-bottom: 12px;
-    font-size: 26px;
 }
 
-.cta p {
-    color: #e7f4ff;
+.author-name {
+    color: var(--blue);
+    font-size: 19px;
+    font-weight: bold;
     margin-bottom: 8px;
 }
 
-.cta a {
-    display: inline-block;
-    background: #f0c040;
-    color: #102a43;
-    padding: 11px 24px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 12px 5px 0;
+/* CTA */
+
+.cta {
+    background: linear-gradient(130deg, #071d35, #124f83, #1769aa);
+    color: white;
+    padding: 48px 24px;
+    text-align: center;
+    border-radius: 16px;
+    margin-bottom: 30px;
 }
 
-.cta a:hover {
-    background: #ffda69;
-    transform: translateY(-2px);
+.cta h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    color: #e0edf9;
+    margin-bottom: 8px;
+}
+
+.cta .btn {
+    margin: 13px 5px 0;
 }
 
 /* FOOTER */
 
 footer {
-    background: #071d35;
-    color: white;
+    background: #06182b;
+    color: #dce8f4;
+    padding: 45px 20px 22px;
     text-align: center;
-    padding: 34px 15px;
-    margin-top: 38px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-brand {
+    font-size: 21px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.footer-tagline {
+    color: #b8cce0;
+    font-size: 13px;
+    margin-bottom: 22px;
 }
 
 .footer-links {
-    margin-bottom: 17px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 17px;
+    margin: 22px 0;
 }
 
 .footer-links a {
-    color: #e7f4ff;
-    text-decoration: none;
-    margin: 5px 9px;
-    display: inline-block;
-    font-size: 14px;
+    color: #dce8f4;
+    font-size: 13px;
 }
 
 .footer-links a:hover {
-    color: #f0c040;
+    color: var(--gold);
 }
 
-footer p {
-    margin: 8px 0;
+.footer-email {
+    margin: 18px 0;
+    color: #dce8f4;
 }
 
 .copyright {
-    color: #b9c9d9;
-    font-size: 14px;
-    margin-top: 15px;
+    border-top: 1px solid rgba(255,255,255,.13);
+    padding-top: 18px;
+    color: #aebfd0;
+    font-size: 12px;
+    margin-top: 22px;
 }
 
 /* BACK TO TOP */
@@ -433,76 +758,105 @@ footer p {
     position: fixed;
     right: 20px;
     bottom: 20px;
-    width: 44px;
-    height: 44px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--blue);
+    color: white;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #1769aa;
-    color: white;
-    text-decoration: none;
-    border-radius: 50%;
-    font-size: 22px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+    font-size: 23px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
     z-index: 999;
 }
 
 .back-to-top:hover {
-    background: #102a43;
+    background: var(--navy);
+    color: white;
 }
 
-/* MOBILE RESPONSIVE */
+/* RESPONSIVE */
 
-@media (max-width: 650px) {
-    header {
-        padding: 43px 15px;
+@media(max-width: 850px) {
+    .topic-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    header h1 {
-        font-size: 27px;
+    .intro-grid {
+        grid-template-columns: 1fr;
     }
 
-    header p {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .topbar {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 55px 16px;
+    }
+
+    .hero-description {
         font-size: 14px;
     }
 
+    .main-nav {
+        position: relative;
+    }
+
+    .nav-inner {
+        padding: 6px;
+    }
+
+    .main-nav a {
+        padding: 7px 8px;
+        font-size: 12px;
+    }
+
     .container {
-        margin: 22px auto;
         padding: 0 12px;
+        margin: 23px auto;
     }
 
     .section {
-        padding: 20px;
-        margin-bottom: 19px;
+        padding: 21px 17px;
+        margin-bottom: 18px;
     }
 
     .section h2 {
-        font-size: 20px;
+        font-size: 21px;
     }
 
     .section h3 {
         font-size: 17px;
     }
 
-    nav {
-        padding: 9px 5px;
-    }
-
-    nav a {
-        margin: 4px 6px;
-        font-size: 12px;
-    }
-
-    .toc ol {
-        columns: 1;
-    }
-
-    .topic-grid {
+    .topic-grid,
+    .steps,
+    .resource-list,
+    .toc-list {
         grid-template-columns: 1fr;
     }
 
+    .stats-grid {
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 14px 7px;
+    }
+
+    .stat-card strong {
+        font-size: 17px;
+    }
+
     .cta {
-        padding: 30px 16px;
+        padding: 34px 17px;
     }
 
     .cta h2 {
@@ -515,8 +869,10 @@ footer p {
     }
 
     .back-to-top {
-        right: 13px;
-        bottom: 13px;
+        right: 12px;
+        bottom: 12px;
+        width: 40px;
+        height: 40px;
     }
 }
 </style>
@@ -524,375 +880,680 @@ footer p {
 
 <body>
 
-<header>
-    <span class="header-tag">Technology Learning Center</span>
-    <h1>প্রযুক্তি | Technology</h1>
-    <p>শিখুন, জানুন, দক্ষতা বাড়ান, আয় করুন।</p>
-    <p>Learn, Explore, Improve Your Skills, and Grow.</p>
+<div class="topbar">
+    Md Rifat Ahmed | Personal & Online Business | Technology Learning Academy
+</div>
+
+<header class="hero" id="top">
+    <div class="hero-content">
+        <span class="hero-label">TECHNOLOGY LEARNING ACADEMY</span>
+
+        <h1>প্রযুক্তি শিক্ষা <span>| Technology</span></h1>
+
+        <p class="hero-description">
+            প্রযুক্তি সম্পর্কে জানুন, প্রয়োজনীয় ডিজিটাল দক্ষতা অর্জন করুন এবং বাস্তব জীবনে সঠিকভাবে প্রযুক্তি ব্যবহার করতে শিখুন।
+        </p>
+
+        <p class="hero-description-en">
+            Learn Technology • Develop Digital Skills • Practice • Grow
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#contents" class="btn btn-gold">শেখা শুরু করুন</a>
+            <a href="#practice" class="btn btn-outline">Practical Projects</a>
+        </div>
+    </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About Me</a>
-    <a href="services.html">Services</a>
-    <a href="online-income.html">Online Income</a>
-    <a href="freelancing.html">Freelancing</a>
-    <a href="digital-marketing.html">Digital Marketing</a>
-    <a href="technology.html">Technology</a>
-    <a href="website-creation.html">Website Creation</a>
-    <a href="education.html">Education</a>
-    <a href="contact.html">Contact</a>
+<nav class="main-nav">
+    <div class="nav-inner">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="online-income.html">Online Income</a>
+        <a href="freelancing.html">Freelancing</a>
+        <a href="digital-marketing.html">Digital Marketing</a>
+        <a href="technology.html" class="active">Technology</a>
+        <a href="website-creation.html">Website Creation</a>
+        <a href="education.html">Education</a>
+        <a href="contact.html">Contact</a>
+    </div>
 </nav>
 
 <main class="container">
 
 <div class="breadcrumb">
-    <a href="index.html">Home</a> / Technology
+    <a href="index.html">Home</a> / Technology Learning Academy
 </div>
+
+<!-- INTRODUCTION -->
 
 <section class="section">
-<h2>স্বাগতম প্রযুক্তি শিক্ষার জগতে | Welcome to Technology Learning</h2>
+    <div class="intro-grid">
+        <div>
+            <div class="section-heading">
+                <span class="eyebrow">WELCOME TO OUR LEARNING CENTER</span>
+                <h2>প্রযুক্তি শিক্ষার নতুন যাত্রায় আপনাকে স্বাগতম</h2>
+            </div>
 
-<p>
-প্রযুক্তি আমাদের দৈনন্দিন জীবন, শিক্ষা, ব্যবসা ও কাজের ধরনকে পরিবর্তন করছে। এই পেজে নতুনদের জন্য কম্পিউটার, ইন্টারনেট, AI, Excel, সফটওয়্যার, সাইবার নিরাপত্তা এবং ওয়েব ডেভেলপমেন্ট সম্পর্কে সহজ ভাষায় ধারণা ও ব্যবহারিক অনুশীলন তুলে ধরা হয়েছে।
-</p>
+            <p>
+                বর্তমান বিশ্বে প্রযুক্তি শিক্ষা একটি গুরুত্বপূর্ণ দক্ষতা। শিক্ষা, যোগাযোগ, ব্যবসা, অফিসের কাজ এবং দৈনন্দিন জীবনের প্রায় প্রতিটি ক্ষেত্রেই প্রযুক্তির ব্যবহার বাড়ছে।
+            </p>
 
-<p class="english">
-Technology is changing our daily lives, education, business, and work. This page introduces beginners to computers, the internet, AI, Excel, software, cybersecurity, and web development through simple explanations and practical exercises.
-</p>
+            <p>
+                এই পেজে নতুনদের জন্য কম্পিউটার, ইন্টারনেট, Microsoft Excel, সফটওয়্যার, Artificial Intelligence, Cyber Security এবং Web Development সম্পর্কে সহজ বাংলা ভাষায় ধারণা, উদাহরণ ও অনুশীলনের নির্দেশনা দেওয়া হয়েছে।
+            </p>
+
+            <p class="english">
+                Technology is an essential part of modern life. This learning center introduces beginners to computers, the internet, Excel, software, AI, cybersecurity, and web development through simple explanations and practical examples.
+            </p>
+        </div>
+
+        <div class="intro-highlight">
+            <h3>এই একাডেমিতে যা পাবেন</h3>
+            <ul>
+                <li>সহজ বাংলা ভাষায় প্রযুক্তি শিক্ষা</li>
+                <li>প্রাথমিক থেকে ব্যবহারিক নির্দেশনা</li>
+                <li>কম্পিউটার ও ডিজিটাল দক্ষতা</li>
+                <li>বাস্তব অনুশীলনের উদাহরণ</li>
+                <li>নিরাপদ প্রযুক্তি ব্যবহারের পরামর্শ</li>
+                <li>বিনামূল্যের শিক্ষামূলক রিসোর্স</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <strong>Computer</strong>
+            <span>কম্পিউটার শিক্ষা</span>
+        </div>
+        <div class="stat-card">
+            <strong>Digital Skills</strong>
+            <span>ডিজিটাল দক্ষতা</span>
+        </div>
+        <div class="stat-card">
+            <strong>AI & Tech</strong>
+            <span>আধুনিক প্রযুক্তি</span>
+        </div>
+        <div class="stat-card">
+            <strong>Practical</strong>
+            <span>ব্যবহারিক অনুশীলন</span>
+        </div>
+    </div>
 </section>
+
+<!-- TABLE OF CONTENTS -->
 
 <section class="section toc" id="contents">
-<h2>এই পেজে যা শিখবেন | Table of Contents</h2>
-<ol>
-<li><a href="#technology">প্রযুক্তি কী?</a></li>
-<li><a href="#importance">প্রযুক্তির গুরুত্ব</a></li>
-<li><a href="#areas">প্রযুক্তির প্রধান ক্ষেত্র</a></li>
-<li><a href="#computer">কম্পিউটার শেখা</a></li>
-<li><a href="#excel">Excel অনুশীলন</a></li>
-<li><a href="#software">সফটওয়্যার ও টুলস</a></li>
-<li><a href="#ai">কৃত্রিম বুদ্ধিমত্তা</a></li>
-<li><a href="#security">সাইবার নিরাপত্তা</a></li>
-<li><a href="#web">ওয়েব ডেভেলপমেন্ট</a></li>
-<li><a href="#practice">নিজে হাতে অনুশীলন</a></li>
-<li><a href="#resources">বিনামূল্যের শেখার উৎস</a></li>
-<li><a href="#mistakes">সাধারণ ভুল</a></li>
-<li><a href="#plan">৩০ দিনের পরিকল্পনা</a></li>
-<li><a href="#faq">সাধারণ প্রশ্ন</a></li>
-<li><a href="#mission">আমাদের শিক্ষামূলক লক্ষ্য</a></li>
-</ol>
+    <div class="section-heading">
+        <span class="eyebrow">LEARNING DIRECTORY</span>
+        <h2>প্রযুক্তি শিক্ষার বিষয়সূচি | Learning Contents</h2>
+        <p>আপনার প্রয়োজন অনুযায়ী যেকোনো অধ্যায় নির্বাচন করে শেখা শুরু করুন।</p>
+    </div>
+
+    <ul class="toc-list">
+        <li><a href="#technology">০১. প্রযুক্তি কী?</a></li>
+        <li><a href="#importance">০২. প্রযুক্তির গুরুত্ব</a></li>
+        <li><a href="#areas">০৩. প্রযুক্তির প্রধান ক্ষেত্র</a></li>
+        <li><a href="#computer">০৪. Computer Basics</a></li>
+        <li><a href="#excel">০৫. Microsoft Excel</a></li>
+        <li><a href="#software">০৬. Software & Digital Tools</a></li>
+        <li><a href="#ai">০৭. Artificial Intelligence</a></li>
+        <li><a href="#security">০৮. Cyber Security</a></li>
+        <li><a href="#web">০৯. Web Development</a></li>
+        <li><a href="#practice">১০. Practical Projects</a></li>
+        <li><a href="#resources">১১. Learning Resources</a></li>
+        <li><a href="#mistakes">১২. সাধারণ ভুল</a></li>
+        <li><a href="#plan">১৩. ৩০ দিনের পরিকল্পনা</a></li>
+        <li><a href="#faq">১৪. সাধারণ প্রশ্ন</a></li>
+        <li><a href="#mission">১৫. আমাদের লক্ষ্য</a></li>
+    </ul>
 </section>
+
+<!-- TECHNOLOGY -->
 
 <section class="section" id="technology">
-<h2>১. প্রযুক্তি কী? | What Is Technology?</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 01</span>
+        <h2>প্রযুক্তি কী? | What Is Technology?</h2>
+    </div>
 
-<p>
-প্রযুক্তি হলো মানুষের জীবনকে সহজ, উন্নত ও কার্যকর করার জন্য বৈজ্ঞানিক জ্ঞান, যন্ত্রপাতি, সফটওয়্যার এবং বিভিন্ন পদ্ধতির ব্যবহার। বর্তমানে কম্পিউটার, স্মার্টফোন, ইন্টারনেট, কৃত্রিম বুদ্ধিমত্তা (AI) এবং ডিজিটাল প্রযুক্তি আমাদের দৈনন্দিন জীবনের গুরুত্বপূর্ণ অংশ।
-</p>
+    <p>
+        প্রযুক্তি হলো মানুষের জীবনকে সহজ, উন্নত ও কার্যকর করার জন্য বৈজ্ঞানিক জ্ঞান, যন্ত্রপাতি, সফটওয়্যার এবং বিভিন্ন পদ্ধতির ব্যবহার।
+    </p>
 
-<p class="english">
-Technology is the use of scientific knowledge, tools, software, and methods to make human life easier, better, and more efficient. Computers, smartphones, the internet, artificial intelligence (AI), and digital technologies are important parts of everyday life.
-</p>
+    <p>
+        কম্পিউটার, স্মার্টফোন, ইন্টারনেট, কৃত্রিম বুদ্ধিমত্তা, রোবট, ডিজিটাল যোগাযোগ এবং ক্লাউড সেবা আধুনিক প্রযুক্তির গুরুত্বপূর্ণ উদাহরণ।
+    </p>
+
+    <div class="info-box">
+        <strong>সহজ উদাহরণ:</strong>
+        আগে কোনো তথ্য সংগ্রহ করতে অনেক সময় লাগত। এখন ইন্টারনেট ব্যবহার করে কয়েক মুহূর্তের মধ্যে বিভিন্ন তথ্য খুঁজে পাওয়া যায়। এটি প্রযুক্তির একটি বাস্তব ব্যবহার।
+    </div>
+
+    <p class="english">
+        Technology is the use of scientific knowledge, tools, software, and methods to make human life easier and more efficient. Computers, smartphones, the internet, AI, robotics, and cloud services are examples of modern technology.
+    </p>
 </section>
+
+<!-- IMPORTANCE -->
 
 <section class="section" id="importance">
-<h2>২. আধুনিক প্রযুক্তি কেন গুরুত্বপূর্ণ? | Why Is Modern Technology Important?</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 02</span>
+        <h2>আধুনিক প্রযুক্তির গুরুত্ব | Importance of Technology</h2>
+    </div>
 
-<p>
-আধুনিক প্রযুক্তি শিক্ষা, যোগাযোগ, ব্যবসা, চিকিৎসা, গবেষণা এবং দৈনন্দিন কাজকে আরও সহজ ও দ্রুত করেছে। প্রযুক্তির সঠিক ব্যবহার আমাদের সময় বাঁচাতে, নতুন দক্ষতা অর্জন করতে এবং বিভিন্ন সমস্যার সমাধান খুঁজতে সাহায্য করে।
-</p>
+    <p>
+        প্রযুক্তি আমাদের কাজের গতি বাড়ায়, তথ্য সহজে খুঁজে পেতে সাহায্য করে এবং নতুন দক্ষতা অর্জনের সুযোগ তৈরি করে।
+    </p>
 
-<ul>
-<li>দ্রুত যোগাযোগ ও তথ্য আদান-প্রদান।</li>
-<li>অনলাইন শিক্ষা ও দক্ষতা উন্নয়ন।</li>
-<li>ব্যবসা ও হিসাব-নিকাশ পরিচালনা।</li>
-<li>গবেষণা ও নতুন উদ্ভাবনে সহায়তা।</li>
-<li>দৈনন্দিন কাজ সহজ ও সময় সাশ্রয়ী করা।</li>
-</ul>
+    <div class="topic-grid">
+        <div class="topic-card">
+            <div class="topic-icon">01</div>
+            <h3>শিক্ষা ও জ্ঞান</h3>
+            <p>অনলাইন কোর্স, ডিজিটাল বই ও ভিডিওর মাধ্যমে নতুন বিষয় শেখা যায়।</p>
+        </div>
 
-<p class="english">
-Modern technology has made education, communication, business, healthcare, research, and everyday activities easier and faster. Proper use of technology helps us save time, develop new skills, and solve problems.
-</p>
+        <div class="topic-card">
+            <div class="topic-icon">02</div>
+            <h3>যোগাযোগ</h3>
+            <p>ইমেইল, মেসেজ ও ভিডিও কলের মাধ্যমে দ্রুত যোগাযোগ করা যায়।</p>
+        </div>
+
+        <div class="topic-card">
+            <div class="topic-icon">03</div>
+            <h3>ব্যবসা ও হিসাব</h3>
+            <p>ডিজিটাল টুলস ব্যবহার করে পণ্য, বিক্রয় ও হিসাব পরিচালনা করা যায়।</p>
+        </div>
+
+        <div class="topic-card">
+            <div class="topic-icon">04</div>
+            <h3>গবেষণা</h3>
+            <p>তথ্য সংগ্রহ, বিশ্লেষণ ও নতুন ধারণা তৈরিতে প্রযুক্তি সহায়তা করে।</p>
+        </div>
+
+        <div class="topic-card">
+            <div class="topic-icon">05</div>
+            <h3>দক্ষতা উন্নয়ন</h3>
+            <p>কম্পিউটার, ডিজাইন, প্রোগ্রামিং ও ডিজিটাল কাজ শেখা সম্ভব।</p>
+        </div>
+
+        <div class="topic-card">
+            <div class="topic-icon">06</div>
+            <h3>সময় সাশ্রয়</h3>
+            <p>অনেক পুনরাবৃত্তিমূলক কাজ সফটওয়্যার ও ডিজিটাল ব্যবস্থায় সহজ হয়।</p>
+        </div>
+    </div>
 </section>
+
+<!-- AREAS -->
 
 <section class="section" id="areas">
-<h2>৩. প্রযুক্তির প্রধান ক্ষেত্র | Main Areas of Technology</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 03</span>
+        <h2>প্রযুক্তির প্রধান ক্ষেত্র | Main Areas of Technology</h2>
+    </div>
 
-<div class="topic-grid">
+    <div class="topic-grid">
+        <div class="topic-card">
+            <div class="topic-icon">💻</div>
+            <h3>কম্পিউটার প্রযুক্তি</h3>
+            <p>তথ্য সংরক্ষণ, হিসাব-নিকাশ, লেখালেখি, ডিজাইন ও অফিসের কাজের জন্য কম্পিউটার ব্যবহৃত হয়।</p>
+            <p class="english">Computer technology supports data storage, calculations, writing, design, and office work.</p>
+        </div>
 
-<div class="topic-card">
-<h3>ক. কম্পিউটার প্রযুক্তি</h3>
-<p>কম্পিউটার ব্যবহার করে তথ্য সংরক্ষণ, হিসাব-নিকাশ, লেখালেখি, ডিজাইন, গবেষণা এবং অফিসের বিভিন্ন কাজ করা যায়।</p>
-<p class="english"><strong>Computer Technology:</strong> Computers are used for storing information, calculations, writing, designing, research, and office tasks.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">🌐</div>
+            <h3>ইন্টারনেট প্রযুক্তি</h3>
+            <p>তথ্য অনুসন্ধান, অনলাইন শিক্ষা, যোগাযোগ ও ডিজিটাল সেবা ব্যবহারে ইন্টারনেট গুরুত্বপূর্ণ।</p>
+            <p class="english">Internet technology supports communication, research, online learning, and digital services.</p>
+        </div>
 
-<div class="topic-card">
-<h3>খ. ইন্টারনেট প্রযুক্তি</h3>
-<p>ইন্টারনেটের মাধ্যমে যোগাযোগ, তথ্য অনুসন্ধান, অনলাইন শিক্ষা, ব্যবসা এবং ডিজিটাল সেবা ব্যবহার করা যায়।</p>
-<p class="english"><strong>Internet Technology:</strong> The internet allows communication, information searches, online learning, business, and digital services.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">📱</div>
+            <h3>স্মার্টফোন প্রযুক্তি</h3>
+            <p>মোবাইল অ্যাপ, ছবি, ভিডিও, যোগাযোগ ও শিক্ষার কাজে স্মার্টফোন ব্যবহার করা হয়।</p>
+            <p class="english">Smartphones are used for communication, photography, video, apps, and learning.</p>
+        </div>
 
-<div class="topic-card">
-<h3>গ. স্মার্টফোন প্রযুক্তি</h3>
-<p>স্মার্টফোনের মাধ্যমে যোগাযোগ, ছবি ও ভিডিও তৈরি, শিক্ষা, ব্যবসা এবং বিভিন্ন অ্যাপ ব্যবহার করা যায়।</p>
-<p class="english"><strong>Smartphone Technology:</strong> Smartphones allow users to communicate, create photos and videos, learn, conduct business, and use applications.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">⚙️</div>
+            <h3>সফটওয়্যার প্রযুক্তি</h3>
+            <p>নির্দিষ্ট কাজ সম্পন্ন করার জন্য তৈরি প্রোগ্রাম ও নির্দেশনার সমষ্টিই সফটওয়্যার।</p>
+            <p class="english">Software consists of programs and instructions designed to perform specific tasks.</p>
+        </div>
 
-<div class="topic-card">
-<h3>ঘ. সফটওয়্যার প্রযুক্তি</h3>
-<p>সফটওয়্যার হলো কম্পিউটার বা মোবাইলকে নির্দিষ্ট কাজ করানোর জন্য তৈরি প্রোগ্রাম বা নির্দেশনার সমষ্টি। যেমন Word, Excel ও Chrome।</p>
-<p class="english"><strong>Software Technology:</strong> Software is a collection of programs and instructions designed to perform specific tasks. Examples include Word, Excel, and Chrome.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">🤖</div>
+            <h3>কৃত্রিম বুদ্ধিমত্তা</h3>
+            <p>AI তথ্য বিশ্লেষণ, ভাষা বোঝা, ছবি শনাক্তকরণ ও বিভিন্ন কাজে সহায়তা করতে পারে।</p>
+            <p class="english">AI can help analyze information, understand language, and recognize images.</p>
+        </div>
 
-<div class="topic-card">
-<h3>ঙ. কৃত্রিম বুদ্ধিমত্তা (AI)</h3>
-<p>AI এমন প্রযুক্তি, যার মাধ্যমে কম্পিউটার তথ্য বিশ্লেষণ, ভাষা বোঝা, ছবি শনাক্ত করা এবং বিভিন্ন কাজে সহায়তা করতে পারে।</p>
-<p class="english"><strong>Artificial Intelligence:</strong> AI enables computers to analyze information, understand language, recognize images, and assist with various tasks.</p>
-</div>
-
-<div class="topic-card">
-<h3>চ. ক্লাউড প্রযুক্তি</h3>
-<p>ক্লাউড প্রযুক্তির মাধ্যমে ইন্টারনেট ব্যবহার করে অনলাইনে ফাইল সংরক্ষণ ও পরিচালনা করা যায়। যেমন Google Drive ও OneDrive।</p>
-<p class="english"><strong>Cloud Technology:</strong> Cloud technology allows users to store and manage files online. Examples include Google Drive and OneDrive.</p>
-</div>
-
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">☁️</div>
+            <h3>ক্লাউড প্রযুক্তি</h3>
+            <p>ইন্টারনেটের মাধ্যমে অনলাইনে ফাইল সংরক্ষণ ও পরিচালনা করা যায়।</p>
+            <p class="english">Cloud technology allows online storage and management of files.</p>
+        </div>
+    </div>
 </section>
+
+<!-- COMPUTER -->
 
 <section class="section" id="computer">
-<h2>৪. কম্পিউটার শেখার প্রাথমিক বিষয় | Basic Computer Skills</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 04</span>
+        <h2>কম্পিউটার শেখার প্রাথমিক বিষয় | Computer Basics</h2>
+    </div>
 
-<p>নতুনদের জন্য কম্পিউটার শেখার কয়েকটি গুরুত্বপূর্ণ বিষয় হলো:</p>
+    <p>
+        কম্পিউটার শেখার জন্য প্রথমে এর মৌলিক অংশ, ব্যবহার এবং ফাইল ব্যবস্থাপনা সম্পর্কে ধারণা নিতে হবে।
+    </p>
 
-<ul>
-<li>কম্পিউটারের বিভিন্ন অংশ সম্পর্কে জানা।</li>
-<li>কিবোর্ড ও মাউস ব্যবহার শেখা।</li>
-<li>Windows অপারেটিং সিস্টেম সম্পর্কে ধারণা নেওয়া।</li>
-<li>ফাইল ও ফোল্ডার তৈরি এবং পরিচালনা করা।</li>
-<li>বাংলা ও ইংরেজি টাইপিং শেখা।</li>
-<li>Microsoft Word ও Excel-এর প্রাথমিক ব্যবহার শেখা।</li>
-<li>ইন্টারনেট ও ওয়েব ব্রাউজার ব্যবহার করা।</li>
-<li>ফাইল সংরক্ষণ, কপি, পেস্ট ও ব্যাকআপ করা।</li>
-</ul>
+    <div class="steps">
+        <div class="step-card">
+            <span class="step-number">1</span>
+            <div>
+                <h3>কম্পিউটারের অংশ</h3>
+                <p>Monitor, Keyboard, Mouse, CPU এবং অন্যান্য অংশ সম্পর্কে জানুন।</p>
+            </div>
+        </div>
 
-<p class="english">
-<strong>Basic Computer Skills:</strong> Learn computer components, keyboard and mouse usage, Windows basics, file management, Bengali and English typing, Microsoft Word, Excel, and internet browsing.
-</p>
+        <div class="step-card">
+            <span class="step-number">2</span>
+            <div>
+                <h3>কিবোর্ড ও মাউস</h3>
+                <p>টাইপিং, ক্লিক, ডাবল ক্লিক, কপি ও পেস্ট অনুশীলন করুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">3</span>
+            <div>
+                <h3>ফাইল ও ফোল্ডার</h3>
+                <p>ফাইল তৈরি, নাম পরিবর্তন, কপি, মুভ ও সংরক্ষণ শিখুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">4</span>
+            <div>
+                <h3>অপারেটিং সিস্টেম</h3>
+                <p>Windows বা আপনার ডিভাইসের অপারেটিং সিস্টেম ব্যবহার শিখুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">5</span>
+            <div>
+                <h3>বাংলা ও ইংরেজি টাইপিং</h3>
+                <p>দুই ভাষায় নিয়মিত টাইপিং অনুশীলন করুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">6</span>
+            <div>
+                <h3>অফিস সফটওয়্যার</h3>
+                <p>Word, Excel ও অন্যান্য প্রয়োজনীয় অফিস টুলস শিখুন।</p>
+            </div>
+        </div>
+    </div>
+
+    <p class="english">
+        Start with computer components, keyboard and mouse usage, file management, operating systems, typing, and office software.
+    </p>
+
+    <div class="notice">
+        <strong>পরামর্শ:</strong> নতুন হলে প্রতিদিন ফাইল তৈরি, নাম পরিবর্তন, ফোল্ডারে সাজানো এবং বাংলা-ইংরেজি টাইপিং অনুশীলন করুন।
+    </div>
 </section>
+
+<!-- EXCEL -->
 
 <section class="section" id="excel">
-<h2>৫. Excel-এর ব্যবহারিক অনুশীলন | Practical Excel Exercise</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 05</span>
+        <h2>Microsoft Excel ব্যবহারিক শিক্ষা | Practical Excel Learning</h2>
+    </div>
 
-<p>
-Microsoft Excel ব্যবহার করে দোকানের পণ্য, বিক্রয়, খরচ এবং আয়-ব্যয়ের হিসাব রাখা যায়। নিচে একটি সহজ উদাহরণ দেওয়া হলো।
-</p>
+    <p>
+        Microsoft Excel দিয়ে দোকানের পণ্যের তালিকা, বিক্রয়, খরচ, আয়-ব্যয়, শিক্ষার্থীদের ফলাফল এবং বিভিন্ন তথ্য সাজিয়ে রাখা যায়।
+    </p>
 
-<h3>পণ্যের হিসাবের নমুনা</h3>
+    <h3>উদাহরণ: দোকানের পণ্যের হিসাব</h3>
 
-<div class="table-wrap">
-<table>
-<thead>
-<tr>
-<th>পণ্যের নাম</th>
-<th>পরিমাণ</th>
-<th>একক মূল্য</th>
-<th>মোট মূল্য</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>খাতা</td>
-<td>10</td>
-<td>50</td>
-<td>500</td>
-</tr>
-<tr>
-<td>কলম</td>
-<td>20</td>
-<td>10</td>
-<td>200</td>
-</tr>
-</tbody>
-</table>
-</div>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>পণ্যের নাম</th>
+                    <th>পরিমাণ</th>
+                    <th>একক মূল্য</th>
+                    <th>মোট মূল্য</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>খাতা</td>
+                    <td>10</td>
+                    <td>50</td>
+                    <td>500</td>
+                </tr>
+                <tr>
+                    <td>কলম</td>
+                    <td>20</td>
+                    <td>10</td>
+                    <td>200</td>
+                </tr>
+                <tr>
+                    <td>পেন্সিল</td>
+                    <td>15</td>
+                    <td>8</td>
+                    <td>120</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-<p>
-Excel-এ যদি B কলামে পরিমাণ এবং C কলামে একক মূল্য থাকে, তাহলে D2 সেলে নিচের Formula লিখুন:
-</p>
+    <h3>প্রয়োজনীয় Excel Formula</h3>
 
-<div class="code-example">=B2*C2</div>
+    <p>পরিমাণ ও একক মূল্য গুণ করে মোট মূল্য বের করতে:</p>
+    <div class="code-example">=B2*C2</div>
 
-<p>
-Enter চাপলে পরিমাণ ও একক মূল্য গুণ করে মোট মূল্য পাওয়া যাবে। এরপর Formula নিচের সারিতে ব্যবহার করা যায়।
-</p>
+    <p>একাধিক সারির মোট মূল্য যোগ করতে:</p>
+    <div class="code-example">=SUM(D2:D6)</div>
 
-<h3>মোট বিক্রয় হিসাবের Formula</h3>
-<div class="code-example">=SUM(D2:D6)</div>
+    <p>গড় হিসাব করতে:</p>
+    <div class="code-example">=AVERAGE(D2:D6)</div>
 
-<p>এই Formula D2 থেকে D6 পর্যন্ত সব মোট মূল্য যোগ করবে।</p>
+    <p>সর্বোচ্চ মূল্য বের করতে:</p>
+    <div class="code-example">=MAX(D2:D6)</div>
 
-<p class="english">
-Use Microsoft Excel to manage product lists, sales, expenses, and accounts. If quantity is in column B and unit price is in column C, enter =B2*C2 in cell D2 to calculate the total price. Use SUM to add values.
-</p>
+    <p>সর্বনিম্ন মূল্য বের করতে:</p>
+    <div class="code-example">=MIN(D2:D6)</div>
 
-<div class="notice">
-<strong>অনুশীলন:</strong> নিজের কম্পিউটারে Excel খুলে ৫টি পণ্যের নাম, পরিমাণ ও মূল্য লিখে মোট মূল্য বের করার চেষ্টা করুন।
-<br><br>
-<strong>Practice:</strong> Open Excel and enter five products, their quantities, and unit prices. Calculate the total price.
-</div>
+    <div class="notice">
+        <strong>আপনার অনুশীলন:</strong> Excel খুলে পাঁচটি পণ্যের নাম, পরিমাণ ও একক মূল্য লিখুন। Formula ব্যবহার করে মোট মূল্য বের করুন।
+    </div>
+
+    <p class="english">
+        Excel helps manage product lists, sales, expenses, and records. Practice multiplication, SUM, AVERAGE, MAX, and MIN formulas.
+    </p>
+
+    <p>
+        আরও শিখতে আমাদের <a href="microsoft-excel.html">Microsoft Excel Learning</a> পেজটি দেখুন।
+    </p>
 </section>
+
+<!-- SOFTWARE -->
 
 <section class="section" id="software">
-<h2>৬. প্রয়োজনীয় সফটওয়্যার ও ডিজিটাল টুলস | Useful Software and Digital Tools</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 06</span>
+        <h2>প্রয়োজনীয় সফটওয়্যার ও ডিজিটাল টুলস | Useful Software</h2>
+    </div>
 
-<div class="topic-grid">
+    <p>কাজের ধরন অনুযায়ী বিভিন্ন সফটওয়্যার ও অনলাইন টুল ব্যবহার করা যায়।</p>
 
-<div class="topic-card">
-<h3>Microsoft Word</h3>
-<p>ডকুমেন্ট তৈরি ও সম্পাদনা করার জন্য।</p>
-<p class="english">Creating and editing documents.</p>
-</div>
+    <div class="topic-grid">
+        <div class="topic-card">
+            <div class="topic-icon">📄</div>
+            <h3>Microsoft Word</h3>
+            <p>চিঠি, আবেদনপত্র, রিপোর্ট ও ডকুমেন্ট তৈরি এবং সম্পাদনা।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Microsoft Excel</h3>
-<p>হিসাব-নিকাশ, তথ্য সাজানো ও বিশ্লেষণ করার জন্য।</p>
-<p class="english">Calculations, organizing, and analyzing data.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">📊</div>
+            <h3>Microsoft Excel</h3>
+            <p>হিসাব-নিকাশ, তথ্য সাজানো ও বিশ্লেষণ।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Google Docs</h3>
-<p>অনলাইনে ডকুমেন্ট তৈরি ও সম্পাদনা করার জন্য।</p>
-<p class="english">Creating and editing online documents.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">📝</div>
+            <h3>Google Docs</h3>
+            <p>অনলাইনে ডকুমেন্ট তৈরি ও সম্পাদনা।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Google Sheets</h3>
-<p>অনলাইনে হিসাব ও তথ্য ব্যবস্থাপনার জন্য।</p>
-<p class="english">Managing data and calculations online.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">📈</div>
+            <h3>Google Sheets</h3>
+            <p>অনলাইনে হিসাব ও তথ্য ব্যবস্থাপনা।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Google Chrome</h3>
-<p>ইন্টারনেট ব্রাউজিং করার জন্য।</p>
-<p class="english">Browsing the internet.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">🎨</div>
+            <h3>Canva</h3>
+            <p>সোশ্যাল মিডিয়া ডিজাইন, পোস্টার ও গ্রাফিক্স তৈরি।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Canva</h3>
-<p>ডিজাইন ও গ্রাফিক্স তৈরি করার জন্য।</p>
-<p class="english">Creating designs and graphics.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">🎬</div>
+            <h3>CapCut</h3>
+            <p>ভিডিও সম্পাদনা ও সাধারণ ভিডিও কনটেন্ট তৈরি।</p>
+        </div>
 
-<div class="topic-card">
-<h3>CapCut</h3>
-<p>ভিডিও সম্পাদনা করার জন্য।</p>
-<p class="english">Editing videos.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">💻</div>
+            <h3>Visual Studio Code</h3>
+            <p>কোড লেখা ও ওয়েব ডেভেলপমেন্টের কাজ।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Visual Studio Code</h3>
-<p>কোড লেখা ও ওয়েবসাইট তৈরি করার জন্য।</p>
-<p class="english">Writing code and building websites.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">☁️</div>
+            <h3>Google Drive</h3>
+            <p>অনলাইনে ফাইল সংরক্ষণ ও শেয়ার করা।</p>
+        </div>
 
-<div class="topic-card">
-<h3>Google Drive</h3>
-<p>অনলাইনে ফাইল সংরক্ষণ করার জন্য।</p>
-<p class="english">Storing files online.</p>
-</div>
+        <div class="topic-card">
+            <div class="topic-icon">🌐</div>
+            <h3>Web Browser</h3>
+            <p>ওয়েবসাইট দেখা, তথ্য অনুসন্ধান ও অনলাইন সেবা ব্যবহার।</p>
+        </div>
+    </div>
 
-</div>
-
-<div class="notice">
-সফটওয়্যার ইনস্টল করার আগে আপনার ডিভাইসের সঙ্গে সেটি সামঞ্জস্যপূর্ণ কি না এবং ডাউনলোডের উৎস নির্ভরযোগ্য কি না যাচাই করুন।
-</div>
+    <div class="notice">
+        সফটওয়্যার ডাউনলোড করার আগে অফিসিয়াল ওয়েবসাইট, নিরাপত্তা এবং আপনার ডিভাইসের সঙ্গে সামঞ্জস্য যাচাই করুন। সব সফটওয়্যার সব অপারেটিং সিস্টেমে কাজ নাও করতে পারে।
+    </div>
 </section>
+
+<!-- AI -->
 
 <section class="section" id="ai">
-<h2>৭. কৃত্রিম বুদ্ধিমত্তা (AI) ও এর ব্যবহার | Artificial Intelligence</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 07</span>
+        <h2>কৃত্রিম বুদ্ধিমত্তা | Artificial Intelligence (AI)</h2>
+    </div>
 
-<p>
-বর্তমানে AI প্রযুক্তি শিক্ষা, লেখালেখি, অনুবাদ, তথ্য বিশ্লেষণ, ছবি তৈরি, প্রোগ্রামিং এবং বিভিন্ন দৈনন্দিন কাজে সহায়তা করছে।
-</p>
+    <p>
+        Artificial Intelligence বা AI হলো এমন প্রযুক্তি, যার মাধ্যমে কম্পিউটার বিভিন্ন ধরনের তথ্য বিশ্লেষণ, ভাষা প্রক্রিয়াকরণ, ছবি শনাক্তকরণ এবং নির্দিষ্ট কাজে সহায়তা করতে পারে।
+    </p>
 
-<h3>AI দিয়ে কী কী শেখা যায়?</h3>
+    <h3>AI দিয়ে শেখার ও কাজের উদাহরণ</h3>
 
-<ul>
-<li>কোনো বিষয় সহজ ভাষায় বুঝে নেওয়া।</li>
-<li>লেখার খসড়া তৈরি ও ভাষা সংশোধন করা।</li>
-<li>কম্পিউটার ও সফটওয়্যার ব্যবহারের ধারণা নেওয়া।</li>
-<li>প্রোগ্রামিং শেখার সময় উদাহরণ বোঝা।</li>
-<li>নতুন কাজের পরিকল্পনা ও ধারণা তৈরি করা।</li>
-</ul>
+    <div class="topic-grid">
+        <div class="topic-card">
+            <h3>শিক্ষা</h3>
+            <p>কঠিন বিষয় সহজ ভাষায় ব্যাখ্যা ও শেখার পরিকল্পনা তৈরি।</p>
+        </div>
 
-<p class="english">
-AI can assist with education, writing, translation, data analysis, image creation, programming, and everyday tasks. It can explain topics, help prepare drafts, and support learning.
-</p>
+        <div class="topic-card">
+            <h3>লেখালেখি</h3>
+            <p>লেখার খসড়া, বানান সংশোধন ও ভাষা উন্নত করতে সহায়তা।</p>
+        </div>
 
-<div class="notice">
-<strong>সতর্কতা:</strong> AI-এর দেওয়া তথ্য সবসময় সঠিক বা হালনাগাদ নাও হতে পারে। গুরুত্বপূর্ণ তথ্য নির্ভরযোগ্য উৎস থেকে যাচাই করুন। পাসওয়ার্ড, OTP, ব্যাংক তথ্য বা ব্যক্তিগত গোপন তথ্য AI-তে দেবেন না।
-<br><br>
-<strong>Safety:</strong> AI-generated information may not always be accurate or up to date. Verify important facts and never share passwords, OTPs, banking details, or confidential personal information.
-</div>
+        <div class="topic-card">
+            <h3>অনুবাদ</h3>
+            <p>বিভিন্ন ভাষার লেখা বোঝা ও অনুবাদে সহায়তা।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>ডিজাইন</h3>
+            <p>নতুন ডিজাইন ধারণা ও ভিজ্যুয়াল তৈরিতে সহায়তা।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>প্রোগ্রামিং</h3>
+            <p>কোডের উদাহরণ বোঝা ও ত্রুটি খুঁজতে সহায়তা।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>তথ্য বিশ্লেষণ</h3>
+            <p>তথ্য সাজানো, সারাংশ তৈরি ও বিশ্লেষণে সহায়তা।</p>
+        </div>
+    </div>
+
+    <div class="notice">
+        <strong>AI নিরাপত্তা:</strong> AI-এর দেওয়া তথ্য ভুল বা পুরোনো হতে পারে। গুরুত্বপূর্ণ তথ্য যাচাই করুন। পাসওয়ার্ড, OTP, ব্যাংক তথ্য, পরিচয়পত্রের গোপন তথ্য বা ব্যক্তিগত সংবেদনশীল তথ্য কোনো AI সেবায় দেবেন না।
+    </div>
+
+    <p class="english">
+        AI can assist with learning, writing, translation, design, programming, and data analysis. Always verify important information and protect confidential data.
+    </p>
 </section>
+
+<!-- CYBER SECURITY -->
 
 <section class="section" id="security">
-<h2>৮. সাইবার নিরাপত্তা ও অনলাইন গোপনীয়তা | Cybersecurity and Online Privacy</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 08</span>
+        <h2>সাইবার নিরাপত্তা ও অনলাইন গোপনীয়তা | Cyber Security</h2>
+    </div>
 
-<p>
-ইন্টারনেট ব্যবহারের সময় নিজের ব্যক্তিগত তথ্য, অ্যাকাউন্ট এবং ডিভাইস নিরাপদ রাখা অত্যন্ত গুরুত্বপূর্ণ।
-</p>
+    <p>
+        ইন্টারনেট ব্যবহার করার সময় নিজের অ্যাকাউন্ট, ব্যক্তিগত তথ্য, ডিভাইস এবং গুরুত্বপূর্ণ ফাইল নিরাপদ রাখা অত্যন্ত জরুরি।
+    </p>
 
-<h3>অনলাইনে নিরাপদ থাকার নিয়ম</h3>
+    <h3>নিরাপদ থাকার ৮টি নিয়ম</h3>
 
-<ul>
-<li>প্রতিটি গুরুত্বপূর্ণ অ্যাকাউন্টে আলাদা ও শক্তিশালী পাসওয়ার্ড ব্যবহার করুন।</li>
-<li>সম্ভব হলে Two-Factor Authentication (2FA) চালু রাখুন।</li>
-<li>অপরিচিত লিংকে ক্লিক করবেন না।</li>
-<li>OTP, পাসওয়ার্ড বা গোপন তথ্য কাউকে দেবেন না।</li>
-<li>সন্দেহজনক ইমেইল ও মেসেজ থেকে সতর্ক থাকুন।</li>
-<li>বিশ্বস্ত উৎস ছাড়া সফটওয়্যার ডাউনলোড করবেন না।</li>
-<li>নিয়মিত সফটওয়্যার ও নিরাপত্তা আপডেট করুন।</li>
-<li>গুরুত্বপূর্ণ ফাইলের ব্যাকআপ রাখুন।</li>
-</ul>
+    <div class="steps">
+        <div class="step-card">
+            <span class="step-number">1</span>
+            <div>
+                <h3>শক্তিশালী পাসওয়ার্ড</h3>
+                <p>প্রতিটি গুরুত্বপূর্ণ অ্যাকাউন্টে আলাদা পাসওয়ার্ড ব্যবহার করুন।</p>
+            </div>
+        </div>
 
-<h3>ফিশিং কীভাবে চিনবেন? | How to Recognize Phishing</h3>
+        <div class="step-card">
+            <span class="step-number">2</span>
+            <div>
+                <h3>Two-Factor Authentication</h3>
+                <p>সম্ভব হলে অতিরিক্ত লগইন নিরাপত্তা চালু রাখুন।</p>
+            </div>
+        </div>
 
-<p>
-ফিশিং হলো প্রতারণার মাধ্যমে পাসওয়ার্ড, ব্যাংক তথ্য বা ব্যক্তিগত তথ্য হাতিয়ে নেওয়ার চেষ্টা। ভুয়া পুরস্কার, জরুরি অ্যাকাউন্ট বন্ধের বার্তা এবং সন্দেহজনক লগইন লিংক এর উদাহরণ হতে পারে।
-</p>
+        <div class="step-card">
+            <span class="step-number">3</span>
+            <div>
+                <h3>অপরিচিত লিংক</h3>
+                <p>সন্দেহজনক লিংক ও সংযুক্তি খুলবেন না।</p>
+            </div>
+        </div>
 
-<p class="english">
-Phishing is an attempt to steal passwords, banking information, or personal data through deception. Fake prizes, urgent account warnings, and suspicious login links can be warning signs.
-</p>
+        <div class="step-card">
+            <span class="step-number">4</span>
+            <div>
+                <h3>OTP গোপন রাখুন</h3>
+                <p>OTP, PIN ও পাসওয়ার্ড কাউকে জানাবেন না।</p>
+            </div>
+        </div>
 
-<div class="notice">
-কোনো বার্তা সন্দেহজনক মনে হলে তাতে দেওয়া লিংকে না গিয়ে সংশ্লিষ্ট প্রতিষ্ঠানের পরিচিত অফিসিয়াল ওয়েবসাইট বা অ্যাপ নিজে খুলে যাচাই করুন।
-<br><br>
-If a message looks suspicious, do not follow its link. Visit the organization's known official website or app directly.
-</div>
+        <div class="step-card">
+            <span class="step-number">5</span>
+            <div>
+                <h3>নিরাপদ সফটওয়্যার</h3>
+                <p>বিশ্বস্ত উৎস থেকে সফটওয়্যার ডাউনলোড করুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">6</span>
+            <div>
+                <h3>নিয়মিত আপডেট</h3>
+                <p>সমর্থিত সফটওয়্যার ও নিরাপত্তা আপডেট ব্যবহার করুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">7</span>
+            <div>
+                <h3>ফাইল ব্যাকআপ</h3>
+                <p>গুরুত্বপূর্ণ ফাইলের নিরাপদ ব্যাকআপ রাখুন।</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">8</span>
+            <div>
+                <h3>গোপনীয়তা</h3>
+                <p>অপ্রয়োজনে ব্যক্তিগত তথ্য অনলাইনে প্রকাশ করবেন না।</p>
+            </div>
+        </div>
+    </div>
+
+    <h3>ফিশিং কী? | What Is Phishing?</h3>
+
+    <p>
+        ফিশিং হলো প্রতারণার মাধ্যমে পাসওয়ার্ড, ব্যাংক তথ্য বা ব্যক্তিগত তথ্য সংগ্রহের চেষ্টা। ভুয়া পুরস্কার, জরুরি অ্যাকাউন্ট বন্ধের বার্তা এবং নকল লগইন পেজ এর উদাহরণ হতে পারে।
+    </p>
+
+    <div class="notice">
+        সন্দেহজনক মেসেজে দেওয়া লিংকে প্রবেশ না করে সংশ্লিষ্ট প্রতিষ্ঠানের পরিচিত অফিসিয়াল ওয়েবসাইট বা অ্যাপ নিজে খুলে যাচাই করুন।
+    </div>
 </section>
 
+<!-- WEB DEVELOPMENT -->
+
 <section class="section" id="web">
-<h2>৯. ওয়েবসাইট ও ওয়েব ডেভেলপমেন্ট | Website and Web Development</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 09</span>
+        <h2>ওয়েবসাইট ও ওয়েব ডেভেলপমেন্ট | Web Development</h2>
+    </div>
 
-<p>
-ওয়েবসাইট হলো ইন্টারনেটে প্রকাশিত এক বা একাধিক ওয়েব পেজের সমষ্টি। ওয়েব ডেভেলপমেন্টের মাধ্যমে ব্যক্তিগত, শিক্ষামূলক, ব্যবসায়িক এবং বিভিন্ন ধরনের ওয়েবসাইট তৈরি করা যায়।
-</p>
+    <p>
+        ওয়েবসাইট হলো ইন্টারনেটে প্রকাশিত এক বা একাধিক ওয়েব পেজের সমষ্টি। ওয়েব ডেভেলপমেন্টের মাধ্যমে ব্যক্তিগত, শিক্ষামূলক, ব্যবসায়িক ও বিভিন্ন ধরনের ওয়েবসাইট তৈরি করা যায়।
+    </p>
 
-<h3>ওয়েবসাইট তৈরির গুরুত্বপূর্ণ প্রযুক্তি</h3>
+    <h3>ওয়েব ডেভেলপমেন্টের প্রধান প্রযুক্তি</h3>
 
-<ul>
-<li><strong>HTML:</strong> ওয়েব পেজের কাঠামো তৈরি করে।</li>
-<li><strong>CSS:</strong> ওয়েব পেজের ডিজাইন ও সৌন্দর্য নিয়ন্ত্রণ করে।</li>
-<li><strong>JavaScript:</strong> ওয়েব পেজে ইন্টারঅ্যাকটিভ সুবিধা যোগ করে।</li>
-<li><strong>Domain:</strong> ওয়েবসাইটের অনলাইন ঠিকানা।</li>
-<li><strong>Hosting:</strong> ওয়েবসাইটের ফাইল সংরক্ষণ ও অনলাইনে প্রকাশের ব্যবস্থা।</li>
-</ul>
+    <div class="topic-grid">
+        <div class="topic-card">
+            <h3>HTML</h3>
+            <p>ওয়েব পেজের মূল কাঠামো তৈরি করে।</p>
+        </div>
 
-<h3>HTML-এর ছোট উদাহরণ</h3>
+        <div class="topic-card">
+            <h3>CSS</h3>
+            <p>ওয়েব পেজের রং, ডিজাইন ও লেআউট নিয়ন্ত্রণ করে।</p>
+        </div>
 
-<div class="code-example">&lt;!DOCTYPE html&gt;
+        <div class="topic-card">
+            <h3>JavaScript</h3>
+            <p>ওয়েব পেজে ইন্টারঅ্যাকটিভ সুবিধা যোগ করে।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>Domain</h3>
+            <p>ওয়েবসাইটের অনলাইন ঠিকানা।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>Hosting</h3>
+            <p>ওয়েবসাইটের ফাইল অনলাইনে সংরক্ষণ ও প্রকাশের ব্যবস্থা।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>Responsive Design</h3>
+            <p>মোবাইল, ট্যাবলেট ও কম্পিউটারে ওয়েবসাইট মানানসই করা।</p>
+        </div>
+    </div>
+
+    <h3>HTML-এর ছোট উদাহরণ</h3>
+
+    <div class="code-example">&lt;!DOCTYPE html&gt;
 &lt;html lang="bn"&gt;
 &lt;head&gt;
     &lt;meta charset="UTF-8"&gt;
@@ -904,9 +1565,9 @@ If a message looks suspicious, do not follow its link. Visit the organization's 
 &lt;/body&gt;
 &lt;/html&gt;</div>
 
-<h3>CSS-এর ছোট উদাহরণ</h3>
+    <h3>CSS-এর ছোট উদাহরণ</h3>
 
-<div class="code-example">body {
+    <div class="code-example">body {
     background: #f3f6fa;
     font-family: Arial, sans-serif;
 }
@@ -916,39 +1577,58 @@ h1 {
     text-align: center;
 }</div>
 
-<p>
-এই কোডগুলো অনুশীলনের মাধ্যমে HTML দিয়ে পেজের কাঠামো এবং CSS দিয়ে তার ডিজাইন তৈরি করা শেখা যায়।
-</p>
+    <p>
+        HTML দিয়ে পেজের কাঠামো এবং CSS দিয়ে ডিজাইন তৈরি করা যায়। এরপর JavaScript শিখে পেজে বিভিন্ন ইন্টারঅ্যাকটিভ সুবিধা যোগ করা সম্ভব।
+    </p>
 
-<p class="english">
-HTML creates the structure of a web page, while CSS controls its appearance. Practicing these examples is a good first step toward learning web development.
-</p>
-
-<p>
-আরও বিস্তারিত শিখতে আমাদের
-<a href="website-creation.html"><strong>Website Creation &amp; Blogging</strong></a>
-পেজটি দেখুন।
-</p>
+    <div class="info-box">
+        <strong>পরবর্তী শেখার ধাপ:</strong> বিস্তারিত নির্দেশনার জন্য আমাদের
+        <a href="website-creation.html">Website Creation & Blogging</a>
+        পেজটি দেখুন।
+    </div>
 </section>
 
+<!-- PRACTICAL PROJECT -->
 
 <section class="section" id="practice">
-<h2>১০. নিজে হাতে অনুশীলন | Your First Practical Project</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 10</span>
+        <h2>ব্যবহারিক অনুশীলন | Practical Technology Projects</h2>
+    </div>
 
-<p>
-শুধু কোড পড়লে হবে না—নিজে লিখে চালিয়ে দেখতে হবে। নিচের ছোট কাজটি দিয়ে শুরু করুন।
-</p>
+    <p>
+        প্রযুক্তি শেখার সবচেয়ে ভালো উপায় হলো নিজে হাতে কাজ করা। নিচের প্রজেক্টগুলো নতুনদের জন্য উপযোগী।
+    </p>
 
-<h3>অনুশীলন: নিজের পরিচিতি পেজ তৈরি করুন</h3>
-<ol>
-<li>Notepad বা Notepad++ খুলুন।</li>
-<li>নিচের HTML কোডটি লিখুন।</li>
-<li>ফাইলটি <strong>my-first-page.html</strong> নামে সেভ করুন।</li>
-<li>ফাইলটি Firefox বা অন্য ব্রাউজারে খুলে ফলাফল দেখুন।</li>
-<li>নিজের মতো করে শিরোনাম, লেখা ও রঙ পরিবর্তন করুন।</li>
-</ol>
+    <div class="topic-grid">
+        <div class="topic-card">
+            <h3>Project 01: পরিচিতি ডকুমেন্ট</h3>
+            <p>Microsoft Word ব্যবহার করে নিজের পরিচিতি ও দক্ষতার একটি ডকুমেন্ট তৈরি করুন।</p>
+        </div>
 
-<div class="code-example">&lt;!DOCTYPE html&gt;
+        <div class="topic-card">
+            <h3>Project 02: হিসাবের শিট</h3>
+            <p>Excel দিয়ে পাঁচটি পণ্যের পরিমাণ, মূল্য ও মোট হিসাব তৈরি করুন।</p>
+        </div>
+
+        <div class="topic-card">
+            <h3>Project 03: পরিচিতি ওয়েব পেজ</h3>
+            <p>HTML ও CSS ব্যবহার করে নিজের একটি সাধারণ ওয়েব পেজ তৈরি করুন।</p>
+        </div>
+    </div>
+
+    <h3>প্রথম HTML প্রজেক্ট তৈরির নিয়ম</h3>
+
+    <ol>
+        <li>Notepad বা Notepad++ খুলুন।</li>
+        <li>নিচের কোডটি লিখুন বা কপি করুন।</li>
+        <li>ফাইলের নাম দিন <strong>my-first-page.html</strong>।</li>
+        <li>ফাইলটি সংরক্ষণ করুন।</li>
+        <li>Firefox বা অন্য ব্রাউজারে ফাইলটি খুলুন।</li>
+        <li>নিজের নাম ও লেখা পরিবর্তন করে অনুশীলন করুন।</li>
+    </ol>
+
+    <div class="code-example">&lt;!DOCTYPE html&gt;
 &lt;html lang="bn"&gt;
 &lt;head&gt;
   &lt;meta charset="UTF-8"&gt;
@@ -960,7 +1640,10 @@ HTML creates the structure of a web page, while CSS controls its appearance. Pra
       text-align: center;
       padding: 40px;
     }
-    h1 { color: #1769aa; }
+
+    h1 {
+      color: #1769aa;
+    }
   &lt;/style&gt;
 &lt;/head&gt;
 &lt;body&gt;
@@ -969,205 +1652,297 @@ HTML creates the structure of a web page, while CSS controls its appearance. Pra
 &lt;/body&gt;
 &lt;/html&gt;</div>
 
-<div class="notice">
-<strong>নিজে যাচাই করুন:</strong>
-<ul>
-<li>আমি কি HTML ফাইল তৈরি ও সেভ করতে পেরেছি?</li>
-<li>আমি কি ব্রাউজারে পেজটি খুলতে পেরেছি?</li>
-<li>আমি কি শিরোনাম ও লেখার রং পরিবর্তন করতে পেরেছি?</li>
-</ul>
-<strong>মনে রাখবেন:</strong> কোড কপি করার পাশাপাশি প্রতিটি অংশ কী কাজ করে তা বোঝার চেষ্টা করুন।
-</div>
+    <div class="notice">
+        <strong>নিজে যাচাই করুন:</strong>
+        <ul>
+            <li>আমি কি HTML ফাইল তৈরি ও সংরক্ষণ করতে পেরেছি?</li>
+            <li>আমি কি ব্রাউজারে পেজটি খুলতে পেরেছি?</li>
+            <li>আমি কি শিরোনাম ও লেখার রং পরিবর্তন করতে পেরেছি?</li>
+        </ul>
+        কোড শুধু কপি করবেন না। প্রতিটি অংশ কী কাজ করে সেটিও বোঝার চেষ্টা করুন।
+    </div>
 </section>
+
+<!-- RESOURCES -->
 
 <section class="section" id="resources">
-<h2>১১. প্রযুক্তি শেখার জন্য বিনামূল্যের উৎস | Free Technology Learning Resources</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 11</span>
+        <h2>বিনামূল্যের প্রযুক্তি শেখার উৎস | Free Learning Resources</h2>
+    </div>
 
-<p>নতুনরা বিভিন্ন শিক্ষামূলক প্ল্যাটফর্ম থেকে প্রযুক্তি সম্পর্কে শিখতে পারেন।</p>
+    <p>
+        প্রযুক্তি শেখার জন্য বিভিন্ন আন্তর্জাতিক শিক্ষামূলক প্ল্যাটফর্ম রয়েছে। নিচের ওয়েবসাইটগুলোতে শেখার উপকরণ পাওয়া যায়।
+    </p>
 
-<ul>
-<li><a href="https://grow.google/" target="_blank" rel="noopener noreferrer">Google Learning Resources</a> – ডিজিটাল দক্ষতা শেখার রিসোর্স।</li>
-<li><a href="https://learn.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft Learn</a> – Microsoft প্রযুক্তি ও সফটওয়্যার শেখা।</li>
-<li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a> – HTML, CSS, JavaScript ও ওয়েব ডেভেলপমেন্ট শেখা।</li>
-<li><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a> – প্রোগ্রামিং ও ওয়েব ডেভেলপমেন্ট অনুশীলন।</li>
-<li><a href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Khan Academy</a> – বিভিন্ন শিক্ষামূলক বিষয় শেখা।</li>
-<li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a> – প্রযুক্তির ব্যবহারিক টিউটোরিয়াল দেখা।</li>
-</ul>
+    <div class="resource-list">
+        <a class="resource-item" href="https://grow.google/" target="_blank" rel="noopener noreferrer">
+            <strong>Google Learning Resources ↗</strong>
+            <span>ডিজিটাল দক্ষতা ও বিভিন্ন শিক্ষামূলক রিসোর্স।</span>
+        </a>
 
-<p class="english">
-Beginners can learn technology through these educational platforms. Some courses and services may have optional paid features.
-</p>
+        <a class="resource-item" href="https://learn.microsoft.com/" target="_blank" rel="noopener noreferrer">
+            <strong>Microsoft Learn ↗</strong>
+            <span>Microsoft প্রযুক্তি ও সফটওয়্যার শেখা।</span>
+        </a>
+
+        <a class="resource-item" href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">
+            <strong>W3Schools ↗</strong>
+            <span>HTML, CSS, JavaScript ও ওয়েব ডেভেলপমেন্ট।</span>
+        </a>
+
+        <a class="resource-item" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+            <strong>freeCodeCamp ↗</strong>
+            <span>প্রোগ্রামিং ও ব্যবহারিক কোডিং অনুশীলন।</span>
+        </a>
+
+        <a class="resource-item" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">
+            <strong>Khan Academy ↗</strong>
+            <span>বিভিন্ন বিষয়ে শিক্ষামূলক পাঠ।</span>
+        </a>
+
+        <a class="resource-item" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+            <strong>YouTube ↗</strong>
+            <span>প্রযুক্তির ব্যবহারিক ভিডিও টিউটোরিয়াল।</span>
+        </a>
+    </div>
+
+    <div class="notice">
+        এসব প্ল্যাটফর্মে বিনামূল্যের শিক্ষামূলক উপকরণ পাওয়া যেতে পারে। তবে কিছু কোর্স, সার্টিফিকেট বা অতিরিক্ত সুবিধার জন্য অর্থ প্রয়োজন হতে পারে। ব্যবহারের আগে শর্ত যাচাই করুন।
+    </div>
 </section>
+
+<!-- COMMON MISTAKES -->
 
 <section class="section" id="mistakes">
-<h2>১২. প্রযুক্তি ব্যবহারে সাধারণ ভুল | Common Technology Mistakes</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 12</span>
+        <h2>প্রযুক্তি ব্যবহারে সাধারণ ভুল | Common Technology Mistakes</h2>
+    </div>
 
-<ul>
-<li>যাচাই না করে কোনো সফটওয়্যার ইনস্টল করা।</li>
-<li>একই পাসওয়ার্ড সব অ্যাকাউন্টে ব্যবহার করা।</li>
-<li>গুরুত্বপূর্ণ ফাইলের ব্যাকআপ না রাখা।</li>
-<li>অপরিচিত ওয়েবসাইটে ব্যক্তিগত তথ্য দেওয়া।</li>
-<li>ভুয়া খবর বা ভুল তথ্য শেয়ার করা।</li>
-<li>AI-এর দেওয়া তথ্য যাচাই না করে ব্যবহার করা।</li>
-<li>প্রযুক্তির ওপর অতিরিক্ত নির্ভরশীল হয়ে পড়া।</li>
-</ul>
+    <ul>
+        <li>যাচাই না করে অজানা সফটওয়্যার ইনস্টল করা।</li>
+        <li>সব অ্যাকাউন্টে একই পাসওয়ার্ড ব্যবহার করা।</li>
+        <li>গুরুত্বপূর্ণ ফাইলের ব্যাকআপ না রাখা।</li>
+        <li>অপরিচিত ওয়েবসাইটে ব্যক্তিগত তথ্য দেওয়া।</li>
+        <li>ভুয়া খবর যাচাই না করে শেয়ার করা।</li>
+        <li>AI-এর তথ্য যাচাই না করে গুরুত্বপূর্ণ কাজে ব্যবহার করা।</li>
+        <li>সফটওয়্যারের নিয়ম ও গোপনীয়তা নীতি না পড়া।</li>
+        <li>অনুশীলন না করে শুধু ভিডিও বা লেখা দেখা।</li>
+    </ul>
 
-<p class="english">
-Avoid installing untrusted software, reusing passwords, neglecting backups, sharing personal information on unknown websites, spreading misinformation, using AI information without verification, and becoming overly dependent on technology.
-</p>
+    <p class="english">
+        Avoid untrusted software, reused passwords, missing backups, unsafe websites, misinformation, unverified AI responses, and learning without practical exercises.
+    </p>
 </section>
+
+<!-- 30 DAY PLAN -->
 
 <section class="section" id="plan">
-<h2>১৩. নতুনদের জন্য ৩০ দিনের প্রযুক্তি শেখার পরিকল্পনা | 30-Day Technology Learning Plan</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 13</span>
+        <h2>৩০ দিনের প্রযুক্তি শেখার পরিকল্পনা | 30-Day Learning Roadmap</h2>
+    </div>
 
-<p>
-প্রতিদিন অল্প সময় করে অনুশীলন করলে ধীরে ধীরে প্রযুক্তির মৌলিক বিষয়গুলো শেখা সম্ভব। নিচের পরিকল্পনাটি নতুনদের জন্য একটি অনুশীলনের নমুনা।
-</p>
+    <p>
+        নতুনদের জন্য নিচে একটি প্রাথমিক ৩০ দিনের অনুশীলন পরিকল্পনা দেওয়া হলো। নিজের সময় ও শেখার গতি অনুযায়ী এটি অনুসরণ করুন।
+    </p>
 
-<div class="topic-grid">
+    <div class="topic-grid">
+        <div class="plan-card">
+            <span class="plan-label">DAY 01–07</span>
+            <h3>প্রথম সপ্তাহ: Computer Basics</h3>
+            <p>কম্পিউটার, কিবোর্ড, মাউস, ফাইল, ফোল্ডার ও টাইপিং অনুশীলন করুন।</p>
+        </div>
 
-<div class="topic-card">
-<span class="plan-number">দিন ১–৭</span>
-<h3>প্রথম সপ্তাহ | First Week</h3>
-<p>কম্পিউটার, কিবোর্ড, মাউস, ফাইল ও ফোল্ডার ব্যবহারের অনুশীলন করুন।</p>
-<p class="english">Practice using a computer, keyboard, mouse, files, and folders.</p>
-</div>
+        <div class="plan-card">
+            <span class="plan-label">DAY 08–14</span>
+            <h3>দ্বিতীয় সপ্তাহ: Office Skills</h3>
+            <p>Word, Excel, ইন্টারনেট ব্রাউজিং এবং ডকুমেন্ট ব্যবস্থাপনা শিখুন।</p>
+        </div>
 
-<div class="topic-card">
-<span class="plan-number">দিন ৮–১৪</span>
-<h3>দ্বিতীয় সপ্তাহ | Second Week</h3>
-<p>Microsoft Word, Excel এবং ইন্টারনেট ব্যবহারের প্রাথমিক শিক্ষা নিন।</p>
-<p class="english">Learn the basics of Microsoft Word, Excel, and internet browsing.</p>
-</div>
+        <div class="plan-card">
+            <span class="plan-label">DAY 15–21</span>
+            <h3>তৃতীয় সপ্তাহ: Modern Technology</h3>
+            <p>AI, অনলাইন নিরাপত্তা ও প্রয়োজনীয় সফটওয়্যার সম্পর্কে শিখুন।</p>
+        </div>
 
-<div class="topic-card">
-<span class="plan-number">দিন ১৫–২১</span>
-<h3>তৃতীয় সপ্তাহ | Third Week</h3>
-<p>AI টুলস, অনলাইন নিরাপত্তা এবং প্রয়োজনীয় সফটওয়্যার সম্পর্কে শিখুন।</p>
-<p class="english">Explore AI tools, online safety, and useful software.</p>
-</div>
+        <div class="plan-card">
+            <span class="plan-label">DAY 22–30</span>
+            <h3>চতুর্থ সপ্তাহ: Web Basics</h3>
+            <p>HTML ও CSS-এর প্রাথমিক ধারণা নিয়ে একটি ছোট ওয়েব পেজ তৈরি করুন।</p>
+        </div>
+    </div>
 
-<div class="topic-card">
-<span class="plan-number">দিন ২২–৩০</span>
-<h3>চতুর্থ সপ্তাহ | Fourth Week</h3>
-<p>HTML ও CSS-এর প্রাথমিক ধারণা নিয়ে একটি ছোট ওয়েব পেজ তৈরি করুন।</p>
-<p class="english">Learn HTML and CSS basics and practice creating a simple web page.</p>
-</div>
-
-</div>
-
-<div class="notice">
-<strong>শেখার পরামর্শ:</strong> প্রতিদিন অন্তত ৩০–৬০ মিনিট অনুশীলন করুন। শুধু পড়লেই হবে না, নিজে হাতে কাজ করার চেষ্টা করুন। আপনার শেখার গতি অনুযায়ী সময় বাড়ানো বা কমানো যেতে পারে।
-<br><br>
-<strong>Learning Tip:</strong> Practice for at least 30–60 minutes each day. Do not just read; try to perform the tasks yourself. Adjust the schedule according to your learning pace.
-</div>
+    <div class="notice">
+        <strong>শেখার পরামর্শ:</strong> প্রতিদিন ৩০–৬০ মিনিট সময় দিয়ে অনুশীলন করতে পারেন। শুধু পড়বেন না, নিজে হাতে কাজ করার চেষ্টা করুন। প্রয়োজন হলে প্রতিটি সপ্তাহের কাজ শেষ করতে আরও সময় নিন।
+    </div>
 </section>
+
+<!-- FAQ -->
 
 <section class="section" id="faq">
-<h2>১৪. প্রযুক্তি সম্পর্কে সাধারণ প্রশ্ন | Frequently Asked Questions</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 14</span>
+        <h2>সাধারণ প্রশ্ন ও উত্তর | Frequently Asked Questions</h2>
+    </div>
 
-<div class="faq-item">
-<h3>প্রশ্ন ১: নতুনদের প্রযুক্তি শেখা কোথা থেকে শুরু করা উচিত?</h3>
-<p>প্রথমে কম্পিউটার বা স্মার্টফোনের মৌলিক ব্যবহার, ফাইল পরিচালনা, ইন্টারনেট ব্রাউজিং এবং নিরাপত্তা সম্পর্কে শিখুন। তারপর Excel, AI বা ওয়েব ডেভেলপমেন্টের মতো বিষয় বেছে নিতে পারেন।</p>
-</div>
+    <div class="faq-item">
+        <h3>১. নতুনদের প্রযুক্তি শেখা কোথা থেকে শুরু করা উচিত?</h3>
+        <p>প্রথমে কম্পিউটার বা স্মার্টফোনের মৌলিক ব্যবহার, ফাইল ব্যবস্থাপনা, ইন্টারনেট ব্রাউজিং ও অনলাইন নিরাপত্তা শিখুন। এরপর Excel, ডিজাইন, AI বা ওয়েব ডেভেলপমেন্টের মতো বিষয় বেছে নিতে পারেন।</p>
+    </div>
 
-<div class="faq-item">
-<h3>প্রশ্ন ২: কম্পিউটার না থাকলে কি প্রযুক্তি শেখা সম্ভব?</h3>
-<p>হ্যাঁ। স্মার্টফোন দিয়ে অনেক বিষয় শেখা যায়। তবে Excel, প্রোগ্রামিং ও ওয়েব ডেভেলপমেন্টের কিছু ব্যবহারিক কাজ কম্পিউটারে করা সুবিধাজনক।</p>
-</div>
+    <div class="faq-item">
+        <h3>২. কম্পিউটার না থাকলে কি প্রযুক্তি শেখা সম্ভব?</h3>
+        <p>হ্যাঁ। স্মার্টফোন দিয়ে অনেক বিষয় শেখা সম্ভব। তবে Excel, প্রোগ্রামিং ও ওয়েব ডেভেলপমেন্টের কিছু ব্যবহারিক কাজ কম্পিউটারে করা বেশি সুবিধাজনক।</p>
+    </div>
 
-<div class="faq-item">
-<h3>প্রশ্ন ৩: AI কি সবসময় সঠিক উত্তর দেয়?</h3>
-<p>না। AI কখনো ভুল, অসম্পূর্ণ বা পুরোনো তথ্য দিতে পারে। গুরুত্বপূর্ণ সিদ্ধান্ত নেওয়ার আগে নির্ভরযোগ্য উৎস থেকে তথ্য যাচাই করুন।</p>
-</div>
+    <div class="faq-item">
+        <h3>৩. AI কি সবসময় সঠিক উত্তর দেয়?</h3>
+        <p>না। AI ভুল, অসম্পূর্ণ বা পুরোনো তথ্য দিতে পারে। গুরুত্বপূর্ণ তথ্য নির্ভরযোগ্য উৎস থেকে যাচাই করা উচিত।</p>
+    </div>
 
-<div class="faq-item">
-<h3>প্রশ্ন ৪: HTML ও CSS শিখতে কত সময় লাগে?</h3>
-<p>সময় ব্যক্তিভেদে আলাদা। নিয়মিত অনুশীলন করলে কয়েক সপ্তাহে প্রাথমিক ধারণা পাওয়া সম্ভব। দক্ষতা বাড়াতে ধারাবাহিক অনুশীলন প্রয়োজন।</p>
-</div>
+    <div class="faq-item">
+        <h3>৪. HTML ও CSS শিখতে কত সময় লাগে?</h3>
+        <p>সময় ব্যক্তিভেদে আলাদা। নিয়মিত অনুশীলন করলে কয়েক সপ্তাহে প্রাথমিক ধারণা পাওয়া সম্ভব। ভালো দক্ষতার জন্য ধারাবাহিক অনুশীলন প্রয়োজন।</p>
+    </div>
 
-<div class="faq-item">
-<h3>প্রশ্ন ৫: প্রযুক্তি শেখার মাধ্যমে কি অনলাইনে আয় করা যায়?</h3>
-<p>প্রযুক্তিগত দক্ষতা দিয়ে ওয়েবসাইট তৈরি, ডেটা এন্ট্রি, ডিজাইন, ভিডিও এডিটিং ও অন্যান্য কাজের সুযোগ তৈরি হতে পারে। তবে আয় নিশ্চিত নয়; দক্ষতা, অভিজ্ঞতা, কাজের মান ও ক্লায়েন্ট পাওয়ার ওপর নির্ভর করে।</p>
-</div>
+    <div class="faq-item">
+        <h3>৫. প্রযুক্তি শেখার জন্য কি ইংরেজি জানা জরুরি?</h3>
+        <p>প্রাথমিকভাবে বাংলা ভাষায় শিখেও শুরু করা যায়। তবে প্রযুক্তির অনেক শব্দ ও নির্দেশনা ইংরেজিতে থাকে। তাই ধীরে ধীরে প্রয়োজনীয় ইংরেজি শব্দ শেখা উপকারী।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>৬. প্রযুক্তি শিখে কি অনলাইনে কাজ করা যায়?</h3>
+        <p>প্রযুক্তিগত দক্ষতা দিয়ে ওয়েবসাইট তৈরি, ডেটা এন্ট্রি, ডিজাইন, ভিডিও সম্পাদনা ও অন্যান্য কাজের সুযোগ তৈরি হতে পারে। তবে কাজ বা আয় নিশ্চিত নয়; দক্ষতা, অভিজ্ঞতা, কাজের মান এবং ক্লায়েন্ট পাওয়ার ওপর নির্ভর করে।</p>
+    </div>
 </section>
+
+<!-- MISSION -->
 
 <section class="section" id="mission">
-<h2>১৫. আমাদের শিক্ষামূলক লক্ষ্য | Our Educational Mission</h2>
+    <div class="section-heading">
+        <span class="eyebrow">CHAPTER 15</span>
+        <h2>আমাদের শিক্ষামূলক লক্ষ্য | Our Educational Mission</h2>
+    </div>
 
-<p>
-আমাদের লক্ষ্য হলো প্রযুক্তি সম্পর্কে সহজ, নির্ভরযোগ্য এবং ব্যবহারিক তথ্য বাংলা ও ইংরেজি ভাষায় সবার কাছে পৌঁছে দেওয়া।
-</p>
+    <p>
+        আমাদের লক্ষ্য হলো প্রযুক্তি, ডিজিটাল দক্ষতা ও আধুনিক অনলাইন ব্যবস্থার বিষয়ে সহজ, নির্ভরযোগ্য এবং ব্যবহারিক তথ্য বাংলা ও ইংরেজি ভাষায় সবার কাছে পৌঁছে দেওয়া।
+    </p>
 
-<p>
-আমরা চাই নতুন শিক্ষার্থীরা প্রযুক্তি সম্পর্কে জানুক, নিজের দক্ষতা বাড়াক এবং নিরাপদ ও দায়িত্বশীলভাবে ডিজিটাল জগতে এগিয়ে যাক।
-</p>
+    <p>
+        আমরা চাই নতুন শিক্ষার্থীরা প্রযুক্তি সম্পর্কে জানুক, নিজে হাতে অনুশীলন করুক, নিজের দক্ষতা বাড়াক এবং নিরাপদ ও দায়িত্বশীলভাবে ডিজিটাল জগতে এগিয়ে যাক।
+    </p>
 
-<p class="english">
-Our goal is to provide simple, reliable, and practical technology information in both Bengali and English. We want beginners to understand technology, improve their skills, and grow safely and responsibly in the digital world.
-</p>
+    <p class="english">
+        Our mission is to provide simple, reliable, and practical information about technology and digital skills in Bengali and English. We encourage learners to practice, improve their abilities, and use technology safely and responsibly.
+    </p>
 </section>
+
+<!-- DISCLAIMER -->
 
 <section class="section">
-<h2>গুরুত্বপূর্ণ ঘোষণা | Important Disclaimer</h2>
+    <div class="section-heading">
+        <span class="eyebrow">IMPORTANT INFORMATION</span>
+        <h2>গুরুত্বপূর্ণ ঘোষণা | Educational Disclaimer</h2>
+    </div>
 
-<p>
-এই ওয়েবসাইটের প্রযুক্তিবিষয়ক তথ্য শুধুমাত্র শিক্ষামূলক উদ্দেশ্যে প্রকাশ করা হয়। সফটওয়্যার, প্রযুক্তি ও অনলাইন সেবার বৈশিষ্ট্য সময়ের সঙ্গে পরিবর্তিত হতে পারে। কোনো সফটওয়্যার বা অনলাইন সেবা ব্যবহারের আগে তার বর্তমান নিয়ম, নিরাপত্তা ও গোপনীয়তা নীতি যাচাই করুন।
-</p>
+    <p>
+        এই ওয়েবসাইটের প্রযুক্তিবিষয়ক তথ্য শুধুমাত্র শিক্ষামূলক উদ্দেশ্যে প্রকাশ করা হয়। সফটওয়্যার, প্রযুক্তি ও অনলাইন সেবার বৈশিষ্ট্য সময়ের সঙ্গে পরিবর্তিত হতে পারে। কোনো সফটওয়্যার বা অনলাইন সেবা ব্যবহারের আগে তার বর্তমান নিয়ম, নিরাপত্তা, সামঞ্জস্য এবং গোপনীয়তা নীতি যাচাই করুন।
+    </p>
 
-<p class="english">
-Technology-related information on this website is provided for educational purposes only. Software, technologies, and online services may change over time. Before using any software or online service, check its current terms, security, and privacy policies.
-</p>
+    <p>
+        এই পেজে উল্লেখিত কোনো তৃতীয় পক্ষের সফটওয়্যার বা প্ল্যাটফর্মের সঙ্গে আমাদের আনুষ্ঠানিক অংশীদারত্ব বা অনুমোদন রয়েছে—এমন দাবি করা হচ্ছে না।
+    </p>
+
+    <p class="english">
+        Technology information on this website is provided for educational purposes only. Software and online services may change. Check current terms, security, compatibility, and privacy policies before using any service.
+    </p>
 </section>
+
+<!-- AUTHOR -->
 
 <section class="author-box">
-<h3>লেখক সম্পর্কে | About the Author</h3>
-<p><strong>Md Rifat Ahmed</strong></p>
-<p>
-এই ওয়েবসাইটে প্রযুক্তি, অনলাইন শিক্ষা, ডিজিটাল দক্ষতা ও ব্যবসা সম্পর্কে সহজবোধ্য শিক্ষামূলক তথ্য প্রকাশের চেষ্টা করা হয়।
-</p>
-<p>
-আরও জানতে আমাদের <a href="about.html">About Me</a> এবং <a href="contact.html">Contact</a> পেজ দেখুন।
-</p>
+    <h2>লেখক ও ওয়েবসাইট সম্পর্কে | About the Author</h2>
+
+    <p class="author-name">Md Rifat Ahmed</p>
+
+    <p>
+        এই ওয়েবসাইটে প্রযুক্তি, অনলাইন শিক্ষা, ডিজিটাল দক্ষতা এবং ব্যবসা সম্পর্কে সহজবোধ্য শিক্ষামূলক তথ্য প্রকাশের চেষ্টা করা হয়।
+    </p>
+
+    <p>
+        আমাদের অন্যান্য তথ্য জানতে
+        <a href="about.html">About Me</a>,
+        <a href="services.html">Services</a> এবং
+        <a href="contact.html">Contact</a>
+        পেজ দেখুন।
+    </p>
 </section>
 
+<!-- CTA -->
+
 <section class="cta">
-<h2>শিখুন, জানুন, দক্ষতা বাড়ান, আয় করুন।</h2>
-<p>Learn, Explore, Improve Your Skills, and Grow.</p>
-<p>আপনার শেখার যাত্রা শুরু হোক আজ থেকেই।</p>
-<p>Let your learning journey begin today.</p>
-<a href="services.html">Explore More Topics</a>
-<a href="website-creation.html">Learn Website Creation</a>
+    <h2>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</h2>
+
+    <p>Learn • Explore • Improve Your Skills • Get Things Done</p>
+
+    <p>আপনার প্রযুক্তি শেখার যাত্রা শুরু হোক আজ থেকেই।</p>
+
+    <div>
+        <a href="services.html" class="btn btn-gold">Explore Learning Topics</a>
+        <a href="website-creation.html" class="btn btn-outline">Learn Website Creation</a>
+    </div>
 </section>
 
 </main>
 
 <footer>
-<div class="footer-links">
-<a href="index.html">Home</a>
-<a href="about.html">About Me</a>
-<a href="services.html">Services</a>
-<a href="contact.html">Contact</a>
-<a href="online-income.html">Online Income</a>
-<a href="freelancing.html">Freelancing</a>
-<a href="digital-marketing.html">Digital Marketing</a>
-<a href="technology.html">Technology</a>
-<a href="online-business.html">Online Business</a>
-<a href="education.html">Education</a>
-<a href="photo-editing.html">Photo Editing</a>
-<a href="website-creation.html">Website Creation</a>
-<a href="privacy-policy.html">Privacy Policy</a>
-<a href="terms-and-conditions.html">Terms &amp; Conditions</a>
-</div>
+    <div class="footer-inner">
 
-<p>Email: rifatahmedbogra@gmail.com</p>
+        <div class="footer-brand">
+            Md Rifat Ahmed
+        </div>
 
-<p class="copyright">
-© 2026 Md Rifat Ahmed – Personal &amp; Online Business. All Rights Reserved.
-</p>
+        <p class="footer-tagline">
+            Personal & Online Business
+            <br>
+            Learn • Explore • Improve Your Skills • Get Things Done
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="online-income.html">Online Income</a>
+            <a href="freelancing.html">Freelancing</a>
+            <a href="digital-marketing.html">Digital Marketing</a>
+            <a href="technology.html">Technology</a>
+            <a href="online-business.html">Online Business</a>
+            <a href="education.html">Education</a>
+            <a href="photo-editing.html">Photo Editing</a>
+            <a href="website-creation.html">Website Creation</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-and-conditions.html">Terms & Conditions</a>
+        </div>
+
+        <p class="footer-email">
+            Email:
+            <a href="mailto:rifatahmedbogra@gmail.com" style="color:#f0c040;">
+                rifatahmedbogra@gmail.com
+            </a>
+        </p>
+
+        <div class="copyright">
+            © 2026 Md Rifat Ahmed – Personal & Online Business.
+            All Rights Reserved.
+        </div>
+
+    </div>
 </footer>
 
-<a href="#" class="back-to-top" aria-label="Back to top" title="উপরে যান">↑</a>
+<a href="#top" class="back-to-top" aria-label="Back to top" title="উপরে যান">↑</a>
 
 </body>
 </html>
