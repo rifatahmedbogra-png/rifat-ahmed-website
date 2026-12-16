@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>স্মার্টফোন প্রযুক্তি শেখার সম্পূর্ণ গাইড | Smartphone Technology - Md Rifat Ahmed</title>
+
+<meta name="description" content="নতুনদের জন্য বাংলায় স্মার্টফোন প্রযুক্তি শেখার সহজ গাইড। Android, Apps, Settings, Mobile Data, Wi-Fi, Storage, Smartphone Security ও ব্যবহারিক অনুশীলন শিখুন।">
+
+<meta name="keywords" content="স্মার্টফোন প্রযুক্তি, Smartphone Technology Bangla, Android Learning, Mobile Apps, Smartphone Settings, Mobile Security">
+
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/smartphone-technology.html">
+
+<style>
+:root {
+    --navy: #071d35;
+    --blue: #1769aa;
+    --light-blue: #eaf4fc;
+    --gold: #f0c040;
+    --text: #263747;
+    --muted: #657789;
+    --white: #ffffff;
+    --border: #dce6ef;
+    --bg: #f4f7fb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Noto Sans Bengali", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.85;
+}
+
+a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 17px 0;
+    border-bottom: 3px solid var(--gold);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #e7eef6;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(125deg, #071d35, #123f69, #1769aa);
+    color: white;
+    padding: 75px 0 70px;
+    text-align: center;
+}
+
+.hero-label {
+    display: inline-block;
+    background: rgba(240,192,64,.15);
+    color: var(--gold);
+    border: 1px solid rgba(240,192,64,.5);
+    padding: 6px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(29px, 5vw, 46px);
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 790px;
+    margin: auto;
+    color: #e4edf7;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    margin-top: 27px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Main */
+
+main {
+    padding: 45px 0 65px;
+}
+
+.section {
+    margin-bottom: 38px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.intro-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--gold);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(7,29,53,.04);
+}
+
+.intro-box h2 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+/* Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(7,29,53,.04);
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #9bc4e6;
+}
+
+.card-icon {
+    font-size: 31px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Lessons */
+
+.lesson {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 18px;
+}
+
+.lesson h3 {
+    color: var(--blue);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.lesson p {
+    margin-bottom: 10px;
+}
+
+.lesson ul,
+.lesson ol {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+.lesson li {
+    margin-bottom: 7px;
+}
+
+.example {
+    background: var(--light-blue);
+    border-left: 4px solid var(--blue);
+    padding: 14px 17px;
+    border-radius: 7px;
+    margin-top: 13px;
+    color: #25445e;
+}
+
+/* Steps */
+
+.steps {
+    counter-reset: step;
+}
+
+.step {
+    position: relative;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px 18px 65px;
+    margin-bottom: 13px;
+}
+
+.step::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute;
+    left: 18px;
+    top: 18px;
+    width: 32px;
+    height: 32px;
+    background: var(--blue);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Notice */
+
+.notice {
+    background: #fff8e4;
+    border: 1px solid #f1d88c;
+    border-radius: 10px;
+    padding: 18px 21px;
+    margin: 18px 0;
+}
+
+/* Table */
+
+.table-wrap {
+    overflow-x: auto;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: var(--navy);
+    color: white;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* FAQ */
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 17px 20px;
+    margin-bottom: 12px;
+}
+
+.faq-item h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+/* Related */
+
+.related-link {
+    display: block;
+    background: white;
+    border: 1px solid var(--border);
+    padding: 15px 18px;
+    border-radius: 9px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.related-link:hover {
+    border-color: var(--blue);
+    background: var(--light-blue);
+}
+
+/* Footer */
+
+footer {
+    background: var(--navy);
+    color: #dce7f2;
+    padding: 35px 0 20px;
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 17px;
+    margin: 17px 0;
+}
+
+.copyright {
+    border-top: 1px solid #29445e;
+    padding-top: 17px;
+    margin-top: 17px;
+    color: #aebdcb;
+    font-size: 13px;
+}
+
+@media(max-width:650px) {
+    .header-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .intro-box,
+    .lesson {
+        padding: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container header-content">
+        <a href="index.html" class="logo">Md Rifat <span>Ahmed</span></a>
+
+        <nav>
+            <a href="index.html">হোম</a>
+            <a href="about.html">আমাদের সম্পর্কে</a>
+            <a href="services.html">সেবাসমূহ</a>
+            <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+            <a href="contact.html">যোগাযোগ</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+
+        <span class="hero-label">Smartphone Technology Learning Academy</span>
+
+        <h1>স্মার্টফোন প্রযুক্তি শিখুন</h1>
+
+        <p>
+            Smartphone Technology for Beginners
+
+            <br><br>
+
+            স্মার্টফোনের বিভিন্ন ফিচার, Android, অ্যাপ,
+            সেটিংস, ইন্টারনেট, স্টোরেজ, ক্যামেরা এবং
+            অনলাইন নিরাপত্তার প্রয়োজনীয় বিষয়গুলো
+            সহজ বাংলায় শিখুন।
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#start-learning" class="btn btn-gold">শেখা শুরু করুন</a>
+            <a href="#practice" class="btn btn-outline">অনুশীলন করুন</a>
+        </div>
+
+    </div>
+</section>
+
+<main class="container">
+
+<section class="section">
+    <div class="intro-box">
+
+        <h2>স্মার্টফোন প্রযুক্তি কী?</h2>
+
+        <p>
+            স্মার্টফোন প্রযুক্তি হলো এমন একটি আধুনিক
+            মোবাইল প্রযুক্তি যার মাধ্যমে ফোনে কথা বলা,
+            বার্তা পাঠানো, ছবি তোলা, ভিডিও দেখা,
+            ইন্টারনেট ব্যবহার, অনলাইন শিক্ষা এবং
+            বিভিন্ন ডিজিটাল কাজ করা যায়।
+        </p>
+
+        <p>
+            সাধারণ মোবাইল ফোনের তুলনায় স্মার্টফোনে
+            অনেক বেশি সুবিধা থাকে। এতে অপারেটিং সিস্টেম,
+            বিভিন্ন অ্যাপ, ক্যামেরা, সেন্সর এবং ইন্টারনেট
+            ব্যবহারের ব্যবস্থা রয়েছে।
+        </p>
+
+        <div class="example">
+            <strong>সহজ উদাহরণ:</strong>
+            আপনি স্মার্টফোন দিয়ে ছবি তুলছেন,
+            Google-এ তথ্য খুঁজছেন, ইমেইল পাঠাচ্ছেন
+            অথবা ভিডিও কল করছেন। এগুলো স্মার্টফোন
+            প্রযুক্তির ব্যবহারিক উদাহরণ।
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="start-learning">
+
+    <div class="section-heading">
+        <h2>এই অধ্যায়ে যা যা শিখবেন</h2>
+        <p>স্মার্টফোন ব্যবহারের জন্য প্রয়োজনীয় বিষয়গুলো।</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>স্মার্টফোনের পরিচিতি</h3>
+            <p>স্মার্টফোনের প্রধান অংশ ও কার্যপ্রণালি জানুন।</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🤖</div>
+            <h3>Android ও iOS</h3>
+            <p>মোবাইল অপারেটিং সিস্টেম সম্পর্কে ধারণা নিন।</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📲</div>
+            <h3>মোবাইল অ্যাপ</h3>
+            <p>অ্যাপ ইনস্টল, ব্যবহার, আপডেট ও আনইনস্টল শিখুন।</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">⚙️</div>
+            <h3>মোবাইল সেটিংস</h3>
+            <p>প্রয়োজনীয় সেটিংস ও ফোন নিয়ন্ত্রণ শিখুন।</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💾</div>
+            <h3>স্টোরেজ ব্যবস্থাপনা</h3>
+            <p>ফাইল, ছবি, ভিডিও ও স্টোরেজ গুছিয়ে রাখুন।</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🔒</div>
+            <h3>মোবাইল নিরাপত্তা</h3>
+            <p>পাসওয়ার্ড, অ্যাপ পারমিশন ও ব্যক্তিগত তথ্য সুরক্ষা জানুন।</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>১. স্মার্টফোনের প্রধান অংশ</h2>
+        <p>একটি স্মার্টফোনে বিভিন্ন হার্ডওয়্যার অংশ থাকে।</p>
+    </div>
+
+    <div class="lesson">
+
+        <h3>হার্ডওয়্যার (Hardware)</h3>
+
+        <p>
+            স্মার্টফোনের যেসব অংশ দেখা বা স্পর্শ করা যায়,
+            সেগুলোকে হার্ডওয়্যার বলা হয়।
+        </p>
+
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>অংশ</th>
+                    <th>ইংরেজি নাম</th>
+                    <th>কাজ</th>
+                </tr>
+
+                <tr>
+                    <td>ডিসপ্লে</td>
+                    <td>Display</td>
+                    <td>ছবি, লেখা ও ভিডিও দেখায়।</td>
+                </tr>
+
+                <tr>
+                    <td>প্রসেসর</td>
+                    <td>Processor</td>
+                    <td>ফোনের নির্দেশনা প্রক্রিয়াকরণ করে।</td>
+                </tr>
+
+                <tr>
+                    <td>র‍্যাম</td>
+                    <td>RAM</td>
+                    <td>চলমান অ্যাপের অস্থায়ী তথ্য ধরে রাখে।</td>
+                </tr>
+
+                <tr>
+                    <td>স্টোরেজ</td>
+                    <td>Storage</td>
+                    <td>ছবি, ভিডিও ও ফাইল সংরক্ষণ করে।</td>
+                </tr>
+
+                <tr>
+                    <td>ক্যামেরা</td>
+                    <td>Camera</td>
+                    <td>ছবি ও ভিডিও ধারণ করে।</td>
+                </tr>
+
+                <tr>
+                    <td>ব্যাটারি</td>
+                    <td>Battery</td>
+                    <td>ফোনে বিদ্যুৎ সরবরাহ করে।</td>
+                </tr>
+
+                <tr>
+                    <td>স্পিকার</td>
+                    <td>Speaker</td>
+                    <td>শব্দ শোনায়।</td>
+                </tr>
+
+                <tr>
+                    <td>মাইক্রোফোন</td>
+                    <td>Microphone</td>
+                    <td>কথা ও শব্দ গ্রহণ করে।</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>২. Android ও iOS কী?</h2>
+        <p>স্মার্টফোন পরিচালনার জন্য অপারেটিং সিস্টেম প্রয়োজন।</p>
+    </div>
+
+    <div class="lesson">
+
+        <h3>Android</h3>
+
+        <p>
+            Android হলো একটি জনপ্রিয় মোবাইল অপারেটিং সিস্টেম।
+            বিভিন্ন প্রতিষ্ঠানের স্মার্টফোনে Android ব্যবহার করা হয়।
+        </p>
+
+        <p>
+            Samsung, Xiaomi, Vivo, OPPO, Motorola-সহ
+            বিভিন্ন ব্র্যান্ডের অনেক ফোনে Android পাওয়া যায়।
+        </p>
+
+        <h3>iOS</h3>
+
+        <p>
+            iOS হলো Apple-এর iPhone-এ ব্যবহৃত মোবাইল
+            অপারেটিং সিস্টেম।
+        </p>
+
+        <h3>অপারেটিং সিস্টেমের কাজ</h3>
+
+        <ul>
+            <li>ফোনের বিভিন্ন হার্ডওয়্যার পরিচালনা করা।</li>
+            <li>অ্যাপ চালানোর ব্যবস্থা করা।</li>
+            <li>ফাইল ও স্টোরেজ পরিচালনা করা।</li>
+            <li>নিরাপত্তা ও অনুমতি নিয়ন্ত্রণ করা।</li>
+            <li>ফোনের বিভিন্ন সেটিংস পরিচালনা করা।</li>
+        </ul>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>৩. মোবাইল অ্যাপ কী?</h2>
+        <p>নির্দিষ্ট কাজ করার জন্য তৈরি সফটওয়্যার।</p>
+    </div>
+
+    <div class="lesson">
+
+        <p>
+            মোবাইল অ্যাপ বা Application হলো স্মার্টফোনে
+            নির্দিষ্ট কাজ করার জন্য ব্যবহৃত সফটওয়্যার।
+        </p>
+
+        <h3>অ্যাপের বিভিন্ন ধরন</h3>
+
+        <ul>
+            <li><strong>Communication Apps:</strong> যোগাযোগ ও মেসেজিং।</li>
+            <li><strong>Education Apps:</strong> শিক্ষা ও অনুশীলন।</li>
+            <li><strong>Photography Apps:</strong> ছবি তোলা ও সম্পাদনা।</li>
+            <li><strong>Productivity Apps:</strong> কাজ ও সময় ব্যবস্থাপনা।</li>
+            <li><strong>Finance Apps:</strong> আর্থিক সেবা।</li>
+            <li><strong>Entertainment Apps:</strong> ভিডিও ও বিনোদন।</li>
+        </ul>
+
+        <h3>অ্যাপ ইনস্টল করার নিয়ম</h3>
+
+        <ol>
+            <li>ফোনের অফিসিয়াল অ্যাপ স্টোর খুলুন।</li>
+            <li>প্রয়োজনীয় অ্যাপের নাম সার্চ করুন।</li>
+            <li>অ্যাপের নাম ও প্রকাশক যাচাই করুন।</li>
+            <li>Install নির্বাচন করুন।</li>
+            <li>ইনস্টল শেষ হলে Open চাপুন।</li>
+        </ol>
+
+        <div class="example">
+            <strong>উদাহরণ:</strong>
+            Android ফোনে সাধারণত Google Play Store
+            ব্যবহার করে অ্যাপ ইনস্টল করা যায়।
+            iPhone-এ App Store ব্যবহার করা হয়।
+        </div>
+
+        <div class="notice">
+            অজানা ওয়েবসাইট থেকে APK ফাইল ইনস্টল করার
+            ক্ষেত্রে সতর্ক থাকুন। এতে ক্ষতিকর সফটওয়্যার
+            থাকার ঝুঁকি রয়েছে।
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>৪. স্মার্টফোনের গুরুত্বপূর্ণ সেটিংস</h2>
+        <p>ফোন নিজের প্রয়োজন অনুযায়ী ব্যবহার করতে সেটিংস জানুন।</p>
+    </div>
+
+    <div class="lesson">
+
+        <h3>Settings কী?</h3>
+
+        <p>
+            Settings হলো ফোনের বিভিন্ন সুবিধা ও
+            নিয়ন্ত্রণ পরিবর্তন করার জায়গা।
+        </p>
+
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>সেটিংস</th>
+                    <th>কাজ</th>
+                </tr>
+
+                <tr>
+                    <td>Wi-Fi</td>
+                    <td>তারবিহীন ইন্টারনেটে সংযুক্ত হওয়া।</td>
+                </tr>
+
+                <tr>
+                    <td>Bluetooth</td>
+                    <td>কাছাকাছি ডিভাইসের সঙ্গে সংযোগ।</td>
+                </tr>
+
+                <tr>
+                    <td>Display</td>
+                    <td>স্ক্রিনের আলো ও প্রদর্শন নিয়ন্ত্রণ।</td>
+                </tr>
+
+                <tr>
+                    <td>Sound</td>
+                    <td>রিংটোন ও শব্দ নিয়ন্ত্রণ।</td>
+                </tr>
+
+                <tr>
+                    <td>Battery</td>
+                    <td>ব্যাটারির ব্যবহার দেখা।</td>
+                </tr>
+
+                <tr>
+                    <td>Storage</td>
+                    <td>ফোনের জায়গা ও ফাইল দেখা।</td>
+                </tr>
+
+                <tr>
+                    <td>Privacy</td>
+                    <td>ব্যক্তিগত তথ্য ও অনুমতি নিয়ন্ত্রণ।</td>
+                </tr>
+
+                <tr>
+                    <td>Security</td>
+                    <td>লক ও নিরাপত্তা ব্যবস্থা পরিচালনা।</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="example">
+            <strong>অনুশীলন:</strong>
+            ফোনের Settings খুলে Display, Battery,
+            Storage এবং Privacy অপশনগুলো খুঁজে দেখুন।
+            কোনো অপরিচিত সেটিংস পরিবর্তনের আগে তার কাজ বুঝে নিন।
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>৫. মোবাইল ইন্টারনেট ও সংযোগ</h2>
+        <p>স্মার্টফোন দিয়ে ইন্টারনেট ব্যবহার করতে শিখুন।</p>
+    </div>
+
+    <div class="lesson">
+
+        <h3>Wi-Fi</h3>
+
+        <p>
+            Wi-Fi ব্যবহার করে রাউটার বা অন্য নেটওয়ার্কের
+            মাধ্যমে ফোনে ইন্টারনেট সংযোগ নেওয়া যায়।
+        </p>
+
+        <h3>Mobile Data</h3>
+
+        <p>
+            মোবাইল অপারেটরের নেটওয়ার্ক ব্যবহার করে
+            ইন্টারনেট সংযোগ নেওয়াকে Mobile Data বলা হয়।
+        </p>
+
+        <h3>Airplane Mode</h3>
+
+        <p>
+            Airplane Mode চালু করলে সাধারণত মোবাইল
+            নেটওয়ার্ক সংযোগ বন্ধ হয়ে যায়। ডিভাইস ও
+            সেটিংস অনুযায়ী Wi-Fi বা Bluetooth আলাদাভাবে
+            চালু করা সম্ভব হতে পারে।
+        </p>
+
+        <h3>Hotspot</h3>
+
+        <p>
+            Hotspot-এর মাধ্যমে একটি ফোনের ইন্টারনেট
+            সংযোগ অন্য ডিভাইসের সঙ্গে শেয়ার করা যায়।
+        </p>
+
+        <div class="notice">
+            Hotspot ব্যবহারের সময় শক্তিশালী পাসওয়ার্ড
+            দিন এবং অপ্রয়োজনীয়ভাবে সবার জন্য উন্মুক্ত রাখবেন না।
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>৬. মোবাইল স্টোরেজ ব্যবস্থাপনা</h2>
+        <p>ফোনের জায়গা সঠিকভাবে ব্যবহার ও সংরক্ষণ করুন।</p>
+    </div>
+
+    <div class="lesson">
+
+        <h3>Internal Storage</h3>
+
+        <p>
+            ফোনের ভেতরে থাকা স্থায়ী সংরক্ষণ জায়গাকে
+            Internal Storage বলা হয়। এতে অ্যাপ,
+            ছবি, ভিডিও ও অন্যান্য ফাইল রাখা হয়।
+        </p>
+
+        <h3>RAM ও Storage-এর পার্থক্য</h3>
+
+        <ul>
+            <li><strong>RAM:</strong> চলমান অ্যাপ ও কাজের জন্য অস্থায়ী মেমোরি।</li>
+            <li><strong>Storage:</strong> ছবি, ভিডিও, অ্যাপ ও ফাইল সংরক্ষণের জায়গা।</li>
+        </ul>
+
+        <h3>স্টোরেজ খালি রাখার উপায়</h3>
+
+        <ul>
+            <li>অপ্রয়োজনীয় ছবি ও ভিডিও পর্যালোচনা করুন।</li>
+            <li>ব্যবহার না করা অ্যাপ সরিয়ে ফেলুন।</li>
+            <li>গুরুত্বপূর্ণ ফাইল ব্যাকআপ রাখুন।</li>
+            <li>অপ্রয়োজনীয় ডাউনলোড করা ফাইল মুছুন।</li>
+            <li>কোনো ফাইল মুছার আগে সেটি প্রয়োজনীয় কি না যাচাই করুন।</li>
+        </ul>
+
+        <div class="notice">
+            গুরুত্বপূর্ণ ছবি ও ডকুমেন্টের একাধিক কপি
+            নিরাপদ জায়গায় রাখুন। শুধু ফোনের ভেতরে
+            গুরুত্বপূর্ণ তথ্য সংরক্ষণ করে রাখবেন না।
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>৭. স্মার্টফোনের ক্যামেরা ও ছবি</h2>
+        <p>ক্যামেরা ব্যবহার করে ছবি ও ভিডিও ধারণ শিখুন।</p>
+    </div>
+
+    <div class="lesson">
+
+        <h3>ক্যামেরার সাধারণ সুবিধা</h3>
+
+        <ul>
+            <li><strong>Photo Mode:</strong> ছবি তোলার জন্য।</li>
+            <li><strong>Video Mode:</strong> ভিডিও ধারণের জন্য।</li>
+            <li><strong>Portrait:</strong> মানুষের ছবি তুলতে ব্যাকগ্রাউন্ড ঝাপসা করার সুবিধা।</li>
+            <li><strong>Night Mode:</strong> কম আলোতে ছবি তুলতে সহায়তা করে।</li>
+            <li><strong>Panorama:</strong> বিস্তৃত দৃশ্য ধারণ করতে ব্যবহৃত হয়।</li>
+        </ul>
+
+        <h3>ভালো ছবি তোলার কিছু পরামর্শ</h3>
+
+        <ol>
+            <li>ক্যামেরার লেন্স পরিষ্কার রাখুন।</li>
+            <li>যথেষ্ট আলোতে ছবি তুলুন।</li>
+            <li>ফোন স্থির রাখুন।</li>
+            <li>ছবি তোলার আগে বিষয়টি ঠিকভাবে ফ্রেমে রাখুন।</li>
+            <li>ছবি সংরক্ষণের আগে প্রয়োজন হলে সম্পাদনা করুন।</li>
+        </ol>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>৮. স্মার্টফোন নিরাপদ রাখার নিয়ম</h2>
+        <p>নিজের ফোন ও ব্যক্তিগত তথ্য সুরক্ষিত রাখুন।</p>
+    </div>
+
+    <div class="lesson">
+
+        <ul>
+            <li>ফোনে PIN, Password বা নিরাপদ Screen Lock ব্যবহার করুন।</li>
+            <li>অপরিচিত ব্যক্তিকে ফোনের পাসওয়ার্ড দেবেন না।</li>
+            <li>অফিসিয়াল অ্যাপ স্টোর থেকে অ্যাপ ইনস্টল করুন।</li>
+            <li>অ্যাপের Permissions প্রয়োজন অনুযায়ী নিয়ন্ত্রণ করুন।</li>
+            <li>অপরিচিত লিংক ও সন্দেহজনক SMS থেকে সতর্ক থাকুন।</li>
+            <li>OTP, PIN ও ব্যাংকিং তথ্য কাউকে দেবেন না।</li>
+            <li>ফোনের গুরুত্বপূর্ণ তথ্যের ব্যাকআপ রাখুন।</li>
+            <li>সম্ভব হলে অপারেটিং সিস্টেম ও অ্যাপ আপডেট রাখুন।</li>
+            <li>অন্যের সামনে সংবেদনশীল তথ্য ব্যবহার করার সময় সতর্ক থাকুন।</li>
+        </ul>
+
+        <h3>App Permission কী?</h3>
+
+        <p>
+            কোনো অ্যাপ ক্যামেরা, মাইক্রোফোন, অবস্থান
+            বা ফাইল ব্যবহারের অনুমতি চাইতে পারে।
+            অ্যাপের কাজের সঙ্গে সম্পর্কিত প্রয়োজনীয়
+            অনুমতিই দিন।
+        </p>
+
+        <div class="notice">
+            <strong>গুরুত্বপূর্ণ:</strong>
+            কোনো অ্যাপ অপ্রয়োজনীয়ভাবে আপনার Contacts,
+            Microphone, Camera বা Location-এর অনুমতি
+            চাইলে সেটি যাচাই করুন। প্রয়োজন না হলে
+            অনুমতি বন্ধ রাখুন।
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="practice">
+    <div class="section-heading">
+        <h2>৯. হাতে-কলমে অনুশীলন</h2>
+        <p>নিজের স্মার্টফোনে নিচের কাজগুলো করে দেখুন।</p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+            <strong>ফোনের Settings খুঁজে বের করুন</strong>
+            <p>Settings খুলে Display, Battery ও Storage অপশনগুলো দেখুন।</p>
+        </div>
+
+        <div class="step">
+            <strong>Wi-Fi সংযোগ পরীক্ষা করুন</strong>
+            <p>Wi-Fi চালু করে পরিচিত ও অনুমোদিত নেটওয়ার্কে সংযুক্ত হওয়ার পদ্ধতি শিখুন।</p>
+        </div>
+
+        <div class="step">
+            <strong>একটি অ্যাপ সম্পর্কে জানুন</strong>
+            <p>অফিসিয়াল অ্যাপ স্টোরে একটি পরিচিত অ্যাপ খুঁজে তার নাম, প্রকাশক ও বিবরণ পড়ুন।</p>
+        </div>
+
+        <div class="step">
+            <strong>স্টোরেজ পরীক্ষা করুন</strong>
+            <p>ফোনে কতটুকু জায়গা ব্যবহার হয়েছে এবং কতটুকু খালি আছে দেখুন।</p>
+        </div>
+
+        <div class="step">
+            <strong>অ্যাপ পারমিশন পরীক্ষা করুন</strong>
+            <p>Settings-এর Privacy বা Permission Manager থেকে অ্যাপগুলোর অনুমতি পর্যালোচনা করুন।</p>
+        </div>
+
+        <div class="step">
+            <strong>একটি ছবি তুলুন</strong>
+            <p>ক্যামেরা খুলে আলোযুক্ত স্থানে একটি ছবি তুলুন এবং Gallery-তে সেটি খুঁজে দেখুন।</p>
+        </div>
+
+    </div>
+
+    <div class="notice">
+        অনুশীলনের সময় ফোনের গুরুত্বপূর্ণ সেটিংস
+        পরিবর্তন করবেন না। কোনো অপশন বুঝতে অসুবিধা
+        হলে আগে সেটির কাজ জেনে নিন।
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>১০. স্মার্টফোন প্রযুক্তির গুরুত্বপূর্ণ শব্দ</h2>
+        <p>ইংরেজি শব্দগুলোর সহজ বাংলা অর্থ জানুন।</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <tr>
+                <th>English Term</th>
+                <th>সহজ বাংলা অর্থ</th>
+            </tr>
+
+            <tr>
+                <td>Smartphone</td>
+                <td>আধুনিক সুবিধাসম্পন্ন মোবাইল ফোন</td>
+            </tr>
+
+            <tr>
+                <td>Operating System</td>
+                <td>ফোন পরিচালনার মূল সফটওয়্যার</td>
+            </tr>
+
+            <tr>
+                <td>Application</td>
+                <td>নির্দিষ্ট কাজের জন্য তৈরি সফটওয়্যার</td>
+            </tr>
+
+            <tr>
+                <td>RAM</td>
+                <td>অস্থায়ী মেমোরি</td>
+            </tr>
+
+            <tr>
+                <td>Storage</td>
+                <td>তথ্য সংরক্ষণের জায়গা</td>
+            </tr>
+
+            <tr>
+                <td>Mobile Data</td>
+                <td>মোবাইল নেটওয়ার্কের ইন্টারনেট</td>
+            </tr>
+
+            <tr>
+                <td>Hotspot</td>
+                <td>অন্য ডিভাইসের সঙ্গে ইন্টারনেট শেয়ার করার সুবিধা</td>
+            </tr>
+
+            <tr>
+                <td>Bluetooth</td>
+                <td>স্বল্প দূরত্বের তারবিহীন সংযোগ প্রযুক্তি</td>
+            </tr>
+
+            <tr>
+                <td>Permission</td>
+                <td>অ্যাপ ব্যবহারের অনুমতি</td>
+            </tr>
+
+            <tr>
+                <td>Backup</td>
+                <td>তথ্যের অতিরিক্ত কপি</td>
+            </tr>
+
+            <tr>
+                <td>Update</td>
+                <td>সফটওয়্যারের নতুন সংস্করণ</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>১১. সাধারণ প্রশ্ন ও উত্তর</h2>
+        <p>স্মার্টফোন সম্পর্কে নতুনদের কিছু সাধারণ প্রশ্ন।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>১. স্মার্টফোন ও সাধারণ মোবাইলের পার্থক্য কী?</h3>
+        <p>স্মার্টফোনে অপারেটিং সিস্টেম, অ্যাপ, ইন্টারনেট, ক্যামেরা এবং বিভিন্ন আধুনিক সুবিধা থাকে। সাধারণ মোবাইলে সাধারণত সীমিত কিছু সুবিধা থাকে।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>২. Android কি একটি অ্যাপ?</h3>
+        <p>না। Android একটি অপারেটিং সিস্টেম, যা স্মার্টফোন পরিচালনা করে এবং অ্যাপ চালাতে সাহায্য করে।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>৩. RAM ও Storage কি একই?</h3>
+        <p>না। RAM চলমান কাজের জন্য অস্থায়ী মেমোরি, আর Storage ফাইল ও অ্যাপ স্থায়ীভাবে সংরক্ষণ করে।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>৪. ফোনে বেশি অ্যাপ থাকলে কি সমস্যা হয়?</h3>
+        <p>অপ্রয়োজনীয় বা ক্ষতিকর অ্যাপ স্টোরেজ, ব্যাটারি ও নিরাপত্তার সমস্যা তৈরি করতে পারে। প্রয়োজনীয় ও বিশ্বস্ত অ্যাপ ব্যবহার করুন।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>৫. স্মার্টফোনে ব্যক্তিগত তথ্য নিরাপদ রাখব কীভাবে?</h3>
+        <p>Screen Lock ব্যবহার করুন, অ্যাপের অনুমতি যাচাই করুন, সফটওয়্যার আপডেট রাখুন এবং অপরিচিত লিংক ও অ্যাপ থেকে সতর্ক থাকুন।</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>৬. স্মার্টফোন দিয়ে কি অনলাইন কাজ শেখা যায়?</h3>
+        <p>হ্যাঁ। অনেক শিক্ষামূলক কাজ ও অনলাইন সেবা স্মার্টফোনে ব্যবহার করা যায়। তবে কিছু পেশাগত কাজে কম্পিউটার প্রয়োজন হতে পারে।</p>
+    </div>
+
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>১২. আরও প্রযুক্তি শিখুন</h2>
+        <p>প্রযুক্তি শিক্ষার অন্য অধ্যায়গুলো পড়ুন।</p>
+    </div>
+
+    <a class="related-link" href="technology.html">← প্রযুক্তি শিক্ষার মূল পেজে ফিরে যান</a>
+
+    <a class="related-link" href="computer-technology.html">🖥️ কম্পিউটার প্রযুক্তি →</a>
+
+    <a class="related-link" href="internet-technology.html">🌐 ইন্টারনেট প্রযুক্তি →</a>
+
+    <a class="related-link" href="software-technology.html">💿 সফটওয়্যার প্রযুক্তি →</a>
+
+    <a class="related-link" href="artificial-intelligence.html">🤖 কৃত্রিম বুদ্ধিমত্তা (AI) →</a>
+
+    <a class="related-link" href="cloud-technology.html">☁️ ক্লাউড প্রযুক্তি →</a>
+</section>
+
+<section class="section">
+    <div class="intro-box">
+
+        <h2>স্মার্টফোনকে দক্ষতার সঙ্গে ব্যবহার করুন</h2>
+
+        <p>
+            স্মার্টফোন শুধু যোগাযোগের মাধ্যম নয়।
+            সঠিকভাবে ব্যবহার করতে পারলে এটি শিক্ষা,
+            তথ্য সংগ্রহ, দক্ষতা উন্নয়ন এবং দৈনন্দিন
+            কাজ সম্পন্ন করার একটি কার্যকর প্রযুক্তি।
+        </p>
+
+        <p>
+            <strong>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</strong>
+        </p>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+
+        <h3>Md Rifat Ahmed</h3>
+
+        <p>Personal & Online Business</p>
+
+        <p>Learning • Technology • Digital Skills</p>
+
+        <div class="footer-links">
+            <a href="index.html">হোম</a>
+            <a href="about.html">আমাদের সম্পর্কে</a>
+            <a href="services.html">সেবাসমূহ</a>
+            <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+            <a href="contact.html">যোগাযোগ</a>
+            <a href="privacy-policy.html">গোপনীয়তা নীতি</a>
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
