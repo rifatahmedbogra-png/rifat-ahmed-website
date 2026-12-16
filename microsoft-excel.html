@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Microsoft Excel Masterclass বাংলা | সম্পূর্ণ শেখার গাইড - Md Rifat Ahmed</title>
+
+<meta name="description" content="Microsoft Excel বাংলা Masterclass। নতুনদের জন্য Excel Basic, Formula, Function, Data Management, Salary Sheet, Result Sheet, Sales Report, Chart, Sort ও Filter শেখার পূর্ণাঙ্গ গাইড।">
+
+<meta name="keywords" content="Microsoft Excel Bangla, Excel Tutorial Bangladesh, Excel Formula Bangla, Excel Course, Excel for Beginners, Excel Masterclass, Excel শেখার নিয়ম">
+
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/microsoft-excel.html">
+
+<meta property="og:title" content="Microsoft Excel Masterclass বাংলা">
+<meta property="og:description" content="শুরু থেকে Microsoft Excel শিখুন। বাস্তব উদাহরণ, Formula, Function এবং ব্যবহারিক অনুশীলন।">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/microsoft-excel.html">
+
+<style>
+:root{
+ --navy:#071d35;
+ --navy2:#102d4c;
+ --blue:#1769aa;
+ --blue2:#2586ce;
+ --gold:#f0c040;
+ --bg:#f4f7fb;
+ --white:#fff;
+ --text:#26384a;
+ --muted:#697b8e;
+ --border:#dfe7f0;
+ --green:#16845b;
+ --shadow:0 8px 28px rgba(7,29,53,.07);
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
+ scroll-padding-top:25px;
+}
+
+body{
+ font-family:"Segoe UI",Arial,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.8;
+}
+
+a{
+ text-decoration:none;
+ color:var(--blue);
+}
+
+button{
+ font:inherit;
+}
+
+.container{
+ width:92%;
+ max-width:1160px;
+ margin:auto;
+}
+
+.topbar{
+ background:#041426;
+ color:#cbd9e8;
+ padding:7px 0;
+ font-size:12px;
+}
+
+.topbar-inner{
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:8px;
+}
+
+header{
+ background:var(--navy);
+ position:relative;
+ z-index:5;
+ border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.header-inner{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+ min-height:72px;
+ flex-wrap:wrap;
+}
+
+.logo{
+ color:white;
+ font-size:20px;
+ font-weight:800;
+ letter-spacing:.2px;
+}
+
+.logo span{
+ color:var(--gold);
+}
+
+nav{
+ display:flex;
+ flex-wrap:wrap;
+ gap:19px;
+}
+
+nav a{
+ color:#e3edf7;
+ font-size:13px;
+ font-weight:600;
+}
+
+nav a:hover{
+ color:var(--gold);
+}
+
+.hero{
+ background:
+ radial-gradient(circle at 85% 20%,rgba(37,134,206,.28),transparent 32%),
+ linear-gradient(125deg,#06172a 0%,#0d3155 55%,#1769aa 100%);
+ color:white;
+ padding:82px 0 90px;
+ overflow:hidden;
+}
+
+.hero-grid{
+ display:grid;
+ grid-template-columns:1.35fr .65fr;
+ gap:35px;
+ align-items:center;
+}
+
+.eyebrow{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+ color:var(--gold);
+ border:1px solid rgba(240,192,64,.4);
+ background:rgba(240,192,64,.09);
+ padding:6px 14px;
+ border-radius:30px;
+ font-size:12px;
+ font-weight:800;
+ letter-spacing:1px;
+ margin-bottom:20px;
+}
+
+.hero h1{
+ font-size:clamp(32px,5vw,53px);
+ line-height:1.22;
+ margin-bottom:20px;
+ letter-spacing:-.8px;
+}
+
+.hero h1 span{
+ color:var(--gold);
+}
+
+.hero-description{
+ color:#dce9f7;
+ max-width:690px;
+ font-size:16px;
+}
+
+.hero-actions{
+ display:flex;
+ flex-wrap:wrap;
+ gap:13px;
+ margin-top:30px;
+}
+
+.btn{
+ display:inline-block;
+ padding:12px 23px;
+ border-radius:8px;
+ font-weight:750;
+ font-size:14px;
+ transition:.2s;
+ border:1px solid transparent;
+}
+
+.btn:hover{
+ transform:translateY(-3px);
+}
+
+.btn-gold{
+ background:var(--gold);
+ color:#071d35;
+}
+
+.btn-light{
+ color:white;
+ border-color:rgba(255,255,255,.55);
+}
+
+.hero-panel{
+ background:rgba(255,255,255,.08);
+ border:1px solid rgba(255,255,255,.17);
+ border-radius:18px;
+ padding:25px;
+ backdrop-filter:blur(8px);
+}
+
+.hero-panel h3{
+ font-size:17px;
+ margin-bottom:15px;
+ color:var(--gold);
+}
+
+.hero-panel-item{
+ padding:12px 0;
+ border-bottom:1px solid rgba(255,255,255,.12);
+ color:#edf5ff;
+ font-size:14px;
+}
+
+.hero-panel-item:last-child{
+ border:0;
+}
+
+.hero-panel-item span{
+ color:var(--gold);
+ margin-right:9px;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:15px;
+ margin-top:-34px;
+ position:relative;
+ z-index:2;
+}
+
+.stat{
+ background:white;
+ padding:21px 14px;
+ text-align:center;
+ border-radius:12px;
+ box-shadow:var(--shadow);
+ border:1px solid var(--border);
+}
+
+.stat strong{
+ display:block;
+ font-size:26px;
+ color:var(--blue);
+ line-height:1.4;
+}
+
+.stat span{
+ color:var(--muted);
+ font-size:12px;
+}
+
+main{
+ padding:50px 0 70px;
+}
+
+.section{
+ margin-bottom:48px;
+ scroll-margin-top:25px;
+}
+
+.section-heading{
+ margin-bottom:23px;
+}
+
+.section-label{
+ color:var(--blue);
+ font-size:11px;
+ font-weight:850;
+ letter-spacing:1.5px;
+ text-transform:uppercase;
+}
+
+.section-heading h2{
+ color:var(--navy);
+ font-size:clamp(23px,3vw,30px);
+ line-height:1.4;
+ margin:5px 0 8px;
+}
+
+.section-heading p{
+ color:var(--muted);
+ font-size:14px;
+ max-width:800px;
+}
+
+.card{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:14px;
+ padding:25px;
+ box-shadow:0 4px 17px rgba(7,29,53,.035);
+}
+
+.intro-grid{
+ display:grid;
+ grid-template-columns:1.2fr .8fr;
+ gap:20px;
+}
+
+.intro-highlight{
+ background:linear-gradient(135deg,#0b2948,#1769aa);
+ color:white;
+ border-radius:14px;
+ padding:26px;
+}
+
+.intro-highlight h3{
+ color:var(--gold);
+ margin-bottom:12px;
+ font-size:19px;
+}
+
+.intro-highlight p{
+ color:#e2edf8;
+ font-size:14px;
+}
+
+.feature-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:17px;
+}
+
+.feature{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:22px;
+ transition:.2s;
+}
+
+.feature:hover{
+ transform:translateY(-4px);
+ box-shadow:var(--shadow);
+}
+
+.feature-icon{
+ font-size:27px;
+ margin-bottom:10px;
+ display:block;
+}
+
+.feature h3{
+ color:var(--navy);
+ font-size:17px;
+ margin-bottom:7px;
+}
+
+.feature p{
+ font-size:13px;
+ color:var(--muted);
+}
+
+.roadmap{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+}
+
+.roadmap-item{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:19px;
+ display:flex;
+ gap:15px;
+}
+
+.roadmap-number{
+ flex-shrink:0;
+ width:42px;
+ height:42px;
+ display:grid;
+ place-items:center;
+ border-radius:10px;
+ background:#eaf4ff;
+ color:var(--blue);
+ font-weight:850;
+}
+
+.roadmap-item h3{
+ color:var(--navy);
+ font-size:16px;
+ margin-bottom:4px;
+}
+
+.roadmap-item p{
+ color:var(--muted);
+ font-size:13px;
+}
+
+.lesson{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:13px;
+ padding:24px;
+ margin-bottom:16px;
+}
+
+.lesson-top{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-bottom:10px;
+}
+
+.lesson-tag{
+ background:#eaf4ff;
+ color:var(--blue);
+ padding:4px 11px;
+ border-radius:5px;
+ font-size:11px;
+ font-weight:800;
+}
+
+.lesson h3{
+ color:var(--navy);
+ font-size:19px;
+ margin-bottom:9px;
+}
+
+.lesson p{
+ color:var(--muted);
+ font-size:14px;
+ margin-bottom:10px;
+}
+
+.lesson ul{
+ padding-left:21px;
+ font-size:14px;
+}
+
+.lesson li{
+ margin:5px 0;
+}
+
+.table-wrap{
+ overflow-x:auto;
+ border:1px solid var(--border);
+ border-radius:10px;
+ margin:18px 0;
+ background:white;
+}
+
+table{
+ width:100%;
+ border-collapse:collapse;
+ min-width:500px;
+}
+
+th,td{
+ padding:12px 15px;
+ border-bottom:1px solid var(--border);
+ text-align:left;
+ font-size:14px;
+}
+
+th{
+ background:var(--navy);
+ color:white;
+ font-weight:700;
+}
+
+tbody tr:nth-child(even){
+ background:#f4f8fc;
+}
+
+.formula-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:13px;
+}
+
+.formula-card{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:10px;
+ padding:17px;
+}
+
+.formula-card h3{
+ color:var(--blue);
+ font-size:15px;
+}
+
+.formula-code{
+ display:block;
+ background:#071d35;
+ color:#b5efc7;
+ padding:11px 13px;
+ margin:9px 0;
+ border-radius:7px;
+ font-family:Consolas,monospace;
+ font-size:13px;
+ overflow-x:auto;
+ white-space:nowrap;
+}
+
+.formula-card p{
+ color:var(--muted);
+ font-size:12px;
+}
+
+.note{
+ background:#fff9e8;
+ border:1px solid #f1dfaa;
+ border-left:4px solid var(--gold);
+ border-radius:8px;
+ padding:16px 19px;
+ margin-top:18px;
+ font-size:14px;
+}
+
+.info{
+ background:#eaf8f1;
+ border:1px solid #ccebdc;
+ border-left:4px solid var(--green);
+ border-radius:8px;
+ padding:16px 19px;
+ margin-top:18px;
+ font-size:14px;
+}
+
+.project-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px;
+}
+
+.project{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:21px;
+}
+
+.project h3{
+ color:var(--navy);
+ font-size:17px;
+ margin-bottom:8px;
+}
+
+.project p{
+ color:var(--muted);
+ font-size:13px;
+}
+
+.project strong{
+ display:block;
+ margin-top:12px;
+ color:var(--blue);
+ font-size:12px;
+}
+
+.shortcut-table td:first-child{
+ color:var(--blue);
+ font-weight:800;
+ font-family:Consolas,monospace;
+}
+
+.practice-list{
+ list-style:none;
+}
+
+.practice-list li{
+ padding:12px 0;
+ border-bottom:1px solid var(--border);
+ font-size:14px;
+}
+
+.practice-list li:last-child{
+ border:0;
+}
+
+.practice-list strong{
+ color:var(--navy);
+}
+
+.check{
+ color:var(--green);
+ font-weight:900;
+ margin-right:9px;
+}
+
+.faq{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:11px;
+ padding:19px 21px;
+ margin-bottom:12px;
+}
+
+.faq h3{
+ color:var(--navy);
+ font-size:16px;
+ margin-bottom:6px;
+}
+
+.faq p{
+ color:var(--muted);
+ font-size:14px;
+}
+
+.resource-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+}
+
+.resource{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:11px;
+ padding:20px;
+}
+
+.resource h3{
+ color:var(--navy);
+ font-size:16px;
+ margin-bottom:7px;
+}
+
+.resource p{
+ font-size:13px;
+ color:var(--muted);
+ margin-bottom:10px;
+}
+
+.resource a{
+ font-size:13px;
+ font-weight:750;
+}
+
+.cta{
+ background:
+ radial-gradient(circle at 90% 20%,rgba(37,134,206,.35),transparent 35%),
+ linear-gradient(120deg,#071d35,#123e68);
+ color:white;
+ padding:42px 25px;
+ text-align:center;
+ border-radius:16px;
+}
+
+.cta h2{
+ font-size:clamp(23px,3vw,30px);
+ margin-bottom:10px;
+}
+
+.cta p{
+ color:#dce9f7;
+ font-size:14px;
+ max-width:700px;
+ margin:0 auto 22px;
+}
+
+.cta-buttons{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:12px;
+}
+
+footer{
+ background:#041426;
+ color:#cbd9e8;
+ padding:32px 0;
+ text-align:center;
+}
+
+footer strong{
+ color:white;
+}
+
+footer p{
+ font-size:13px;
+ margin:6px 0;
+}
+
+footer a{
+ color:var(--gold);
+}
+
+.footer-links{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:18px;
+ margin:15px 0;
+}
+
+.footer-links a{
+ font-size:12px;
+}
+
+@media(max-width:850px){
+ .hero-grid,.intro-grid{
+  grid-template-columns:1fr;
+ }
+ .feature-grid,.project-grid,.resource-grid{
+  grid-template-columns:repeat(2,1fr);
+ }
+}
+
+@media(max-width:650px){
+ .header-inner{
+  padding:14px 0;
+ }
+ nav{
+  gap:10px 14px;
+ }
+ nav a{
+  font-size:12px;
+ }
+ .hero{
+  padding:58px 0 70px;
+ }
+ .hero-panel{
+  padding:20px;
+ }
+ .stats{
+  grid-template-columns:repeat(2,1fr);
+ }
+ .roadmap,.formula-grid,.feature-grid,.project-grid,.resource-grid{
+  grid-template-columns:1fr;
+ }
+ .card,.lesson{
+  padding:18px;
+ }
+ main{
+  padding-top:38px;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+ <div class="container topbar-inner">
+  <span>শিক্ষা • প্রযুক্তি • দক্ষতা উন্নয়ন</span>
+  <span>Learn • Explore • Improve Your Skills</span>
+ </div>
+</div>
+
+<header>
+ <div class="container header-inner">
+  <a href="index.html" class="logo">Md Rifat <span>Ahmed</span></a>
+
+  <nav>
+   <a href="index.html">হোম</a>
+   <a href="about.html">আমার সম্পর্কে</a>
+   <a href="services.html">সেবাসমূহ</a>
+   <a href="freelancing.html">ফ্রিল্যান্সিং</a>
+   <a href="online-income.html">অনলাইন আয়</a>
+   <a href="contact.html">যোগাযোগ</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="container hero-grid">
+
+  <div>
+   <div class="eyebrow">MICROSOFT EXCEL • LEARNING ACADEMY</div>
+
+   <h1>
+    Microsoft Excel শিখুন
+    <span>শুরু থেকে দক্ষতা পর্যন্ত</span>
+   </h1>
+
+   <p class="hero-description">
+    Excel-এর বেসিক থেকে প্রয়োজনীয় Formula, Function, Data Management,
+    অফিসের হিসাব-নিকাশ এবং বাস্তব Spreadsheet তৈরি পর্যন্ত শিখুন
+    সহজ বাংলায়, ধাপে ধাপে।
+   </p>
+
+   <div class="hero-actions">
+    <a href="#learning-path" class="btn btn-gold">শেখা শুরু করুন →</a>
+    <a href="#practical-projects" class="btn btn-light">বাস্তব প্রজেক্ট দেখুন</a>
+   </div>
+  </div>
+
+  <div class="hero-panel">
+   <h3>এই কোর্সে যা শিখবেন</h3>
+
+   <div class="hero-panel-item"><span>✓</span> Excel Basic ও Spreadsheet</div>
+   <div class="hero-panel-item"><span>✓</span> Formula ও Function</div>
+   <div class="hero-panel-item"><span>✓</span> Data Sorting ও Filtering</div>
+   <div class="hero-panel-item"><span>✓</span> Salary ও Result Sheet</div>
+   <div class="hero-panel-item"><span>✓</span> Chart ও Professional Report</div>
+  </div>
+
+ </div>
+</section>
+
+<div class="container">
+ <div class="stats">
+  <div class="stat">
+   <strong>১০+</strong>
+   <span>Learning Modules</span>
+  </div>
+  <div class="stat">
+   <strong>১৫+</strong>
+   <span>Useful Formulas</span>
+  </div>
+  <div class="stat">
+   <strong>৬+</strong>
+   <span>Practical Projects</span>
+  </div>
+  <div class="stat">
+   <strong>Beginner</strong>
+   <span>শুরু থেকে শেখা</span>
+  </div>
+ </div>
+</div>
+
+<main class="container">
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">INTRODUCTION</span>
+  <h2>Microsoft Excel কী এবং কেন শিখবেন?</h2>
+  <p>Spreadsheet-এর মাধ্যমে তথ্য সংরক্ষণ, হিসাব-নিকাশ ও বিশ্লেষণের একটি গুরুত্বপূর্ণ সফটওয়্যার হলো Microsoft Excel।</p>
+ </div>
+
+ <div class="intro-grid">
+  <div class="card">
+   <p>
+    Microsoft Excel হলো Microsoft 365-এর একটি Spreadsheet Application।
+    এটি দিয়ে বিভিন্ন ধরনের তথ্য সাজানো, হিসাব করা, বিশ্লেষণ করা এবং
+    রিপোর্ট তৈরি করা যায়।
+   </p>
+   <br>
+   <p>
+    অফিস, ব্যবসা, শিক্ষা প্রতিষ্ঠান, হিসাবরক্ষণ, Data Entry এবং
+    বিভিন্ন ডিজিটাল কাজের ক্ষেত্রে Excel একটি গুরুত্বপূর্ণ দক্ষতা।
+   </p>
+   <div class="note">
+    <strong>শিক্ষার্থীদের জন্য পরামর্শ:</strong>
+    শুরুতেই কঠিন Formula শেখার প্রয়োজন নেই। প্রথমে Cell, Row, Column
+    এবং সাধারণ হিসাব-নিকাশ বুঝে নিন।
+   </div>
+  </div>
+
+  <div class="intro-highlight">
+   <h3>Excel শেখার মূল উদ্দেশ্য</h3>
+   <p>
+    শুধু সফটওয়্যার চালানো নয়, বরং তথ্য সঠিকভাবে সাজানো,
+    হিসাবের ভুল কমানো, প্রয়োজনীয় রিপোর্ট তৈরি এবং
+    বাস্তব সমস্যার সমাধান করতে শেখাই আমাদের লক্ষ্য।
+   </p>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">BENEFITS</span>
+  <h2>Excel শেখার গুরুত্বপূর্ণ সুবিধা</h2>
+  <p>দৈনন্দিন কাজ থেকে শুরু করে অফিস ও ব্যবসার বিভিন্ন কাজে Excel ব্যবহার করা যায়।</p>
+ </div>
+
+ <div class="feature-grid">
+
+  <div class="feature">
+   <span class="feature-icon">📊</span>
+   <h3>হিসাব-নিকাশ</h3>
+   <p>আয়-ব্যয়, লাভ-ক্ষতি, বিক্রয় ও অন্যান্য হিসাব সহজে তৈরি করুন।</p>
+  </div>
+
+  <div class="feature">
+   <span class="feature-icon">📁</span>
+   <h3>Data Management</h3>
+   <p>নাম, ঠিকানা, তালিকা ও অন্যান্য তথ্য সুন্দরভাবে সংরক্ষণ করুন।</p>
+  </div>
+
+  <div class="feature">
+   <span class="feature-icon">⚙️</span>
+   <h3>Formula & Function</h3>
+   <p>Formula ব্যবহার করে দ্রুত হিসাব ও নির্দিষ্ট কাজ সম্পন্ন করুন।</p>
+  </div>
+
+  <div class="feature">
+   <span class="feature-icon">💼</span>
+   <h3>Office Management</h3>
+   <p>বেতন শিট, কর্মচারীর তালিকা ও অফিস রিপোর্ট তৈরি করুন।</p>
+  </div>
+
+  <div class="feature">
+   <span class="feature-icon">📈</span>
+   <h3>Data Analysis</h3>
+   <p>তথ্য বিশ্লেষণ করে প্রয়োজনীয় Chart ও Summary তৈরি করুন।</p>
+  </div>
+
+  <div class="feature">
+   <span class="feature-icon">🌐</span>
+   <h3>Career Skills</h3>
+   <p>Data Entry, Office Assistant ও Spreadsheet-ভিত্তিক কাজের দক্ষতা বাড়ান।</p>
+  </div>
+
+ </div>
+</section>
+
+<section class="section" id="learning-path">
+ <div class="section-heading">
+  <span class="section-label">LEARNING ROADMAP</span>
+  <h2>Excel শেখার সম্পূর্ণ Learning Roadmap</h2>
+  <p>একটি নির্দিষ্ট ধারাবাহিকতা অনুসরণ করে শিখলে বিষয়গুলো বুঝতে সুবিধা হবে।</p>
+ </div>
+
+ <div class="roadmap">
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">01</div>
+   <div>
+    <h3>Excel পরিচিতি</h3>
+    <p>Workbook, Worksheet, Ribbon, Cell ও Formula Bar পরিচিতি।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">02</div>
+   <div>
+    <h3>Data Entry</h3>
+    <p>Text, Number, Date এবং Spreadsheet-এ তথ্য লেখা।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">03</div>
+   <div>
+    <h3>Formatting</h3>
+    <p>Font, Color, Border, Alignment ও Number Format।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">04</div>
+   <div>
+    <h3>Basic Formula</h3>
+    <p>যোগ, বিয়োগ, গুণ, ভাগ এবং Cell Reference।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">05</div>
+   <div>
+    <h3>Functions</h3>
+    <p>SUM, AVERAGE, COUNT, IF, MAX ও MIN।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">06</div>
+   <div>
+    <h3>Data Management</h3>
+    <p>Sort, Filter, Find, Replace ও Data Validation।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">07</div>
+   <div>
+    <h3>Charts & Reports</h3>
+    <p>Column, Bar, Pie Chart ও রিপোর্ট তৈরি।</p>
+   </div>
+  </div>
+
+  <div class="roadmap-item">
+   <div class="roadmap-number">08</div>
+   <div>
+    <h3>Practical Projects</h3>
+    <p>Salary Sheet, Result Sheet ও Sales Report তৈরি।</p>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">CORE LESSONS</span>
+  <h2>ধাপে ধাপে Microsoft Excel শেখা</h2>
+  <p>প্রতিটি পাঠ পড়ার পাশাপাশি Excel সফটওয়্যারে নিজে অনুশীলন করুন।</p>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 01</span>
+   <span class="lesson-tag">BEGINNER</span>
+  </div>
+  <h3>Excel Interface ও Workbook পরিচিতি</h3>
+  <p>প্রথমে Excel-এর কাজের পরিবেশ ও বিভিন্ন অংশ চিনে নিন।</p>
+  <ul>
+   <li>Microsoft Excel চালু করা।</li>
+   <li>Blank Workbook তৈরি করা।</li>
+   <li>Ribbon, Home Tab ও Insert Tab পরিচিতি।</li>
+   <li>Workbook ও Worksheet-এর পার্থক্য বোঝা।</li>
+   <li>Save ও Save As ব্যবহার করা।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 02</span>
+   <span class="lesson-tag">BEGINNER</span>
+  </div>
+  <h3>Cell, Row, Column ও Data Entry</h3>
+  <p>Spreadsheet-এ তথ্য লেখার মৌলিক নিয়ম শিখুন।</p>
+  <ul>
+   <li>Cell ও Cell Address বোঝা, যেমন A1, B2।</li>
+   <li>Row ও Column নির্বাচন করা।</li>
+   <li>Text, Number ও Date লেখা।</li>
+   <li>Copy, Cut, Paste ও Delete করা।</li>
+   <li>একাধিক Cell নির্বাচন করা।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 03</span>
+   <span class="lesson-tag">BEGINNER</span>
+  </div>
+  <h3>Formatting ও Professional Table Design</h3>
+  <p>তথ্যকে পরিষ্কার, সুন্দর ও সহজে পড়ার উপযোগী করে তুলুন।</p>
+  <ul>
+   <li>Font, Font Size ও Font Color পরিবর্তন।</li>
+   <li>Bold, Italic ও Underline ব্যবহার।</li>
+   <li>Cell Background ও Border তৈরি।</li>
+   <li>Text Alignment ও Wrap Text।</li>
+   <li>Currency, Percentage ও Date Format।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 04</span>
+   <span class="lesson-tag">BASIC FORMULA</span>
+  </div>
+  <h3>Basic Mathematical Formula</h3>
+  <p>Excel-এ হিসাব করার জন্য সাধারণ গাণিতিক Formula শিখুন।</p>
+
+  <div class="formula-code">=A1+B1</div>
+  <div class="formula-code">=A1-B1</div>
+  <div class="formula-code">=A1*B1</div>
+  <div class="formula-code">=A1/B1</div>
+
+  <ul>
+   <li>যোগ, বিয়োগ, গুণ ও ভাগ।</li>
+   <li>Formula সবসময় = চিহ্ন দিয়ে শুরু করা।</li>
+   <li>Cell Reference ব্যবহার করা।</li>
+   <li>Formula অন্য Cell-এ Copy করা।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 05</span>
+   <span class="lesson-tag">FUNCTIONS</span>
+  </div>
+  <h3>গুরুত্বপূর্ণ Excel Functions</h3>
+  <p>নির্দিষ্ট কাজ দ্রুত করার জন্য Function ব্যবহার শিখুন।</p>
+  <ul>
+   <li>SUM, AVERAGE ও COUNT।</li>
+   <li>MAX ও MIN।</li>
+   <li>IF ও COUNTIF।</li>
+   <li>SUMIF ও COUNTA।</li>
+   <li>ROUND ও CONCAT।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 06</span>
+   <span class="lesson-tag">DATA MANAGEMENT</span>
+  </div>
+  <h3>Sort, Filter ও Data Management</h3>
+  <p>অনেক তথ্যের মধ্য থেকে প্রয়োজনীয় তথ্য খুঁজে বের করুন।</p>
+  <ul>
+   <li>A to Z এবং Z to A Sort।</li>
+   <li>Smallest to Largest এবং Largest to Smallest।</li>
+   <li>Filter ব্যবহার করে নির্দিষ্ট তথ্য দেখা।</li>
+   <li>Find ও Replace ব্যবহার করা।</li>
+   <li>Duplicate Data শনাক্ত করার প্রাথমিক ধারণা।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 07</span>
+   <span class="lesson-tag">REPORTING</span>
+  </div>
+  <h3>Chart, Graph ও Data Visualization</h3>
+  <p>সংখ্যা ও তথ্যকে সহজে বোঝার জন্য চার্ট তৈরি করুন।</p>
+  <ul>
+   <li>Data Selection করা।</li>
+   <li>Insert Chart ব্যবহার করা।</li>
+   <li>Column ও Bar Chart।</li>
+   <li>Pie Chart।</li>
+   <li>Chart Title ও Data Labels।</li>
+  </ul>
+ </div>
+
+ <div class="lesson">
+  <div class="lesson-top">
+   <span class="lesson-tag">MODULE 08</span>
+   <span class="lesson-tag">WORKPLACE</span>
+  </div>
+  <h3>Page Setup, Print ও PDF</h3>
+  <p>নিজের তৈরি Spreadsheet সঠিকভাবে Print বা PDF হিসেবে সংরক্ষণ করুন।</p>
+  <ul>
+   <li>Page Orientation ও Paper Size।</li>
+   <li>Margins ও Print Area।</li>
+   <li>Print Preview।</li>
+   <li>Save as PDF।</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section" id="formulas">
+ <div class="section-heading">
+  <span class="section-label">FORMULA REFERENCE</span>
+  <h2>প্রয়োজনীয় Excel Formula Reference</h2>
+  <p>নিচের Formula-গুলো নিয়মিত অনুশীলন করলে সাধারণ Spreadsheet-এর কাজ সহজ হবে।</p>
+ </div>
+
+ <div class="formula-grid">
+
+  <div class="formula-card">
+   <h3>SUM — যোগফল</h3>
+   <code class="formula-code">=SUM(B2:B10)</code>
+   <p>নির্বাচিত সংখ্যাগুলোর মোট যোগফল বের করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>AVERAGE — গড়</h3>
+   <code class="formula-code">=AVERAGE(B2:B10)</code>
+   <p>নির্বাচিত সংখ্যার গড় নির্ণয় করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>MAX — সর্বোচ্চ</h3>
+   <code class="formula-code">=MAX(B2:B10)</code>
+   <p>সবচেয়ে বড় সংখ্যাটি বের করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>MIN — সর্বনিম্ন</h3>
+   <code class="formula-code">=MIN(B2:B10)</code>
+   <p>সবচেয়ে ছোট সংখ্যাটি বের করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>COUNT — সংখ্যা গণনা</h3>
+   <code class="formula-code">=COUNT(B2:B10)</code>
+   <p>সংখ্যাযুক্ত Cell গণনা করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>COUNTA — পূর্ণ Cell গণনা</h3>
+   <code class="formula-code">=COUNTA(A2:A10)</code>
+   <p>খালি নয় এমন Cell গণনা করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>IF — শর্ত অনুযায়ী ফলাফল</h3>
+   <code class="formula-code">=IF(B2>=40,"Pass","Fail")</code>
+   <p>শর্ত সত্য বা মিথ্যা অনুযায়ী ফলাফল দেয়।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>COUNTIF — শর্ত অনুযায়ী গণনা</h3>
+   <code class="formula-code">=COUNTIF(B2:B10,">=40")</code>
+   <p>নির্দিষ্ট শর্ত পূরণকারী Cell গণনা করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>SUMIF — শর্ত অনুযায়ী যোগ</h3>
+   <code class="formula-code">=SUMIF(A2:A10,"Food",B2:B10)</code>
+   <p>নির্দিষ্ট শর্ত পূরণকারী তথ্যের যোগফল বের করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>ROUND — দশমিক নিয়ন্ত্রণ</h3>
+   <code class="formula-code">=ROUND(B2,2)</code>
+   <p>সংখ্যাকে নির্দিষ্ট দশমিক ঘরে সাজায়।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>CONCAT — Text যুক্ত করা</h3>
+   <code class="formula-code">=CONCAT(A2," ",B2)</code>
+   <p>একাধিক Text একসঙ্গে যুক্ত করে।</p>
+  </div>
+
+  <div class="formula-card">
+   <h3>TODAY — বর্তমান তারিখ</h3>
+   <code class="formula-code">=TODAY()</code>
+   <p>বর্তমান তারিখ প্রদর্শন করে।</p>
+  </div>
+
+ </div>
+
+ <div class="note">
+  <strong>Formula Tip:</strong>
+  কিছু Excel Regional Settings-এ কমা (,) এর পরিবর্তে সেমিকোলন (;)
+  প্রয়োজন হতে পারে। Formula-তে Cell Range সঠিকভাবে নির্বাচন করুন।
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">PRACTICAL EXAMPLE</span>
+  <h2>বাস্তব উদাহরণ: শিক্ষার্থীদের Result Sheet</h2>
+  <p>Excel ব্যবহার করে একটি সাধারণ শিক্ষার্থী ফলাফল তালিকা তৈরি করা যায়।</p>
+ </div>
+
+ <div class="card">
+  <p><strong>নমুনা ডেটা:</strong></p>
+
+  <div class="table-wrap">
+   <table>
+    <thead>
+     <tr>
+      <th>নাম</th>
+      <th>বাংলা</th>
+      <th>ইংরেজি</th>
+      <th>গণিত</th>
+      <th>মোট</th>
+     </tr>
+    </thead>
+    <tbody>
+     <tr>
+      <td>রহিম</td>
+      <td>75</td>
+      <td>80</td>
+      <td>85</td>
+      <td>240</td>
+     </tr>
+     <tr>
+      <td>করিম</td>
+      <td>65</td>
+      <td>70</td>
+      <td>75</td>
+      <td>210</td>
+     </tr>
+     <tr>
+      <td>সুমাইয়া</td>
+      <td>85</td>
+      <td>90</td>
+      <td>88</td>
+      <td>263</td>
+     </tr>
+    </tbody>
+   </table>
+  </div>
+
+  <p><strong>মোট নম্বরের Formula:</strong></p>
+  <code class="formula-code">=SUM(B2:D2)</code>
+
+  <p><strong>গড় নম্বরের Formula:</strong></p>
+  <code class="formula-code">=AVERAGE(B2:D2)</code>
+
+  <p><strong>Pass / Fail-এর একটি সাধারণ Formula:</strong></p>
+  <code class="formula-code">=IF(E2>=120,"Pass","Fail")</code>
+
+  <div class="info">
+   এটি কেবল শেখার জন্য একটি উদাহরণ। বাস্তব পরীক্ষার ফল নির্ধারণে
+   প্রতিষ্ঠানের নির্ধারিত নিয়ম অনুসরণ করতে হবে।
+  </div>
+ </div>
+</section>
+
+<section class="section" id="practical-projects">
+ <div class="section-heading">
+  <span class="section-label">REAL-WORLD PROJECTS</span>
+  <h2>Excel দিয়ে যেসব বাস্তব Project তৈরি করতে শিখবেন</h2>
+  <p>নিজের দক্ষতা যাচাইয়ের জন্য নিচের Project-গুলো তৈরি করার চেষ্টা করুন।</p>
+ </div>
+
+ <div class="project-grid">
+
+  <div class="project">
+   <h3>📋 Student Result Sheet</h3>
+   <p>শিক্ষার্থীদের নাম, বিষয়ভিত্তিক নম্বর, মোট নম্বর, গড় ও ফলাফল তৈরি।</p>
+   <strong>SKILL: SUM • AVERAGE • IF</strong>
+  </div>
+
+  <div class="project">
+   <h3>💰 Monthly Expense Sheet</h3>
+   <p>দৈনিক খরচ, খরচের ধরন এবং মাসিক মোট ব্যয়ের হিসাব।</p>
+   <strong>SKILL: SUM • Formatting</strong>
+  </div>
+
+  <div class="project">
+   <h3>🏢 Employee Salary Sheet</h3>
+   <p>কর্মচারীর বেতন, ভাতা, কর্তন এবং মোট প্রদেয় বেতনের তালিকা।</p>
+   <strong>SKILL: Formula • IF</strong>
+  </div>
+
+  <div class="project">
+   <h3>🛒 Sales Report</h3>
+   <p>পণ্য বিক্রয়, পরিমাণ, মূল্য এবং মোট বিক্রয়ের হিসাব।</p>
+   <strong>SKILL: SUM • Sort • Filter</strong>
+  </div>
+
+  <div class="project">
+   <h3>📦 Stock Management</h3>
+   <p>পণ্যের নাম, ক্রয়, বিক্রয় ও বর্তমান মজুতের তালিকা।</p>
+   <strong>SKILL: Formula • Data Management</strong>
+  </div>
+
+  <div class="project">
+   <h3>📊 Monthly Business Report</h3>
+   <p>মাসভিত্তিক বিক্রয় ও খরচের Summary এবং Chart তৈরি।</p>
+   <strong>SKILL: Chart • Analysis</strong>
+  </div>
+
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">KEYBOARD SHORTCUTS</span>
+  <h2>প্রয়োজনীয় Excel Keyboard Shortcuts</h2>
+  <p>Keyboard Shortcut ব্যবহার করলে কাজের গতি বাড়াতে সুবিধা হয়।</p>
+ </div>
+
+ <div class="table-wrap">
+  <table class="shortcut-table">
+   <thead>
+    <tr>
+     <th>Shortcut</th>
+     <th>কাজ</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr><td>Ctrl + N</td><td>নতুন Workbook তৈরি</td></tr>
+    <tr><td>Ctrl + O</td><td>ফাইল খুলুন</td></tr>
+    <tr><td>Ctrl + S</td><td>ফাইল Save করুন</td></tr>
+    <tr><td>Ctrl + C</td><td>Copy</td></tr>
+    <tr><td>Ctrl + V</td><td>Paste</td></tr>
+    <tr><td>Ctrl + X</td><td>Cut</td></tr>
+    <tr><td>Ctrl + Z</td><td>Undo</td></tr>
+    <tr><td>Ctrl + Y</td><td>Redo</td></tr>
+    <tr><td>Ctrl + B</td><td>Bold</td></tr>
+    <tr><td>Ctrl + F</td><td>Find</td></tr>
+    <tr><td>Ctrl + H</td><td>Replace</td></tr>
+    <tr><td>Ctrl + P</td><td>Print</td></tr>
+    <tr><td>F2</td><td>নির্বাচিত Cell Edit</td></tr>
+    <tr><td>Ctrl + 1</td><td>Format Cells</td></tr>
+   </tbody>
+  </table>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">7-DAY STUDY PLAN</span>
+  <h2>৭ দিনের Excel Practice Plan</h2>
+  <p>প্রতিদিন অল্প সময় হলেও নিয়মিত অনুশীলন করার চেষ্টা করুন।</p>
+ </div>
+
+ <div class="card">
+  <ul class="practice-list">
+   <li><span class="check">✓</span><strong>দিন ১:</strong> Excel Interface, Workbook ও Worksheet পরিচিতি।</li>
+   <li><span class="check">✓</span><strong>দিন ২:</strong> Cell, Row, Column ও Data Entry অনুশীলন।</li>
+   <li><span class="check">✓</span><strong>দিন ৩:</strong> Formatting ও সুন্দর Table তৈরি।</li>
+   <li><span class="check">✓</span><strong>দিন ৪:</strong> Basic Formula এবং SUM Function।</li>
+   <li><span class="check">✓</span><strong>দিন ৫:</strong> AVERAGE, COUNT, MAX, MIN ও IF।</li>
+   <li><span class="check">✓</span><strong>দিন ৬:</strong> Sort, Filter ও Chart তৈরি।</li>
+   <li><span class="check">✓</span><strong>দিন ৭:</strong> নিজের একটি সম্পূর্ণ Practical Project তৈরি।</li>
+  </ul>
+
+  <div class="info">
+   প্রতিদিন ৩০–৬০ মিনিট অনুশীলনের লক্ষ্য রাখতে পারেন।
+   আপনার শেখার গতি অনুযায়ী প্রতিটি বিষয় বেশি সময় নিয়ে অনুশীলন করুন।
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">SKILL ASSESSMENT</span>
+  <h2>নিজের Excel দক্ষতা যাচাই করুন</h2>
+  <p>নিচের কাজগুলো নিজে করতে পারছেন কি না পরীক্ষা করুন।</p>
+ </div>
+
+ <div class="card">
+  <ul class="practice-list">
+   <li><span class="check">✓</span> নতুন Workbook তৈরি ও Save করতে পারি।</li>
+   <li><span class="check">✓</span> Cell, Row ও Column ব্যবহার করতে পারি।</li>
+   <li><span class="check">✓</span> সুন্দর Table তৈরি করতে পারি।</li>
+   <li><span class="check">✓</span> Basic Formula ব্যবহার করতে পারি।</li>
+   <li><span class="check">✓</span> SUM ও AVERAGE ব্যবহার করতে পারি।</li>
+   <li><span class="check">✓</span> IF Function ব্যবহার করতে পারি।</li>
+   <li><span class="check">✓</span> Sort ও Filter করতে পারি।</li>
+   <li><span class="check">✓</span> সাধারণ Chart তৈরি করতে পারি।</li>
+   <li><span class="check">✓</span> Spreadsheet Print ও PDF করতে পারি।</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">LEARNING RESOURCES</span>
+  <h2>Excel শেখার প্রয়োজনীয় অফিসিয়াল রিসোর্স</h2>
+  <p>আরও বিস্তারিত শেখার জন্য Microsoft-এর নিজস্ব শিক্ষামূলক রিসোর্স ব্যবহার করুন।</p>
+ </div>
+
+ <div class="resource-grid">
+
+  <div class="resource">
+   <h3>Microsoft Excel</h3>
+   <p>Excel-এর অফিসিয়াল সফটওয়্যার ও ফিচার সম্পর্কে জানুন।</p>
+   <a href="https://www.microsoft.com/microsoft-365/excel" target="_blank" rel="noopener noreferrer">Visit Microsoft Excel →</a>
+  </div>
+
+  <div class="resource">
+   <h3>Microsoft Excel Help</h3>
+   <p>Excel ব্যবহার, Formula ও বিভিন্ন ফিচার সম্পর্কে সহায়তা নিন।</p>
+   <a href="https://support.microsoft.com/excel" target="_blank" rel="noopener noreferrer">Visit Microsoft Support →</a>
+  </div>
+
+  <div class="resource">
+   <h3>Google Sheets</h3>
+   <p>বিকল্প Spreadsheet Software সম্পর্কে জানুন ও অনুশীলন করুন।</p>
+   <a href="https://sheets.google.com/" target="_blank" rel="noopener noreferrer">Visit Google Sheets →</a>
+  </div>
+
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-heading">
+  <span class="section-label">FAQ</span>
+  <h2>সাধারণ প্রশ্ন ও উত্তর</h2>
+  <p>Microsoft Excel শেখার বিষয়ে নতুনদের কিছু সাধারণ প্রশ্ন।</p>
+ </div>
+
+ <div class="faq">
+  <h3>১. একদম নতুন কেউ কি Excel শিখতে পারবেন?</h3>
+  <p>অবশ্যই। কম্পিউটারের সাধারণ ব্যবহার জানা থাকলে একদম বেসিক থেকে Excel শেখা সম্ভব।</p>
+ </div>
+
+ <div class="faq">
+  <h3>২. Excel শেখার জন্য কি কম্পিউটার প্রয়োজন?</h3>
+  <p>মোবাইলে কিছু বিষয় অনুশীলন করা যায়। তবে Formula, Formatting ও বড় Spreadsheet তৈরির জন্য কম্পিউটার বেশি উপযোগী।</p>
+ </div>
+
+ <div class="faq">
+  <h3>৩. Excel শিখতে কতদিন সময় লাগে?</h3>
+  <p>সময় নির্ভর করে অনুশীলন ও শেখার গতির ওপর। প্রাথমিক বিষয় কয়েক সপ্তাহে শেখা সম্ভব। উন্নত দক্ষতার জন্য আরও নিয়মিত অনুশীলন প্রয়োজন।</p>
+ </div>
+
+ <div class="faq">
+  <h3>৪. Excel দিয়ে কি Freelancing করা যায়?</h3>
+  <p>Excel দক্ষতা Data Entry, Spreadsheet Formatting, Data Cleaning ও Report Preparation-এর মতো কাজে সহায়তা করতে পারে। তবে বাস্তব দক্ষতা ও কাজের নমুনা তৈরি করা জরুরি।</p>
+ </div>
+
+ <div class="faq">
+  <h3>৫. Excel এবং Google Sheets কি একই?</h3>
+  <p>দুটিই Spreadsheet Software। অনেক কাজের ক্ষেত্রে মিল থাকলেও ফিচার ও ব্যবহারের পদ্ধতিতে কিছু পার্থক্য রয়েছে।</p>
+ </div>
+
+ <div class="faq">
+  <h3>৬. Excel Formula কাজ না করলে কী করব?</h3>
+  <p>Cell Reference, Formula Syntax, Data Type এবং আপনার Excel-এর Regional Settings পরীক্ষা করুন। কিছু ক্ষেত্রে কমার পরিবর্তে সেমিকোলন প্রয়োজন হতে পারে।</p>
+ </div>
+</section>
+
+<section class="section">
+ <div class="cta">
+  <h2>আজ থেকেই Excel শেখা শুরু করুন</h2>
+  <p>
+   একটি নতুন দক্ষতা অর্জনের জন্য নিয়মিত শেখা ও অনুশীলন করুন।
+   ছোট ছোট Practical Project তৈরি করে নিজের কাজের অভিজ্ঞতা বাড়ান।
+  </p>
+
+  <div class="cta-buttons">
+   <a href="data-entry.html" class="btn btn-gold">Data Entry শিখুন</a>
+   <a href="freelancing.html" class="btn btn-light">Freelancing গাইড</a>
+   <a href="contact.html" class="btn btn-light">যোগাযোগ করুন</a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+
+  <p><strong>Md Rifat Ahmed – Personal & Online Business</strong></p>
+
+  <p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+
+  <p>Learn • Explore • Improve Your Skills • Get Things Done</p>
+
+  <div class="footer-links">
+   <a href="index.html">হোম</a>
+   <a href="about.html">আমার সম্পর্কে</a>
+   <a href="services.html">সেবাসমূহ</a>
+   <a href="privacy-policy.html">Privacy Policy</a>
+   <a href="contact.html">যোগাযোগ</a>
+  </div>
+
+  <p>যোগাযোগ: <a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
+
+  <p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
+
+ </div>
+</footer>
+
+</body>
+</html>
