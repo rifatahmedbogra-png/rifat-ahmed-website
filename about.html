@@ -6,10 +6,8 @@
 
 <title>আমার সম্পর্কে | About Me - Md Rifat Ahmed</title>
 
-<meta name="description" content="Md Rifat Ahmed সম্পর্কে জানুন। তাঁর ব্যক্তিগত ওয়েবসাইট, লক্ষ্য, অনলাইন ব্যবসা, প্রযুক্তি, ফ্রিল্যান্সিং, ডিজিটাল মার্কেটিং, শিক্ষা, ওয়েবসাইট তৈরি ও ডিজিটাল টুলস সম্পর্কে জানুন।">
-
-<meta name="keywords" content="Md Rifat Ahmed, About Me, Rifat Ahmed, Online Business, Freelancing, Digital Marketing, Technology, Education, Website Creation, Rifat Tools">
-
+<meta name="description" content="Md Rifat Ahmed সম্পর্কে জানুন। প্রযুক্তি, অনলাইন ব্যবসা, ফ্রিল্যান্সিং, ডিজিটাল মার্কেটিং, শিক্ষা ও ডিজিটাল টুলস নিয়ে আমার উদ্যোগ ও লক্ষ্য।">
+<meta name="keywords" content="Md Rifat Ahmed, About Me, Online Business, Freelancing, Digital Marketing, Technology, Education, Website Creation, Rifat Tools">
 <meta name="author" content="Md Rifat Ahmed">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#071d35">
@@ -17,6 +15,19 @@
 <link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/about.html">
 
 <style>
+:root{
+    --navy:#071d35;
+    --blue:#1769aa;
+    --light-blue:#2196c8;
+    --gold:#f0c040;
+    --text:#263445;
+    --muted:#607286;
+    --background:#f3f7fb;
+    --white:#ffffff;
+    --border:#e1eaf2;
+    --shadow:0 8px 28px rgba(7,29,53,.08);
+}
+
 *{
     margin:0;
     padding:0;
@@ -29,39 +40,93 @@ html{
 
 body{
     font-family:Arial,Helvetica,"Noto Sans Bengali",sans-serif;
-    background:#f4f7fb;
-    color:#263445;
+    background:var(--background);
+    color:var(--text);
     line-height:1.8;
 }
 
+a{
+    transition:.25s ease;
+}
+
+.skip-link{
+    position:absolute;
+    left:-9999px;
+    top:10px;
+    background:var(--gold);
+    color:var(--navy);
+    padding:10px 15px;
+    z-index:1000;
+}
+
+.skip-link:focus{
+    left:10px;
+}
+
+.cover-slider{
+    width:100%;
+    height:300px;
+    position:relative;
+    overflow:hidden;
+    background:var(--navy);
+}
+
+.cover-slide{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:opacity 1s ease;
+}
+
+.cover-slide.active{
+    opacity:1;
+}
+
+.cover-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg,rgba(7,29,53,.75),rgba(7,29,53,.12));
+    z-index:1;
+}
+
 header{
-    background:linear-gradient(135deg,#071d35,#1769aa,#2196c8);
-    color:#fff;
+    background:linear-gradient(135deg,var(--navy),#123e66,var(--blue));
+    color:var(--white);
     text-align:center;
-    padding:50px 20px;
+    padding:55px 20px 48px;
+}
+
+.header-content{
+    max-width:900px;
+    margin:auto;
 }
 
 header h1{
-    font-size:34px;
-    margin-bottom:8px;
-    letter-spacing:.5px;
+    font-size:clamp(28px,5vw,43px);
+    letter-spacing:1px;
+    margin-bottom:5px;
 }
 
 header h2{
-    font-size:19px;
+    font-size:20px;
     color:#ffe08a;
-    margin-bottom:12px;
+    font-weight:600;
+    margin-bottom:15px;
 }
 
 header p{
+    color:#e6f2fc;
     font-size:16px;
-    color:#e5f4ff;
 }
 
 .tagline{
-    margin-top:15px;
+    color:#ffe08a !important;
     font-weight:bold;
-    color:#ffe08a;
+    font-size:18px !important;
+    margin-top:18px;
 }
 
 nav{
@@ -69,224 +134,266 @@ nav{
     display:flex;
     justify-content:center;
     flex-wrap:wrap;
-    padding:12px 10px;
     gap:7px;
+    padding:13px 12px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 3px 12px rgba(0,0,0,.12);
 }
 
 nav a{
     color:#fff;
     text-decoration:none;
     padding:8px 13px;
-    border-radius:5px;
+    border-radius:6px;
     font-size:14px;
-    transition:.3s;
 }
 
-nav a:hover{
-    background:#2196c8;
+nav a:hover,
+nav a.current{
+    background:var(--blue);
+    color:#fff;
 }
 
 .container{
-    max-width:1100px;
+    width:min(1120px,calc(100% - 36px));
     margin:35px auto;
-    padding:0 18px;
 }
 
-.cover-slider{
-    width:100%;
-    max-width:1050px;
-    height:280px;
-    margin:25px auto;
-    position:relative;
-    overflow:hidden;
-    border-radius:14px;
-    background:#102a43;
-    box-shadow:0 5px 20px rgba(0,0,0,.12);
+.intro-banner{
+    background:linear-gradient(135deg,#fff,#eaf4fc);
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:30px;
+    margin-bottom:25px;
+    box-shadow:var(--shadow);
+    text-align:center;
 }
 
-.cover-slide{
-    position:absolute;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    top:0;
-    left:0;
-    opacity:0;
-    transition:opacity 1s ease-in-out;
+.intro-banner .welcome{
+    color:var(--blue);
+    font-size:15px;
+    font-weight:bold;
+    letter-spacing:.5px;
+    margin-bottom:8px;
 }
 
-.cover-slide.active{
-    opacity:1;
+.intro-banner h2{
+    color:var(--navy);
+    font-size:27px;
+    margin-bottom:12px;
+}
+
+.intro-banner p{
+    max-width:800px;
+    margin:0 auto;
+    color:var(--muted);
 }
 
 .section{
-    background:#fff;
-    padding:30px;
+    background:var(--white);
+    padding:32px;
     margin-bottom:25px;
-    border-radius:12px;
-    box-shadow:0 4px 18px rgba(0,0,0,.06);
-    border-left:4px solid #2196c8;
+    border:1px solid var(--border);
+    border-radius:14px;
+    box-shadow:var(--shadow);
 }
 
-.section h2{
-    color:#123b60;
+.section-heading{
+    margin-bottom:22px;
+    padding-bottom:13px;
+    border-bottom:2px solid #e8eff6;
+    position:relative;
+}
+
+.section-heading:after{
+    content:"";
+    display:block;
+    width:65px;
+    height:3px;
+    background:var(--gold);
+    position:absolute;
+    bottom:-2px;
+    left:0;
+}
+
+.section-heading h2{
+    color:var(--navy);
     font-size:24px;
-    margin-bottom:18px;
-    padding-bottom:10px;
-    border-bottom:2px solid #e5edf5;
+    line-height:1.5;
 }
 
 .section h3{
-    color:#1769aa;
+    color:var(--blue);
     font-size:19px;
-    margin-bottom:9px;
+    margin:18px 0 8px;
 }
 
 .section p{
-    font-size:16px;
     margin-bottom:14px;
+    font-size:16px;
     text-align:justify;
 }
 
 .english{
-    color:#526477;
-    font-size:15px;
-    padding-left:14px;
-    border-left:2px solid #d5e5f2;
-    margin-top:10px;
+    color:var(--muted);
+    font-size:15px !important;
+    padding-left:15px;
+    border-left:3px solid #d7e7f4;
+    margin-top:12px;
 }
 
 .topic-grid{
     display:grid;
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns:repeat(2,minmax(0,1fr));
     gap:18px;
-    margin-top:20px;
+    margin-top:22px;
 }
 
 .topic-card{
-    background:#f5f9fd;
-    border:1px solid #e1ebf4;
-    border-radius:10px;
-    padding:20px;
-    transition:.3s;
+    background:#f7fafe;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px;
+    transition:.25s ease;
 }
 
 .topic-card:hover{
     transform:translateY(-4px);
-    box-shadow:0 5px 15px rgba(20,75,120,.10);
-    border-color:#2196c8;
+    box-shadow:0 9px 22px rgba(23,105,170,.11);
+    border-color:#9bc9e8;
+}
+
+.card-number{
+    display:inline-block;
+    background:#e4f1fb;
+    color:var(--blue);
+    font-weight:bold;
+    padding:3px 11px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:9px;
 }
 
 .topic-card h3{
+    color:var(--navy);
     font-size:18px;
-    margin-bottom:10px;
+    margin:0 0 9px;
 }
 
 .topic-card p{
     font-size:15px;
+    color:var(--muted);
     margin-bottom:12px;
+    text-align:left;
 }
 
 .topic-link{
     display:inline-block;
-    color:#1769aa;
-    font-weight:bold;
+    color:var(--blue);
     text-decoration:none;
-    border-bottom:1px solid #1769aa;
-    margin-top:5px;
+    font-weight:bold;
+    border-bottom:1px solid #8bb9dc;
+    padding-bottom:2px;
 }
 
 .topic-link:hover{
-    color:#102a43;
-    border-color:#102a43;
-}
-
-.highlight{
-    background:#fff8e5;
-    border-left:4px solid #f0c040;
-    padding:20px;
-    border-radius:9px;
-    margin-top:18px;
-}
-
-.highlight h3{
-    color:#805d08;
+    color:var(--navy);
+    border-color:var(--gold);
 }
 
 .feature-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:16px;
+    gap:17px;
     margin-top:20px;
 }
 
 .feature{
-    background:#f5f9fd;
-    padding:20px;
-    border:1px solid #e1ebf4;
-    border-radius:10px;
+    background:#f7fafe;
+    border:1px solid var(--border);
+    padding:22px;
+    border-radius:12px;
 }
 
 .feature h3{
-    color:#1769aa;
+    color:var(--blue);
     font-size:18px;
+    margin:0 0 8px;
 }
 
 .feature p{
     font-size:15px;
-    margin-top:8px;
-}
-
-.step-list{
-    margin:15px 0 10px 25px;
-}
-
-.step-list li{
+    color:var(--muted);
     margin-bottom:10px;
+    text-align:left;
+}
+
+.highlight{
+    background:#fff9e9;
+    border:1px solid #f5e4ae;
+    border-left:5px solid var(--gold);
+    border-radius:10px;
+    padding:22px;
+    margin-top:22px;
+}
+
+.highlight h3{
+    color:#79590b;
+    margin:0 0 8px;
+}
+
+.highlight p{
+    margin-bottom:5px;
+}
+
+.principle-list{
+    padding-left:23px;
+    margin:12px 0;
+}
+
+.principle-list li{
+    margin-bottom:9px;
     padding-left:5px;
 }
 
 .contact-box{
-    background:linear-gradient(135deg,#102a43,#1769aa);
+    background:linear-gradient(135deg,var(--navy),#15558b,var(--blue));
     color:#fff;
-    padding:35px 25px;
-    border-radius:12px;
+    padding:38px 25px;
+    border-radius:15px;
     text-align:center;
-    margin-bottom:25px;
+    margin-bottom:28px;
+    box-shadow:var(--shadow);
 }
 
 .contact-box h2{
+    font-size:25px;
     color:#fff;
-    border-bottom:1px solid rgba(255,255,255,.25);
-    margin-bottom:18px;
-    padding-bottom:12px;
+    margin-bottom:15px;
 }
 
 .contact-box p{
-    text-align:center;
     margin-bottom:12px;
 }
 
-.contact-box a{
+.contact-box a:not(.button){
     color:#ffe08a;
-    text-decoration:none;
     font-weight:bold;
-}
-
-.contact-box a:hover{
-    text-decoration:underline;
+    text-decoration:none;
+    overflow-wrap:anywhere;
 }
 
 .button{
     display:inline-block;
-    background:#f0c040;
-    color:#071d35 !important;
-    padding:11px 23px;
+    background:var(--gold);
+    color:var(--navy);
+    padding:11px 24px;
     border-radius:7px;
     text-decoration:none;
     font-weight:bold;
-    margin-top:12px;
-    transition:.3s;
+    margin-top:14px;
 }
 
 .button:hover{
@@ -295,10 +402,10 @@ nav a:hover{
 }
 
 footer{
-    background:#071d35;
+    background:var(--navy);
     color:#fff;
     text-align:center;
-    padding:30px 15px;
+    padding:32px 15px;
     margin-top:40px;
 }
 
@@ -306,8 +413,8 @@ footer{
     display:flex;
     justify-content:center;
     flex-wrap:wrap;
-    gap:15px;
-    margin-bottom:18px;
+    gap:10px 18px;
+    margin-bottom:20px;
 }
 
 .footer-links a{
@@ -327,70 +434,90 @@ footer p{
 
 .copyright{
     color:#b8c9d9;
+    margin-top:15px;
 }
 
-@media(max-width:650px){
-
-    header{
-        padding:35px 15px;
+@media(max-width:700px){
+    .cover-slider{
+        height:180px;
     }
 
-    header h1{
-        font-size:26px;
+    header{
+        padding:38px 15px;
+    }
+
+    header h2{
+        font-size:17px;
     }
 
     header p{
         font-size:14px;
     }
 
+    .tagline{
+        font-size:16px !important;
+    }
+
     nav{
+        position:relative;
         gap:4px;
     }
 
     nav a{
         padding:7px 9px;
-        font-size:13px;
+        font-size:12px;
     }
 
     .container{
+        width:calc(100% - 22px);
         margin:20px auto;
-        padding:0 12px;
     }
 
     .section{
-        padding:20px 17px;
-        margin-bottom:18px;
+        padding:21px 17px;
+        margin-bottom:17px;
     }
 
-    .section h2{
+    .section-heading h2{
         font-size:21px;
-    }
-
-    .section h3{
-        font-size:17px;
     }
 
     .section p{
         font-size:15px;
+        text-align:left;
+    }
+
+    .intro-banner{
+        padding:23px 17px;
+    }
+
+    .intro-banner h2{
+        font-size:23px;
     }
 
     .topic-grid{
         grid-template-columns:1fr;
-        gap:12px;
+        gap:13px;
     }
 
     .topic-card{
-        padding:17px;
-    }
-
-    .cover-slider{
-        height:160px;
-        margin:15px auto;
-        border-radius:9px;
+        padding:18px;
     }
 
     .contact-box{
-        padding:25px 17px;
+        padding:28px 17px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+    html{
+        scroll-behavior:auto;
+    }
+
+    *,
+    *:before,
+    *:after{
+        transition:none !important;
     }
 }
 </style>
@@ -398,10 +525,10 @@ footer p{
 
 <body>
 
+<a class="skip-link" href="#main-content">মূল কনটেন্টে যান</a>
+
 <!-- Cover Photo Slider -->
-
 <div class="cover-slider" aria-label="ওয়েবসাইটের কভার ছবি">
-
     <img src="cover-slide-1.png"
          class="cover-slide active"
          alt="Md Rifat Ahmed Cover Photo 1">
@@ -410,50 +537,57 @@ footer p{
          class="cover-slide"
          alt="Md Rifat Ahmed Cover Photo 2">
 
+    <div class="cover-overlay"></div>
 </div>
 
 <!-- Header -->
-
 <header>
+    <div class="header-content">
+        <h1>MD RIFAT AHMED</h1>
+        <h2>Personal & Online Business</h2>
 
-    <h1>MD RIFAT AHMED</h1>
+        <p>একটি ব্যক্তিগত ও শিক্ষামূলক ডিজিটাল প্ল্যাটফর্ম</p>
 
-    <h2>Personal & Online Business</h2>
+        <p class="tagline">
+            শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
+        </p>
 
-    <p>
-        একটি ব্যক্তিগত ও শিক্ষামূলক ডিজিটাল প্ল্যাটফর্ম
-    </p>
-
-    <p class="tagline">
-        শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
-    </p>
-
-    <p>
-        Learn • Explore • Improve Your Skills • Get Things Done
-    </p>
-
+        <p>
+            Learn • Explore • Improve Your Skills • Get Things Done
+        </p>
+    </div>
 </header>
 
 <!-- Navigation -->
-
-<nav>
+<nav aria-label="প্রধান নেভিগেশন">
     <a href="index.html">হোম | Home</a>
-    <a href="about.html">আমার সম্পর্কে | About</a>
+    <a href="about.html" class="current" aria-current="page">আমার সম্পর্কে | About</a>
     <a href="services.html">সেবাসমূহ | Services</a>
     <a href="education.html">শিক্ষা | Education</a>
     <a href="technology.html">প্রযুক্তি | Technology</a>
     <a href="contact.html">যোগাযোগ | Contact</a>
 </nav>
 
-<main class="container">
+<main class="container" id="main-content">
+
+    <!-- Introduction -->
+    <section class="intro-banner">
+        <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+        <h2>আমার সম্পর্কে | About Me</h2>
+        <p>
+            আসসালামু আলাইকুম! আমার ওয়েবসাইটে আপনাকে স্বাগতম।
+            এখানে শেখা, প্রযুক্তি, ডিজিটাল দক্ষতা এবং
+            প্রয়োজনীয় অনলাইন রিসোর্স নিয়ে কাজ করা হয়।
+        </p>
+    </section>
 
     <!-- About Me -->
-
     <section class="section">
+        <div class="section-heading">
+            <h2>পরিচিতি | Who I Am</h2>
+        </div>
 
-        <h2>আমার সম্পর্কে | About Me</h2>
-
-        <h3>আসসালামু আলাইকুম! আমার ওয়েবসাইটে আপনাকে স্বাগতম।</h3>
+        <h3>আসসালামু আলাইকুম! আমি রিফাত আহমেদ।</h3>
 
         <p>
             আমি রিফাত আহমেদ। প্রযুক্তি, অনলাইন ব্যবসা,
@@ -487,14 +621,13 @@ footer p{
             I present helpful information and practical guidance
             in a simple and accessible way.
         </p>
-
     </section>
 
     <!-- Website Purpose -->
-
     <section class="section">
-
-        <h2>আমার ওয়েবসাইটের উদ্দেশ্য | Purpose of This Website</h2>
+        <div class="section-heading">
+            <h2>ওয়েবসাইটের উদ্দেশ্য | Purpose of This Website</h2>
+        </div>
 
         <p>
             বর্তমান ডিজিটাল যুগে ইন্টারনেট আমাদের সামনে
@@ -529,14 +662,13 @@ footer p{
             I also aim to develop useful digital tools and
             resources that can help visitors with practical tasks.
         </p>
-
     </section>
 
     <!-- Learning Topics -->
-
     <section class="section">
-
-        <h2>এই ওয়েবসাইটে কী শিখতে পারবেন? | What You Can Learn Here</h2>
+        <div class="section-heading">
+            <h2>এই ওয়েবসাইটে কী শিখতে পারবেন? | What You Can Learn</h2>
+        </div>
 
         <p>
             আমাদের ওয়েবসাইটে বিভিন্ন শিক্ষামূলক বিষয়
@@ -546,111 +678,102 @@ footer p{
 
         <div class="topic-grid">
 
-            <div class="topic-card">
-                <h3>১. অনলাইন আয় | Online Income</h3>
+            <article class="topic-card">
+                <span class="card-number">01</span>
+                <h3>অনলাইন আয় | Online Income</h3>
                 <p>
                     অনলাইনে কাজের বিভিন্ন সুযোগ, আয়ের পদ্ধতি,
                     প্রয়োজনীয় প্রস্তুতি এবং নতুনদের জন্য
                     উপযোগী দিকনির্দেশনা সম্পর্কে জানতে পারবেন।
                 </p>
-                <a class="topic-link" href="online-income.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="online-income.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>২. ফ্রিল্যান্সিং | Freelancing</h3>
+            <article class="topic-card">
+                <span class="card-number">02</span>
+                <h3>ফ্রিল্যান্সিং | Freelancing</h3>
                 <p>
                     ফ্রিল্যান্সিংয়ের প্রাথমিক ধারণা, প্রয়োজনীয়
                     দক্ষতা, কাজ শেখার পদ্ধতি এবং অনলাইন
                     মার্কেটপ্লেস সম্পর্কে তথ্য পাবেন।
                 </p>
-                <a class="topic-link" href="freelancing.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="freelancing.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>৩. ডিজিটাল মার্কেটিং | Digital Marketing</h3>
+            <article class="topic-card">
+                <span class="card-number">03</span>
+                <h3>ডিজিটাল মার্কেটিং | Digital Marketing</h3>
                 <p>
                     SEO, কনটেন্ট তৈরি, অনলাইন প্রচার এবং
                     ডিজিটাল প্ল্যাটফর্ম ব্যবহারের কৌশল
                     সম্পর্কে জানতে পারবেন।
                 </p>
-                <a class="topic-link" href="digital-marketing.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="digital-marketing.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>৪. প্রযুক্তি | Technology</h3>
+            <article class="topic-card">
+                <span class="card-number">04</span>
+                <h3>প্রযুক্তি | Technology</h3>
                 <p>
                     মোবাইল, কম্পিউটার, ইন্টারনেট, সফটওয়্যার
                     এবং দৈনন্দিন প্রযুক্তি ব্যবহারের
                     প্রয়োজনীয় নির্দেশনা পাবেন।
                 </p>
-                <a class="topic-link" href="technology.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="technology.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>৫. অনলাইন ব্যবসা | Online Business</h3>
+            <article class="topic-card">
+                <span class="card-number">05</span>
+                <h3>অনলাইন ব্যবসা | Online Business</h3>
                 <p>
                     অনলাইন ব্যবসার ধারণা, পরিকল্পনা,
                     পরিচালনা, ডিজিটাল কৌশল এবং উদ্যোক্তা
                     হওয়ার প্রাথমিক বিষয়গুলো জানতে পারবেন।
                 </p>
-                <a class="topic-link" href="online-business.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="online-business.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>৬. শিক্ষা ও দক্ষতা | Education & Skills</h3>
+            <article class="topic-card">
+                <span class="card-number">06</span>
+                <h3>শিক্ষা ও দক্ষতা | Education & Skills</h3>
                 <p>
                     কম্পিউটার শিক্ষা, Excel, ইংরেজি,
                     ব্যক্তিগত দক্ষতা উন্নয়ন এবং
                     প্রয়োজনীয় শিক্ষামূলক তথ্য পাবেন।
                 </p>
-                <a class="topic-link" href="education.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="education.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>৭. ওয়েবসাইট ও ব্লগিং | Website & Blogging</h3>
+            <article class="topic-card">
+                <span class="card-number">07</span>
+                <h3>ওয়েবসাইট ও ব্লগিং | Website & Blogging</h3>
                 <p>
                     HTML, CSS, ওয়েবসাইট তৈরি, ব্লগিং,
                     ওয়েবসাইট পরিচালনা এবং SEO সম্পর্কে
                     ব্যবহারিক নির্দেশনা পাবেন।
                 </p>
-                <a class="topic-link" href="website-creation.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="website-creation.html">বিস্তারিত জানুন →</a>
+            </article>
 
-            <div class="topic-card">
-                <h3>৮. ফটো এডিটিং | Photo Editing</h3>
+            <article class="topic-card">
+                <span class="card-number">08</span>
+                <h3>ফটো এডিটিং | Photo Editing</h3>
                 <p>
                     ছবি সম্পাদনা, ডিজাইন, ছবির বিভিন্ন
                     পরিবর্তন এবং ফটো এডিটিংয়ের
                     শিক্ষামূলক বিষয় জানতে পারবেন।
                 </p>
-                <a class="topic-link" href="photo-editing.html">
-                    বিস্তারিত জানুন →
-                </a>
-            </div>
+                <a class="topic-link" href="photo-editing.html">বিস্তারিত জানুন →</a>
+            </article>
 
         </div>
-
     </section>
 
     <!-- Digital Tools -->
-
     <section class="section">
-
-        <h2>ডিজিটাল টুলস ও ডকুমেন্ট | Digital Tools & Documents</h2>
+        <div class="section-heading">
+            <h2>ডিজিটাল টুলস ও ডকুমেন্ট | Digital Tools & Documents</h2>
+        </div>
 
         <p>
             শুধু শেখার তথ্য নয়, ব্যবহারকারীদের দৈনন্দিন
@@ -660,19 +783,17 @@ footer p{
 
         <div class="feature-grid">
 
-            <div class="feature">
+            <article class="feature">
                 <h3>Rifat Tools & Documents</h3>
                 <p>
                     বিভিন্ন অনলাইন ডিজিটাল টুলস, ছবি সম্পাদনা
                     এবং প্রয়োজনীয় কাজের রিসোর্স এক জায়গায়
                     পাওয়ার সুযোগ।
                 </p>
-                <a class="topic-link" href="tools/">
-                    টুলস দেখুন →
-                </a>
-            </div>
+                <a class="topic-link" href="tools/">টুলস দেখুন →</a>
+            </article>
 
-            <div class="feature">
+            <article class="feature">
                 <h3>Rifora Studio</h3>
                 <p>
                     নিজস্ব ডিজিটাল এডিটিং ও সৃজনশীল কাজের
@@ -680,12 +801,12 @@ footer p{
                     ব্যবহারকারীদের কাজ সহজ করা।
                 </p>
                 <a class="topic-link"
-               href="https://rifatahmedbogra-png.github.io/rifora-studio/"
+                   href="https://rifatahmedbogra-png.github.io/rifora-studio/"
                    target="_blank"
                    rel="noopener noreferrer">
                     প্রকল্প দেখুন →
                 </a>
-            </div>
+            </article>
 
         </div>
 
@@ -698,14 +819,13 @@ footer p{
                 করতে পারেন—সেই লক্ষ্যেই এই উদ্যোগ।
             </p>
         </div>
-
     </section>
 
     <!-- Content Principles -->
-
     <section class="section">
-
-        <h2>আমার কনটেন্ট তৈরির নীতি | My Content Principles</h2>
+        <div class="section-heading">
+            <h2>কনটেন্ট তৈরির নীতি | My Content Principles</h2>
+        </div>
 
         <p>
             আমি প্রতিটি কনটেন্ট সহজ, পরিষ্কার, তথ্যবহুল
@@ -742,58 +862,56 @@ footer p{
             informational, and general awareness purposes.
             No specific income or business results are guaranteed.
         </p>
-
     </section>
 
     <!-- Working Method -->
-
     <section class="section">
-
-        <h2>আমাদের কাজের পদ্ধতি | How We Work</h2>
+        <div class="section-heading">
+            <h2>আমাদের কাজের পদ্ধতি | How We Work</h2>
+        </div>
 
         <div class="feature-grid">
 
-            <div class="feature">
+            <article class="feature">
                 <h3>শেখা | Learn</h3>
                 <p>
                     নতুন বিষয় সম্পর্কে জানা এবং
                     প্রয়োজনীয় দক্ষতা অর্জনের চেষ্টা করা।
                 </p>
-            </div>
+            </article>
 
-            <div class="feature">
+            <article class="feature">
                 <h3>তৈরি | Create</h3>
                 <p>
                     নিজস্ব ধারণা ও শেখার ভিত্তিতে
                     শিক্ষামূলক কনটেন্ট ও ডিজিটাল টুলস তৈরি করা।
                 </p>
-            </div>
+            </article>
 
-            <div class="feature">
+            <article class="feature">
                 <h3>উন্নয়ন | Improve</h3>
                 <p>
                     ব্যবহারকারীদের মতামত ও প্রয়োজন অনুযায়ী
                     ওয়েবসাইট এবং টুলস উন্নত করা।
                 </p>
-            </div>
+            </article>
 
-            <div class="feature">
+            <article class="feature">
                 <h3>ভাগ করে নেওয়া | Share</h3>
                 <p>
                     শেখা ও তৈরি করা প্রয়োজনীয় তথ্য
                     অন্যদের কাছে সহজভাবে পৌঁছে দেওয়া।
                 </p>
-            </div>
+            </article>
 
         </div>
-
     </section>
 
     <!-- Services and Collaboration -->
-
     <section class="section">
-
-        <h2>সেবা ও সহযোগিতার সুযোগ | Services & Collaboration</h2>
+        <div class="section-heading">
+            <h2>সেবা ও সহযোগিতার সুযোগ | Services & Collaboration</h2>
+        </div>
 
         <p>
             আমাদের ওয়েবসাইটে প্রকাশিত শিক্ষামূলক তথ্য,
@@ -824,14 +942,13 @@ footer p{
                 যোগাযোগ করুন →
             </a>
         </div>
-
     </section>
 
     <!-- Vision -->
-
     <section class="section">
-
-        <h2>আমার লক্ষ্য ও ভবিষ্যৎ পরিকল্পনা | My Vision & Future Goals</h2>
+        <div class="section-heading">
+            <h2>লক্ষ্য ও ভবিষ্যৎ পরিকল্পনা | My Vision & Future Goals</h2>
+        </div>
 
         <p>
             নিজে শেখা, নতুন দক্ষতা অর্জন করা এবং অর্জিত
@@ -872,13 +989,10 @@ footer p{
             useful guides, practical tutorials, digital tools,
             and educational resources.
         </p>
-
     </section>
 
     <!-- Contact -->
-
     <section class="contact-box">
-
         <h2>যোগাযোগ করুন | Contact Me</h2>
 
         <p>
@@ -903,17 +1017,13 @@ footer p{
         <a class="button" href="contact.html">
             যোগাযোগ পেজ দেখুন | Contact Page
         </a>
-
     </section>
 
 </main>
 
 <!-- Footer -->
-
 <footer>
-
     <div class="footer-links">
-
         <a href="index.html">Home</a>
         <a href="about.html">About Me</a>
         <a href="services.html">Services</a>
@@ -922,43 +1032,33 @@ footer p{
         <a href="contact.html">Contact</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-and-conditions.html">Terms & Conditions</a>
-
     </div>
 
-    <p>
-        Md Rifat Ahmed – Personal & Online Business
-    </p>
-
-    <p>
-        Email: rifatahmedbogra@gmail.com
-    </p>
+    <p>Md Rifat Ahmed – Personal & Online Business</p>
+    <p>Email: rifatahmedbogra@gmail.com</p>
 
     <p class="copyright">
         © 2026 Md Rifat Ahmed. All Rights Reserved.
     </p>
-
 </footer>
 
 <!-- Cover Slider Script -->
-
 <script>
-const slides = document.querySelectorAll(".cover-slide");
+(function(){
+    const slides = document.querySelectorAll(".cover-slide");
 
-if(slides.length > 1){
+    if(slides.length > 1){
+        let currentSlide = 0;
 
-    let currentSlide = 0;
+        setInterval(function(){
+            slides[currentSlide].classList.remove("active");
 
-    setInterval(function(){
+            currentSlide = (currentSlide + 1) % slides.length;
 
-        slides[currentSlide].classList.remove("active");
-
-        currentSlide = (currentSlide + 1) % slides.length;
-
-        slides[currentSlide].classList.add("active");
-
-    },4000);
-
-}
+            slides[currentSlide].classList.add("active");
+        }, 4500);
+    }
+})();
 </script>
 
 </body>
