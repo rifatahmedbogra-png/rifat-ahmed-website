@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ওয়েব ডিজাইন শেখার সম্পূর্ণ গাইড | Web Design Academy - Md Rifat Ahmed</title>
+<meta name="description" content="নতুনদের জন্য HTML, CSS, JavaScript, Responsive Web Design, UI UX, Website Development, Domain Hosting এবং SEO শেখার বিস্তারিত বাংলা গাইড।">
+<meta name="keywords" content="Web Design Bangla, HTML CSS Tutorial, JavaScript Bangla, Responsive Web Design, Website Development, UI UX, Freelancing">
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/web-design.html">
+
+<meta property="og:title" content="Web Design Learning Academy - Md Rifat Ahmed">
+<meta property="og:description" content="বাংলায় একদম শুরু থেকে ওয়েব ডিজাইন শিখুন।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/web-design.html">
+
+<style>
+:root{
+--navy:#071d35;
+--navy2:#102a43;
+--blue:#1769aa;
+--blue2:#2196c8;
+--gold:#f0c040;
+--light:#f3f7fc;
+--white:#fff;
+--text:#243447;
+--muted:#617286;
+--border:#dce5ef;
+--green:#13865c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,"Noto Sans Bengali",sans-serif;
+background:var(--light);
+color:var(--text);
+line-height:1.85
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:#0b477d}
+.container{width:min(1140px,92%);margin:auto}
+.topbar{background:var(--navy);color:#dce8f5;padding:9px 0;font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;box-shadow:0 3px 15px rgba(0,0,0,.07);position:sticky;top:0;z-index:100}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+.brand{font-size:20px;font-weight:800;color:var(--navy)}
+.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:15px;flex-wrap:wrap}
+.navlinks a{font-size:14px;font-weight:700;color:var(--navy2)}
+.navlinks a:hover{color:var(--blue)}
+.hero{background:linear-gradient(125deg,#071d35,#103d68 65%,#1769aa);color:white;padding:75px 0;position:relative;overflow:hidden}
+.hero:after{content:"</>";position:absolute;right:5%;top:0;font-size:180px;font-weight:900;color:rgba(255,255,255,.05)}
+.hero-content{position:relative;z-index:1;max-width:850px}
+.tag{display:inline-block;background:rgba(240,192,64,.15);border:1px solid rgba(240,192,64,.5);color:#ffdc75;padding:6px 15px;border-radius:30px;font-size:13px;font-weight:bold;margin-bottom:18px}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.4;margin-bottom:18px}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:17px;color:#e2edf8;max-width:780px;margin-bottom:25px}
+.btn{display:inline-block;padding:12px 21px;border-radius:7px;font-weight:bold;margin:5px 7px 5px 0;transition:.2s}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-light{border:1px solid #d8e8f8;color:white}
+.btn:hover{transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:-30px;position:relative;z-index:3}
+.stat{background:white;padding:20px 12px;border-radius:12px;text-align:center;box-shadow:0 6px 22px rgba(10,35,60,.08)}
+.stat strong{display:block;font-size:25px;color:var(--blue)}
+.stat span{font-size:13px;color:var(--muted)}
+main{padding:35px 0 65px}
+.section{background:white;border:1px solid var(--border);border-radius:13px;padding:30px;margin-top:25px;box-shadow:0 4px 15px rgba(15,40,70,.035)}
+.section-title{color:var(--navy);font-size:25px;line-height:1.45;margin-bottom:15px;padding-left:13px;border-left:5px solid var(--gold)}
+.section p{margin:12px 0}
+.section h3{color:var(--navy2);font-size:19px;margin:19px 0 8px}
+.section ul,.section ol{padding-left:25px;margin:10px 0 15px}
+.section li{margin:7px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.card{background:#f8fbff;border:1px solid var(--border);border-radius:10px;padding:20px}
+.card h3{margin:0 0 8px;color:var(--navy)}
+.card p{font-size:14px;margin:0}
+.number{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:#e5f1fc;color:var(--blue);font-weight:800;margin-bottom:10px}
+.note{background:#edf6ff;border-left:4px solid var(--blue);padding:17px;border-radius:7px;margin:17px 0}
+.gold-note{background:#fff8e4;border-left:4px solid var(--gold);padding:17px;border-radius:7px;margin:17px 0}
+.lesson{border:1px solid var(--border);border-radius:10px;padding:20px;margin:15px 0;background:#fff}
+.lesson h3{margin-top:0}
+.lesson-label{display:inline-block;font-size:12px;font-weight:bold;background:#e9f4ff;color:#155c96;padding:4px 10px;border-radius:20px;margin-bottom:9px}
+.code-example{background:#102a43;color:#e8f2fc;padding:18px;border-radius:8px;overflow-x:auto;margin:15px 0;font-family:Consolas,monospace;font-size:13px;line-height:1.7;white-space:pre}
+.table-wrap{overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;min-width:550px}
+th,td{border:1px solid var(--border);padding:12px;text-align:left}
+th{background:var(--navy2);color:white}
+tr:nth-child(even){background:#f4f8fc}
+.resource{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 15px;border:1px solid var(--border);border-radius:8px;margin:9px 0}
+.resource a{font-weight:bold}
+.checklist{list-style:none;padding:0!important}
+.checklist li{padding:9px 12px;margin:7px 0;background:#f3f8fd;border-radius:7px}
+.checklist li:before{content:"✓";color:var(--green);font-weight:bold;margin-right:10px}
+.faq-item{border-bottom:1px solid var(--border);padding:15px 0}
+.faq-item:last-child{border:0}
+.faq-item h3{font-size:17px;margin:0 0 6px}
+.cta{background:linear-gradient(120deg,#0a2948,#1769aa);color:white;padding:35px;border-radius:13px;margin-top:25px;text-align:center}
+.cta h2{font-size:26px;margin-bottom:10px}
+.cta p{color:#e1edf9;margin-bottom:16px}
+footer{background:var(--navy);color:#d5e2ef;padding:35px 0;text-align:center}
+footer p{margin:7px 0;font-size:14px}
+footer a{color:var(--gold)}
+@media(max-width:850px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.nav{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:600px){
+.stats{grid-template-columns:repeat(2,1fr)}
+.grid{grid-template-columns:1fr}
+.hero{padding:55px 0}
+.section{padding:20px 16px}
+.section-title{font-size:22px}
+.navlinks{gap:11px}
+.navlinks a{font-size:13px}
+.hero p{font-size:15px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<div class="container">
+<span>Md Rifat Ahmed | Learning & Digital Skills</span>
+<span>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</span>
+</div>
+</div>
+
+<header>
+<div class="container nav">
+<a class="brand" href="index.html">Md Rifat <span>Ahmed</span></a>
+<nav class="navlinks">
+<a href="index.html">হোম</a>
+<a href="about.html">আমাদের সম্পর্কে</a>
+<a href="services.html">সেবাসমূহ</a>
+<a href="freelancing.html">ফ্রিল্যান্সিং</a>
+<a href="online-income.html">অনলাইন আয়</a>
+<a href="contact.html">যোগাযোগ</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+<span class="tag">PROFESSIONAL WEB DESIGN ACADEMY</span>
+<h1>ওয়েব ডিজাইন শিখুন <span>একদম শুরু থেকে</span></h1>
+<p>
+নিজের হাতে একটি ওয়েবসাইট তৈরি করার দক্ষতা অর্জন করুন।
+HTML, CSS, JavaScript, Responsive Design, UI/UX, ওয়েবসাইটের
+গঠন, Domain, Hosting এবং SEO সম্পর্কে ধাপে ধাপে জানুন।
+নতুনদের জন্য সহজ বাংলা আলোচনা, উদাহরণ ও বাস্তব অনুশীলন।
+</p>
+<a class="btn btn-gold" href="#roadmap">শেখা শুরু করুন</a>
+<a class="btn btn-light" href="#projects">প্রজেক্ট দেখুন</a>
+</div>
+</div>
+</section>
+
+<div class="container">
+<div class="stats">
+<div class="stat"><strong>১০+</strong><span>গুরুত্বপূর্ণ শেখার বিষয়</span></div>
+<div class="stat"><strong>৮</strong><span>ধাপে ধাপে মডিউল</span></div>
+<div class="stat"><strong>৫</strong><span>অনুশীলন প্রজেক্ট</span></div>
+<div class="stat"><strong>৭ দিন</strong><span>প্রাথমিক পরিকল্পনা</span></div>
+</div>
+</div>
+
+<main class="container">
+
+<section class="section">
+<h2 class="section-title">১. ওয়েব ডিজাইন কী?</h2>
+<p>
+ওয়েব ডিজাইন (Web Design) হলো একটি ওয়েবসাইটের দৃশ্যমান অংশ,
+তথ্যের বিন্যাস, রঙ, লেখা, ছবি, বাটন, মেনু এবং ব্যবহারকারীর
+অভিজ্ঞতা পরিকল্পনা ও তৈরি করার প্রক্রিয়া। একটি ভালো ওয়েবসাইট
+দেখতে সুন্দর হওয়ার পাশাপাশি সহজে ব্যবহারযোগ্য ও তথ্যবহুল হওয়া উচিত।
+</p>
+<p>
+যখন কেউ কোনো ওয়েবসাইটে প্রবেশ করেন, তখন তিনি প্রথমে এর
+ডিজাইন, মেনু, শিরোনাম, ছবি এবং কনটেন্ট দেখতে পান। এসব উপাদান
+সুশৃঙ্খলভাবে সাজানো থাকলে ব্যবহারকারী সহজে প্রয়োজনীয় তথ্য খুঁজে পান।
+</p>
+<p>
+ওয়েব ডিজাইন এবং ওয়েব ডেভেলপমেন্ট সম্পর্কিত হলেও এক বিষয় নয়।
+ওয়েব ডিজাইনে মূলত দৃশ্যমান বিন্যাস ও ব্যবহারকারীর অভিজ্ঞতার ওপর
+গুরুত্ব দেওয়া হয়। ওয়েব ডেভেলপমেন্টে ওয়েবসাইটের কার্যকারিতা,
+সার্ভার, ডেটাবেস এবং প্রোগ্রামিংয়ের বিষয়গুলোও অন্তর্ভুক্ত হয়।
+</p>
+<div class="note">
+<strong>বাস্তব উদাহরণ:</strong> একটি অনলাইন দোকানের ওয়েবসাইটে
+পণ্যের ছবি, নাম, মূল্য, বিবরণ এবং অর্ডার বাটন সুন্দরভাবে সাজানো
+থাকলে ক্রেতা সহজে পণ্য সম্পর্কে জানতে পারেন। এ ধরনের বিন্যাস
+তৈরি করা ওয়েব ডিজাইনের গুরুত্বপূর্ণ অংশ।
+</div>
+<h3>ওয়েব ডিজাইন কেন শিখবেন?</h3>
+<ul>
+<li>নিজের ব্যক্তিগত ওয়েবসাইট তৈরি করতে পারবেন।</li>
+<li>ব্যবসা বা প্রতিষ্ঠানের ওয়েবসাইট ডিজাইন করতে পারবেন।</li>
+<li>শিক্ষামূলক ও তথ্যভিত্তিক ওয়েবসাইট তৈরি করতে পারবেন।</li>
+<li>HTML ও CSS-এর মাধ্যমে ওয়েব পেজ সাজাতে পারবেন।</li>
+<li>ওয়েবসাইটের মোবাইল ও কম্পিউটার সংস্করণ তৈরি করতে শিখবেন।</li>
+<li>ভবিষ্যতে ওয়েব ডেভেলপমেন্ট শেখার ভিত্তি তৈরি হবে।</li>
+</ul>
+</section>
+
+<section class="section">
+<h2 class="section-title">২. একটি ওয়েবসাইটের প্রধান অংশ</h2>
+<p>
+একটি সাধারণ ওয়েবসাইটে কয়েকটি গুরুত্বপূর্ণ অংশ থাকে।
+প্রতিটি অংশের আলাদা কাজ রয়েছে। ডিজাইন শুরু করার আগে
+এসব অংশের উদ্দেশ্য বুঝে নেওয়া প্রয়োজন।
+</p>
+<div class="grid">
+<div class="card"><div class="number">01</div><h3>Header</h3><p>ওয়েবসাইটের উপরের অংশ। সাধারণত লোগো, নাম ও নেভিগেশন থাকে।</p></div>
+<div class="card"><div class="number">02</div><h3>Navigation</h3><p>ব্যবহারকারীকে বিভিন্ন পেজে যেতে সাহায্য করে।</p></div>
+<div class="card"><div class="number">03</div><h3>Hero Section</h3><p>প্রথম পরিচিতিমূলক অংশ, যেখানে শিরোনাম ও গুরুত্বপূর্ণ বার্তা থাকে।</p></div>
+<div class="card"><div class="number">04</div><h3>Main Content</h3><p>ওয়েবসাইটের মূল লেখা, ছবি, তথ্য ও সেবা প্রদর্শিত হয়।</p></div>
+<div class="card"><div class="number">05</div><h3>Sidebar</h3><p>প্রয়োজন অনুযায়ী অতিরিক্ত তথ্য বা লিংক দেখায়।</p></div>
+<div class="card"><div class="number">06</div><h3>Footer</h3><p>যোগাযোগ, নীতিমালা, কপিরাইট ও গুরুত্বপূর্ণ লিংক থাকে।</p></div>
+</div>
+</section>
+
+<section class="section" id="roadmap">
+<h2 class="section-title">৩. নতুনদের জন্য শেখার সম্পূর্ণ রোডম্যাপ</h2>
+<p>
+ওয়েব ডিজাইন শেখার জন্য ধারাবাহিকভাবে এগোনো ভালো।
+প্রথমে HTML, তারপর CSS এবং এরপর JavaScript-এর প্রাথমিক ধারণা
+অর্জন করুন। প্রতিটি ধাপের সঙ্গে ছোট ছোট প্রজেক্ট তৈরি করুন।
+</p>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ১</span>
+<h3>HTML — ওয়েবসাইটের কাঠামো</h3>
+<p>
+HTML-এর পূর্ণরূপ HyperText Markup Language।
+এটি ওয়েব পেজের কাঠামো তৈরি করতে ব্যবহৃত হয়।
+শিরোনাম, অনুচ্ছেদ, ছবি, লিংক, তালিকা, টেবিল এবং ফর্ম
+তৈরিতে HTML গুরুত্বপূর্ণ।
+</p>
+<ul>
+<li>HTML Document Structure।</li>
+<li>Head, Body, Title ও Meta Tag।</li>
+<li>Heading ও Paragraph।</li>
+<li>Image, Link ও List।</li>
+<li>Table ও Form।</li>
+<li>Semantic HTML যেমন header, nav, main, section ও footer।</li>
+</ul>
+<p><strong>অনুশীলন:</strong> নিজের পরিচিতি দিয়ে একটি সাধারণ HTML পেজ তৈরি করুন।</p>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ২</span>
+<h3>CSS — ওয়েবসাইটের ডিজাইন</h3>
+<p>
+CSS-এর পূর্ণরূপ Cascading Style Sheets।
+HTML দিয়ে তৈরি কাঠামোকে সুন্দরভাবে সাজাতে CSS ব্যবহার করা হয়।
+এর মাধ্যমে রঙ, ফন্ট, ব্যাকগ্রাউন্ড, দূরত্ব, বর্ডার,
+লেআউট ও বিভিন্ন ভিজ্যুয়াল বৈশিষ্ট্য নিয়ন্ত্রণ করা যায়।
+</p>
+<ul>
+<li>CSS Syntax ও Selectors।</li>
+<li>Color, Background ও Border।</li>
+<li>Font, Text ও Line Height।</li>
+<li>Margin, Padding ও Box Model।</li>
+<li>Flexbox ও CSS Grid।</li>
+<li>Hover Effect ও Transition।</li>
+<li>Media Queries ও Responsive CSS।</li>
+</ul>
+<p><strong>অনুশীলন:</strong> আপনার HTML পরিচিতি পেজে CSS যুক্ত করে
+রঙ, ফন্ট ও লেআউট পরিবর্তন করুন।</p>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ৩</span>
+<h3>JavaScript — ওয়েবসাইটে ইন্টারঅ্যাকশন</h3>
+<p>
+JavaScript ব্যবহার করে ওয়েবসাইটে বিভিন্ন ইন্টারঅ্যাকটিভ
+সুবিধা যোগ করা যায়। যেমন বাটনে ক্লিক করলে কোনো বার্তা দেখানো,
+মেনু খোলা, ফর্ম যাচাই করা বা পেজের নির্দিষ্ট অংশ পরিবর্তন করা।
+</p>
+<ul>
+<li>Variables ও Data Types।</li>
+<li>Operators ও Conditions।</li>
+<li>Functions ও Events।</li>
+<li>Arrays ও Objects-এর প্রাথমিক ধারণা।</li>
+<li>DOM Manipulation।</li>
+<li>Form Validation।</li>
+</ul>
+<p><strong>অনুশীলন:</strong> একটি বাটন তৈরি করুন, যেটিতে ক্লিক করলে
+পেজে একটি বার্তা দেখা যাবে।</p>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ৪</span>
+<h3>Responsive Web Design</h3>
+<p>
+বর্তমানে মানুষ মোবাইল, ট্যাবলেট, ল্যাপটপ ও ডেস্কটপ থেকে
+ওয়েবসাইট ব্যবহার করেন। তাই একটি ওয়েবসাইটকে বিভিন্ন স্ক্রিনে
+সঠিকভাবে প্রদর্শন করতে হবে। এই পদ্ধতিকে Responsive Web Design বলে।
+</p>
+<ul>
+<li>Mobile First Design।</li>
+<li>Flexible Layout ও Fluid Width।</li>
+<li>CSS Media Queries।</li>
+<li>Responsive Images।</li>
+<li>Flexbox ও Grid Layout।</li>
+<li>Mobile Navigation ও Readability।</li>
+</ul>
+<div class="note">
+<strong>গুরুত্বপূর্ণ:</strong> শুধু কম্পিউটারে ওয়েবসাইট সুন্দর দেখালেই
+হবে না। মোবাইলে লেখা, ছবি, মেনু ও বাটন ঠিকভাবে কাজ করছে কি না
+পরীক্ষা করতে হবে।
+</div>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ৫</span>
+<h3>UI ও UX Design</h3>
+<p>
+UI-এর অর্থ User Interface। এটি ওয়েবসাইটের দৃশ্যমান উপাদান,
+যেমন বাটন, রঙ, মেনু ও আইকনের সঙ্গে সম্পর্কিত।
+UX-এর অর্থ User Experience। ব্যবহারকারী ওয়েবসাইটটি ব্যবহার
+করার সময় কতটা সহজ ও স্বাচ্ছন্দ্য বোধ করেন, তা UX-এর বিষয়।
+</p>
+<ul>
+<li>সহজ ও পরিষ্কার Navigation।</li>
+<li>পাঠযোগ্য Font ও Color Contrast।</li>
+<li>ব্যবহারবান্ধব Button ও Form।</li>
+<li>তথ্যের সঠিক বিন্যাস।</li>
+<li>অপ্রয়োজনীয় ধাপ কমানো।</li>
+<li>ব্যবহারকারীর প্রয়োজন বুঝে ডিজাইন করা।</li>
+</ul>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ৬</span>
+<h3>Website Planning ও Content Structure</h3>
+<p>
+কোড লেখা শুরু করার আগে ওয়েবসাইটের উদ্দেশ্য ও কাঠামো
+পরিকল্পনা করা উচিত। কী ধরনের ব্যবহারকারী ওয়েবসাইটে আসবেন,
+তারা কী তথ্য খুঁজবেন এবং কোন পেজগুলো প্রয়োজন হবে,
+তা আগে নির্ধারণ করুন।
+</p>
+<ul>
+<li>ওয়েবসাইটের উদ্দেশ্য নির্ধারণ।</li>
+<li>লক্ষ্য ব্যবহারকারী চিহ্নিত করা।</li>
+<li>প্রয়োজনীয় পেজের তালিকা তৈরি।</li>
+<li>Navigation Structure পরিকল্পনা।</li>
+<li>লেখা, ছবি ও তথ্য সংগ্রহ।</li>
+<li>Wireframe বা প্রাথমিক লেআউট তৈরি।</li>
+</ul>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ৭</span>
+<h3>Domain, Hosting ও Website Publishing</h3>
+<p>
+ওয়েবসাইট তৈরি করার পর সেটি ইন্টারনেটে প্রকাশ করতে হয়।
+Domain হলো ওয়েবসাইটের ঠিকানা। Hosting হলো যেখানে
+ওয়েবসাইটের ফাইল ও প্রয়োজনীয় ডেটা রাখা হয়।
+</p>
+<ul>
+<li>Domain Name সম্পর্কে ধারণা।</li>
+<li>Web Hosting কী ও কেন প্রয়োজন।</li>
+<li>DNS ও Nameserver-এর প্রাথমিক ধারণা।</li>
+<li>Static ও Dynamic Website-এর পার্থক্য।</li>
+<li>GitHub Pages-এর মাধ্যমে Static Website প্রকাশ।</li>
+<li>নিজস্ব Domain যুক্ত করার প্রাথমিক ধারণা।</li>
+</ul>
+<p>
+শুরুতে বিনামূল্যের Static Hosting ব্যবহার করে শেখার
+প্রজেক্ট প্রকাশ করতে পারেন। তবে প্রতিটি Hosting-এর নিজস্ব
+সীমাবদ্ধতা ও ব্যবহারের শর্ত রয়েছে।
+</p>
+</div>
+
+<div class="lesson">
+<span class="lesson-label">মডিউল ৮</span>
+<h3>SEO, Security ও Website Maintenance</h3>
+<p>
+একটি ওয়েবসাইট প্রকাশ করাই শেষ কাজ নয়। ওয়েবসাইটের
+তথ্য নিয়মিত হালনাগাদ, নিরাপত্তা বজায় রাখা এবং সার্চ ইঞ্জিনে
+সহজে বোঝার উপযোগী করে সাজানোও গুরুত্বপূর্ণ।
+</p>
+<ul>
+<li>Page Title ও Meta Description।</li>
+<li>সঠিক Heading Structure।</li>
+<li>ছবির Alt Text।</li>
+<li>পরিষ্কার URL ও Internal Links।</li>
+<li>HTTPS ও নিরাপদ সংযোগ।</li>
+<li>নিয়মিত Backup ও Software Updates।</li>
+<li>ভাঙা লিংক ও ভুল তথ্য পরীক্ষা।</li>
+</ul>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">৪. HTML-এর একটি সহজ উদাহরণ</h2>
+<p>
+HTML শেখার সময় ছোট একটি ওয়েব পেজ দিয়ে শুরু করুন।
+নিচের উদাহরণে একটি শিরোনাম, অনুচ্ছেদ এবং লিংক রয়েছে।
+</p>
+
+<div class="code-example">&lt;!DOCTYPE html&gt;
+&lt;html lang="bn"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;আমার প্রথম ওয়েবসাইট&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;h1&gt;আমার প্রথম ওয়েবসাইট&lt;/h1&gt;
+
+  &lt;p&gt;আমি ওয়েব ডিজাইন শিখছি।&lt;/p&gt;
+
+  &lt;a href="https://example.com"&gt;
+    ওয়েবসাইট দেখুন
+  &lt;/a&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</div>
+
+<p>
+এই কোডটি একটি সাধারণ HTML পেজ তৈরি করে।
+এখানে h1 হলো প্রধান শিরোনাম, p হলো অনুচ্ছেদ এবং a হলো লিংক।
+</p>
+<div class="gold-note">
+<strong>অনুশীলন:</strong> নিজের নাম দিয়ে শিরোনাম পরিবর্তন করুন।
+অনুচ্ছেদে নিজের পরিচিতি লিখুন এবং একটি উপযুক্ত লিংক যোগ করুন।
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">৫. CSS-এর একটি সহজ উদাহরণ</h2>
+<p>
+CSS ব্যবহার করে HTML উপাদানের রঙ, ফন্ট, অবস্থান ও আকার
+পরিবর্তন করা যায়। নিচের উদাহরণে পেজের ব্যাকগ্রাউন্ড,
+শিরোনাম এবং অনুচ্ছেদের স্টাইল দেওয়া হয়েছে।
+</p>
+
+<div class="code-example">body {
+  background-color: #f3f7fc;
+  font-family: Arial, sans-serif;
+  color: #243447;
+}
+
+h1 {
+  color: #1769aa;
+  text-align: center;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+}</div>
+
+<p>
+এখানে body পুরো পেজের সাধারণ স্টাইল নির্ধারণ করছে।
+h1 শিরোনামের রঙ ও অবস্থান ঠিক করছে এবং p অনুচ্ছেদের
+লেখার আকার ও লাইনের দূরত্ব নির্ধারণ করছে।
+</p>
+</section>
+
+<section class="section">
+<h2 class="section-title">৬. প্রয়োজনীয় ওয়েব ডিজাইন টুলস</h2>
+<p>
+ওয়েব ডিজাইন শেখার জন্য কয়েকটি সফটওয়্যার ও অনলাইন রিসোর্স
+ব্যবহার করতে পারেন। প্রথমে সহজ টুল দিয়ে শুরু করুন।
+</p>
+
+<div class="resource">
+<div><strong>Visual Studio Code</strong><br><small>HTML, CSS ও JavaScript লেখার Editor</small></div>
+<a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">অফিসিয়াল সাইট ↗</a>
+</div>
+
+<div class="resource">
+<div><strong>MDN Web Docs</strong><br><small>HTML, CSS ও JavaScript-এর বিস্তারিত ডকুমেন্টেশন</small></div>
+<a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">শিখুন ↗</a>
+</div>
+
+<div class="resource">
+<div><strong>W3Schools</strong><br><small>নতুনদের জন্য বিভিন্ন Web Technology Tutorial</small></div>
+<a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">শিখুন ↗</a>
+</div>
+
+<div class="resource">
+<div><strong>freeCodeCamp</strong><br><small>বিনামূল্যে Coding Practice ও Learning Resources</small></div>
+<a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">শিখুন ↗</a>
+</div>
+
+<div class="resource">
+<div><strong>GitHub</strong><br><small>কোড সংরক্ষণ ও প্রজেক্ট পরিচালনা</small></div>
+<a href="https://github.com/" target="_blank" rel="noopener noreferrer">ওয়েবসাইট ↗</a>
+</div>
+
+<div class="resource">
+<div><strong>Google Search Central</strong><br><small>ওয়েবসাইটের SEO ও Search Guidelines</small></div>
+<a href="https://developers.google.com/search" target="_blank" rel="noopener noreferrer">শিখুন ↗</a>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">৭. বাস্তব অনুশীলনের জন্য ৫টি প্রজেক্ট</h2>
+<p>
+শুধু টিউটোরিয়াল দেখলে ওয়েব ডিজাইনে দক্ষতা তৈরি হয় না।
+নিজের হাতে ছোট ছোট ওয়েবসাইট তৈরি করুন। প্রতিটি প্রজেক্টে
+আগের শেখা বিষয়গুলো প্রয়োগ করার চেষ্টা করুন।
+</p>
+
+<div class="lesson">
+<h3>প্রজেক্ট ১: Personal Portfolio Website</h3>
+<p><strong>উদ্দেশ্য:</strong> নিজের পরিচিতি ও দক্ষতা উপস্থাপন।</p>
+<p><strong>যা থাকবে:</strong> About, Skills, Projects, Contact এবং Footer।</p>
+<p><strong>শিখবেন:</strong> HTML Structure, CSS Layout ও Navigation।</p>
+</div>
+
+<div class="lesson">
+<h3>প্রজেক্ট ২: Business Website</h3>
+<p><strong>উদ্দেশ্য:</strong> একটি কাল্পনিক প্রতিষ্ঠানের ওয়েবসাইট তৈরি।</p>
+<p><strong>যা থাকবে:</strong> Home, About, Services, Contact এবং তথ্যবহুল বিভাগ।</p>
+<p><strong>শিখবেন:</strong> Business Layout, Content Design ও Responsive Navigation।</p>
+</div>
+
+<div class="lesson">
+<h3>প্রজেক্ট ৩: Educational Website</h3>
+<p><strong>উদ্দেশ্য:</strong> শিক্ষামূলক তথ্য ও শেখার বিষয় সাজানো।</p>
+<p><strong>যা থাকবে:</strong> Course List, Learning Pages, Resources এবং FAQ।</p>
+<p><strong>শিখবেন:</strong> Content Structure, Internal Linking ও Page Design।</p>
+</div>
+
+<div class="lesson">
+<h3>প্রজেক্ট ৪: Product Landing Page</h3>
+<p><strong>উদ্দেশ্য:</strong> একটি পণ্য বা সেবা উপস্থাপন করা।</p>
+<p><strong>যা থাকবে:</strong> Product Introduction, Features, Benefits ও Contact Button।</p>
+<p><strong>শিখবেন:</strong> Hero Section, Visual Hierarchy ও Call to Action।</p>
+</div>
+
+<div class="lesson">
+<h3>প্রজেক্ট ৫: Responsive News Website</h3>
+<p><strong>উদ্দেশ্য:</strong> সংবাদ ও তথ্যের জন্য একটি ওয়েব পেজ তৈরি।</p>
+<p><strong>যা থাকবে:</strong> Navigation, News Cards, Categories এবং Footer।</p>
+<p><strong>শিখবেন:</strong> CSS Grid, Responsive Layout ও Content Presentation।</p>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">৮. ওয়েবসাইট ডিজাইনের গুরুত্বপূর্ণ নিয়ম</h2>
+<div class="grid">
+<div class="card"><h3>সহজ Navigation</h3><p>ব্যবহারকারী যেন সহজে প্রয়োজনীয় পেজ খুঁজে পান।</p></div>
+<div class="card"><h3>পাঠযোগ্য লেখা</h3><p>উপযুক্ত ফন্ট, আকার ও লাইনের দূরত্ব রাখুন।</p></div>
+<div class="card"><h3>সামঞ্জস্যপূর্ণ রঙ</h3><p>পুরো ওয়েবসাইটে সীমিত ও মানানসই রঙ ব্যবহার করুন।</p></div>
+<div class="card"><h3>Responsive Layout</h3><p>মোবাইল ও কম্পিউটারে সঠিকভাবে প্রদর্শন করুন।</p></div>
+<div class="card"><h3>দ্রুত লোডিং</h3><p>অপ্রয়োজনীয় বড় ছবি ও অতিরিক্ত কোড কমান।</p></div>
+<div class="card"><h3>স্পষ্ট তথ্য</h3><p>প্রয়োজনীয় তথ্য সহজ ভাষায় উপস্থাপন করুন।</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">৯. Domain ও Hosting সম্পর্কে বিস্তারিত ধারণা</h2>
+<h3>Domain কী?</h3>
+<p>
+Domain হলো ওয়েবসাইটের পরিচিত ইন্টারনেট ঠিকানা।
+যেমন example.com একটি Domain Name-এর উদাহরণ।
+ব্যবহারকারী এই ঠিকানা লিখে ওয়েবসাইটে প্রবেশ করতে পারেন।
+</p>
+
+<h3>Hosting কী?</h3>
+<p>
+Hosting হলো এমন একটি সার্ভিস যেখানে ওয়েবসাইটের ফাইল,
+ছবি ও প্রয়োজনীয় ডেটা রাখা হয়। ব্যবহারকারী ওয়েবসাইটে প্রবেশ
+করলে Hosting Server থেকে প্রয়োজনীয় তথ্য পান।
+</p>
+
+<h3>Static ও Dynamic Website</h3>
+<p>
+Static Website সাধারণত প্রস্তুত করা HTML, CSS ও JavaScript
+ফাইল দিয়ে তৈরি হয়। Dynamic Website-এ প্রয়োজন অনুযায়ী
+Server, Database এবং Backend Programming ব্যবহার করা হয়।
+</p>
+
+<h3>শুরুতে কীভাবে ওয়েবসাইট প্রকাশ করবেন?</h3>
+<ol>
+<li>নিজের কম্পিউটারে HTML, CSS ও JavaScript ফাইল তৈরি করুন।</li>
+<li>ব্রাউজারে ফাইল খুলে পরীক্ষা করুন।</li>
+<li>GitHub Repository-তে ফাইল আপলোড করুন।</li>
+<li>প্রয়োজন অনুযায়ী GitHub Pages চালু করুন।</li>
+<li>প্রকাশিত ওয়েবসাইটের লিংক পরীক্ষা করুন।</li>
+<li>মোবাইল ও কম্পিউটার থেকে ওয়েবসাইট দেখুন।</li>
+</ol>
+<div class="note">
+শুধু Static Website প্রকাশের জন্য GitHub Pages ব্যবহার করা যায়।
+এটি সাধারণ Backend Server বা Database Hosting-এর বিকল্প নয়।
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">১০. ওয়েবসাইট SEO-এর প্রাথমিক নিয়ম</h2>
+<p>
+SEO-এর পূর্ণরূপ Search Engine Optimization।
+ওয়েবসাইটের বিষয়বস্তু ও কাঠামো এমনভাবে সাজানো, যাতে
+সার্চ ইঞ্জিন সহজে পেজ বুঝতে পারে এবং ব্যবহারকারীরা
+প্রাসঙ্গিক তথ্য খুঁজে পেতে পারেন।
+</p>
+<ul>
+<li>প্রতিটি পেজে নির্দিষ্ট ও অর্থবহ Title ব্যবহার করুন।</li>
+<li>প্রাসঙ্গিক Meta Description লিখুন।</li>
+<li>সঠিক Heading Structure বজায় রাখুন।</li>
+<li>ছবিতে অর্থবহ Alt Text যুক্ত করুন।</li>
+<li>একই ওয়েবসাইটের সম্পর্কিত পেজগুলোর মধ্যে Internal Link দিন।</li>
+<li>পরিষ্কার ও অর্থবহ URL ব্যবহার করুন।</li>
+<li>মোবাইল ব্যবহারকারীদের অভিজ্ঞতা উন্নত করুন।</li>
+<li>মানসম্মত ও মৌলিক কনটেন্ট প্রকাশ করুন।</li>
+<li>ভাঙা লিংক ও ভুল তথ্য নিয়মিত পরীক্ষা করুন।</li>
+</ul>
+<div class="gold-note">
+SEO করলে সার্চ ইঞ্জিনে প্রদর্শনের সুযোগ উন্নত হতে পারে,
+তবে কোনো নির্দিষ্ট অবস্থান বা দ্রুত ফলাফলের নিশ্চয়তা নেই।
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">১১. ওয়েবসাইট নিরাপত্তা ও রক্ষণাবেক্ষণ</h2>
+<p>
+একটি ওয়েবসাইট প্রকাশের পর সেটির নিরাপত্তা ও রক্ষণাবেক্ষণের
+প্রতি নিয়মিত মনোযোগ দিতে হবে। ব্যবহারকারীর তথ্য সংগ্রহ করলে
+সেটি নিরাপদে পরিচালনা করা আরও গুরুত্বপূর্ণ।
+</p>
+<ul>
+<li>বিশ্বস্ত ও নিরাপদ Hosting ব্যবহার করুন।</li>
+<li>ওয়েবসাইটে HTTPS নিশ্চিত করুন।</li>
+<li>অপ্রয়োজনীয় Script ও Third-party Code ব্যবহার করবেন না।</li>
+<li>প্রয়োজনীয় ফাইলের Backup রাখুন।</li>
+<li>Form-এর তথ্য যথাযথভাবে যাচাই করুন।</li>
+<li>ব্যবহারকারীর Password বা ব্যক্তিগত তথ্য প্রকাশ করবেন না।</li>
+<li>ওয়েবসাইটের লিংক ও পেজ নিয়মিত পরীক্ষা করুন।</li>
+<li>ব্যবহৃত সফটওয়্যার ও লাইব্রেরি হালনাগাদ রাখুন।</li>
+</ul>
+</section>
+
+<section class="section" id="practice">
+<h2 class="section-title">১২. নতুনদের জন্য ৭ দিনের অনুশীলন পরিকল্পনা</h2>
+<p>
+প্রতিদিন অল্প সময় দিলেও নিয়মিত অনুশীলন করুন।
+প্রতিটি দিনের কাজ শেষে নিজের ফাইল সংরক্ষণ করুন।
+</p>
+<div class="table-wrap">
+<table>
+<tr><th>দিন</th><th>শেখার বিষয়</th><th>অনুশীলনের কাজ</th></tr>
+<tr><td>১ম দিন</td><td>HTML পরিচিতি</td><td>একটি পরিচিতি পেজ তৈরি</td></tr>
+<tr><td>২য় দিন</td><td>HTML Elements</td><td>ছবি, লিংক ও তালিকা যোগ</td></tr>
+<tr><td>৩য় দিন</td><td>CSS Basics</td><td>রঙ, ফন্ট ও বর্ডার পরিবর্তন</td></tr>
+<tr><td>৪র্থ দিন</td><td>CSS Layout</td><td>একটি সুন্দর Card Layout তৈরি</td></tr>
+<tr><td>৫ম দিন</td><td>Responsive Design</td><td>মোবাইল উপযোগী পেজ তৈরি</td></tr>
+<tr><td>৬ষ্ঠ দিন</td><td>JavaScript Basics</td><td>একটি কার্যকর বাটন তৈরি</td></tr>
+<tr><td>৭ম দিন</td><td>Mini Project</td><td>একটি সম্পূর্ণ পরিচিতি ওয়েবসাইট তৈরি</td></tr>
+</table>
+</div>
+<p>
+এই সাত দিন প্রাথমিক অনুশীলনের জন্য। দক্ষতা অর্জনের জন্য
+পরবর্তী সময়েও নিয়মিত নতুন বিষয় শিখতে হবে এবং বড় প্রজেক্ট
+তৈরি করতে হবে।
+</p>
+</section>
+
+<section class="section">
+<h2 class="section-title">১৩. ওয়েব ডিজাইনের পোর্টফোলিও তৈরি</h2>
+<p>
+পোর্টফোলিও হলো আপনার তৈরি ওয়েবসাইট ও ডিজাইনের নমুনা।
+এটি দেখে অন্যরা আপনার কাজের ধরন, দক্ষতা ও অভিজ্ঞতা
+সম্পর্কে ধারণা পেতে পারেন।
+</p>
+<h3>পোর্টফোলিওতে যা রাখবেন</h3>
+<ul>
+<li>নিজের পরিচিতি ও দক্ষতার সংক্ষিপ্ত বিবরণ।</li>
+<li>কমপক্ষে কয়েকটি নিজস্ব ওয়েবসাইট প্রজেক্ট।</li>
+<li>প্রতিটি প্রজেক্টের উদ্দেশ্য ও বৈশিষ্ট্য।</li>
+<li>প্রকাশিত প্রজেক্টের Live Link।</li>
+<li>ব্যবহৃত HTML, CSS ও JavaScript-এর উল্লেখ।</li>
+<li>যোগাযোগের তথ্য।</li>
+</ul>
+<h3>পোর্টফোলিওর মান উন্নত করার উপায়</h3>
+<ul>
+<li>নিজের তৈরি মৌলিক কাজ যুক্ত করুন।</li>
+<li>ভাঙা লিংক বা অসম্পূর্ণ পেজ রাখবেন না।</li>
+<li>মোবাইল ও ডেস্কটপে পরীক্ষা করুন।</li>
+<li>প্রতিটি প্রজেক্টের বিবরণ পরিষ্কারভাবে লিখুন।</li>
+<li>নতুন দক্ষতা অর্জনের সঙ্গে পোর্টফোলিও আপডেট করুন।</li>
+</ul>
+</section>
+
+<section class="section">
+<h2 class="section-title">১৪. ওয়েব ডিজাইন ও ফ্রিল্যান্সিংয়ের সুযোগ</h2>
+<p>
+ওয়েব ডিজাইন শেখার পর বিভিন্ন ব্যক্তি, ব্যবসা ও প্রতিষ্ঠানের
+জন্য ওয়েবসাইট তৈরির কাজ খুঁজতে পারেন। তবে কাজ পাওয়ার আগে
+প্রয়োজনীয় দক্ষতা, বাস্তব অভিজ্ঞতা এবং মানসম্মত পোর্টফোলিও
+তৈরি করা জরুরি।
+</p>
+<h3>যেসব কাজের জন্য প্রস্তুতি নিতে পারেন</h3>
+<ul>
+<li>Personal Portfolio Website।</li>
+<li>Business Website Design।</li>
+<li>Educational Website Design।</li>
+<li>Landing Page Design।</li>
+<li>Responsive Website Layout।</li>
+<li>Website Content Update ও Maintenance।</li>
+</ul>
+<h3>ক্লায়েন্টের সঙ্গে কাজ করার নিয়ম</h3>
+<ol>
+<li>ক্লায়েন্টের প্রয়োজন ও লক্ষ্য ভালোভাবে বুঝুন।</li>
+<li>কাজের পরিধি ও পেজের সংখ্যা নির্ধারণ করুন।</li>
+<li>কাজের সময়সীমা ও মূল্য আগে আলোচনা করুন।</li>
+<li>ডিজাইনের নমুনা অনুমোদন নিয়ে কাজ এগিয়ে নিন।</li>
+<li>কাজের অগ্রগতি সম্পর্কে যোগাযোগ রাখুন।</li>
+<li>চুক্তি অনুযায়ী কাজ সম্পন্ন করে বুঝিয়ে দিন।</li>
+</ol>
+<div class="gold-note">
+শুধু ওয়েব ডিজাইন জানলেই আয় নিশ্চিত নয়।
+দক্ষতা, অভিজ্ঞতা, যোগাযোগ, কাজের মান এবং বাজারের চাহিদা
+অনুযায়ী সুযোগ তৈরি হয়। কোনো নির্দিষ্ট আয়ের নিশ্চয়তা নেই।
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">১৫. ওয়েব ডিজাইনের সাধারণ ভুল ও সমাধান</h2>
+
+<div class="lesson">
+<h3>ভুল ১: শুধু কম্পিউটারের জন্য ডিজাইন করা</h3>
+<p><strong>সমাধান:</strong> মোবাইল, ট্যাবলেট ও কম্পিউটারে পরীক্ষা করুন।</p>
+</div>
+<div class="lesson">
+<h3>ভুল ২: অতিরিক্ত রঙ ও ফন্ট ব্যবহার</h3>
+<p><strong>সমাধান:</strong> সীমিত রঙ ও সামঞ্জস্যপূর্ণ ফন্ট ব্যবহার করুন।</p>
+</div>
+<div class="lesson">
+<h3>ভুল ৩: অপ্রয়োজনীয় বড় ছবি ব্যবহার</h3>
+<p><strong>সমাধান:</strong> উপযুক্ত আকারের ছবি ব্যবহার ও প্রয়োজন অনুযায়ী Compress করুন।</p>
+</div>
+<div class="lesson">
+<h3>ভুল ৪: Navigation অস্পষ্ট রাখা</h3>
+<p><strong>সমাধান:</strong> মেনুর নাম সহজ ও অর্থবহ রাখুন।</p>
+</div>
+<div class="lesson">
+<h3>ভুল ৫: পেজে ভুল লিংক রাখা</h3>
+<p><strong>সমাধান:</strong> প্রকাশের আগে সব লিংক পরীক্ষা করুন।</p>
+</div>
+<div class="lesson">
+<h3>ভুল ৬: অন্যের কোড বা ডিজাইন নকল করা</h3>
+<p><strong>সমাধান:</strong> শেখার জন্য উদাহরণ দেখুন, কিন্তু নিজের প্রয়োজন
+অনুযায়ী মৌলিক কাজ তৈরি করুন এবং লাইসেন্সের নিয়ম মানুন।</p>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">১৬. ওয়েবসাইট প্রকাশের আগে চেকলিস্ট</h2>
+<ul class="checklist">
+<li>ওয়েবসাইটের সব পেজ ঠিকভাবে খুলছে।</li>
+<li>সব Navigation Link সঠিক জায়গায় যাচ্ছে।</li>
+<li>মোবাইল ও কম্পিউটারে ডিজাইন ঠিক আছে।</li>
+<li>সব ছবি ঠিকভাবে প্রদর্শিত হচ্ছে।</li>
+<li>লেখা ও বানানের ভুল পরীক্ষা করা হয়েছে।</li>
+<li>প্রতিটি পেজে সঠিক Title ও Description রয়েছে।</li>
+<li>অপ্রয়োজনীয় বড় ফাইল ও Script কমানো হয়েছে।</li>
+<li>যোগাযোগের তথ্য সঠিক রয়েছে।</li>
+<li>গোপনীয়তা ও প্রয়োজনীয় নীতিমালার লিংক রয়েছে।</li>
+<li>প্রয়োজনীয় Backup সংরক্ষণ করা হয়েছে।</li>
+</ul>
+</section>
+
+<section class="section">
+<h2 class="section-title">১৭. ওয়েব ডিজাইন শেখার FAQ</h2>
+
+<div class="faq-item">
+<h3>প্রশ্ন: ওয়েব ডিজাইন শিখতে কি আগে থেকে প্রোগ্রামিং জানতে হবে?</h3>
+<p>না। HTML ও CSS দিয়ে শুরু করতে পারেন। পরে JavaScript শিখলে
+ওয়েবসাইটে ইন্টারঅ্যাকটিভ সুবিধা যোগ করতে পারবেন।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: মোবাইল দিয়ে কি ওয়েব ডিজাইন শেখা সম্ভব?</h3>
+<p>কিছু অনলাইন Editor ও Learning Platform দিয়ে প্রাথমিক অনুশীলন
+করা যায়। তবে নিয়মিত ওয়েবসাইট তৈরি ও পরীক্ষা করার জন্য কম্পিউটার
+বেশি সুবিধাজনক।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: HTML কি প্রোগ্রামিং ভাষা?</h3>
+<p>HTML একটি Markup Language। এটি ওয়েব পেজের কাঠামো তৈরি করে।
+CSS ডিজাইন করে এবং JavaScript প্রোগ্রামিংয়ের মাধ্যমে আচরণ নিয়ন্ত্রণ করে।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: CSS ছাড়া কি ওয়েবসাইট তৈরি করা যায়?</h3>
+<p>হ্যাঁ, সাধারণ HTML পেজ তৈরি করা যায়। তবে সুন্দর ও আধুনিক
+ডিজাইন তৈরির জন্য CSS গুরুত্বপূর্ণ।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: JavaScript কি শুরুতেই শিখতে হবে?</h3>
+<p>প্রথমে HTML ও CSS-এর ভিত্তি তৈরি করুন। এরপর JavaScript
+শিখলে বিষয়টি বোঝা সহজ হবে।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: ওয়েবসাইট তৈরি করতে কত দিন লাগে?</h3>
+<p>এটি ওয়েবসাইটের আকার, প্রয়োজনীয় ফিচার ও আপনার দক্ষতার ওপর
+নির্ভর করে। সাধারণ ওয়েবসাইট এবং জটিল ওয়েব অ্যাপ্লিকেশনের
+সময় এক নয়।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: GitHub Pages দিয়ে কি ওয়েবসাইট প্রকাশ করা যায়?</h3>
+<p>হ্যাঁ। HTML, CSS ও JavaScript ভিত্তিক Static Website
+GitHub Pages দিয়ে প্রকাশ করা যায়। তবে Server-side Backend
+চালানোর জন্য এটি সাধারণ Hosting-এর বিকল্প নয়।</p>
+</div>
+
+<div class="faq-item">
+<h3>প্রশ্ন: ওয়েব ডিজাইন শিখে কি ফ্রিল্যান্সিং করা সম্ভব?</h3>
+<p>দক্ষতা, পোর্টফোলিও ও কাজের অভিজ্ঞতা তৈরি হলে বিভিন্ন
+ওয়েব ডিজাইন প্রজেক্টের সুযোগ খুঁজতে পারেন।</p>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">১৮. আমাদের শেখার লক্ষ্য</h2>
+<p>
+আমাদের উদ্দেশ্য হলো নতুনদের জন্য সহজ বাংলায় প্রযুক্তি ও
+ডিজিটাল দক্ষতা শেখার সুযোগ তৈরি করা। ওয়েব ডিজাইন শেখার
+প্রতিটি ধাপে নিজের হাতে কাজ করুন, ভুল থেকে শিখুন এবং
+ধীরে ধীরে আরও ভালো ওয়েবসাইট তৈরি করার চেষ্টা করুন।
+</p>
+<p>
+শেখার পাশাপাশি নিজের কাজ সংরক্ষণ করুন। প্রতিটি নতুন
+প্রজেক্ট আপনার অভিজ্ঞতা ও আত্মবিশ্বাস বাড়াতে সাহায্য করবে।
+</p>
+<div class="gold-note">
+<strong>আমাদের মূল বার্তা:</strong><br>
+শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
+</div>
+</section>
+
+<div class="cta">
+<h2>আপনার ওয়েব ডিজাইন শেখার যাত্রা শুরু হোক আজই</h2>
+<p>
+একটি ছোট ওয়েব পেজ তৈরি করুন, নিয়মিত অনুশীলন করুন
+এবং ধীরে ধীরে নিজের দক্ষতা উন্নত করুন।
+</p>
+<a class="btn btn-gold" href="freelancing.html">ফ্রিল্যান্সিং শেখার গাইড</a>
+<a class="btn btn-light" href="graphic-design.html">গ্রাফিক ডিজাইন শিখুন</a>
+<a class="btn btn-light" href="contact.html">যোগাযোগ করুন</a>
+</div>
+
+</main>
+
+<footer>
+<div class="container">
+<p><strong>Md Rifat Ahmed – Personal & Online Business</strong></p>
+<p>Learning • Digital Skills • Technology • Online Business</p>
+<p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+<p>
+<a href="index.html">হোম</a> |
+<a href="about.html">আমাদের সম্পর্কে</a> |
+<a href="services.html">সেবাসমূহ</a> |
+<a href="privacy-policy.html">গোপনীয়তা নীতি</a> |
+<a href="contact.html">যোগাযোগ</a>
+</p>
+<p>যোগাযোগ: <a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
+<p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>
