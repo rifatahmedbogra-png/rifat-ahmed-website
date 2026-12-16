@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>সফটওয়্যার প্রযুক্তি শেখার সম্পূর্ণ গাইড | Md Rifat Ahmed</title>
+<meta name="description" content="নতুনদের জন্য সফটওয়্যার প্রযুক্তি শেখার বাংলা গাইড। অপারেটিং সিস্টেম, অ্যাপ্লিকেশন, সফটওয়্যার ইনস্টল, আপডেট, নিরাপত্তা ও সমস্যা সমাধান শিখুন।">
+<meta name="keywords" content="Software Technology Bangla, সফটওয়্যার শিক্ষা, Operating System, Application Software, Windows, Android, Software Installation">
+<meta name="author" content="Md Rifat Ahmed">
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/software-technology.html">
+
+<style>
+:root{
+ --navy:#071d35;
+ --blue:#1769aa;
+ --gold:#f0c040;
+ --light:#f3f7fc;
+ --white:#fff;
+ --text:#26364a;
+ --muted:#64748b;
+ --border:#dce5ef;
+ --green:#14804a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,"Noto Sans Bengali",sans-serif;
+ background:var(--light);
+ color:var(--text);
+ line-height:1.85;
+}
+a{text-decoration:none;color:var(--blue)}
+.container{width:92%;max-width:1120px;margin:auto}
+header{
+ background:var(--navy);
+ color:white;
+ padding:17px 0;
+ border-bottom:4px solid var(--gold);
+}
+.header-content{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:12px;
+}
+.logo{font-size:21px;font-weight:bold;color:white}
+.logo span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:15px}
+nav a{color:white;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{
+ background:linear-gradient(130deg,#071d35,#124d83,#1769aa);
+ color:white;
+ padding:65px 20px;
+ text-align:center;
+}
+.hero .tag{
+ display:inline-block;
+ padding:6px 16px;
+ border:1px solid #ffffff70;
+ border-radius:30px;
+ margin-bottom:18px;
+ font-size:14px;
+}
+.hero h1{font-size:34px;margin-bottom:12px}
+.hero p{max-width:780px;margin:0 auto 22px;color:#e4edf8}
+.hero-buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{
+ display:inline-block;
+ padding:11px 21px;
+ border-radius:7px;
+ font-weight:bold;
+}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-outline{border:1px solid white;color:white}
+main{padding:35px 0 60px}
+.section{margin-bottom:32px}
+.section-title{
+ color:var(--navy);
+ font-size:25px;
+ margin-bottom:14px;
+ border-left:5px solid var(--gold);
+ padding-left:12px;
+}
+.intro-box{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:22px;
+ box-shadow:0 5px 18px #071d3508;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:17px;
+}
+.card{
+ background:white;
+ padding:20px;
+ border:1px solid var(--border);
+ border-radius:11px;
+ box-shadow:0 4px 14px #071d3508;
+}
+.card h3{color:var(--blue);font-size:19px;margin-bottom:8px}
+.card p{font-size:15px}
+.number{
+ display:inline-flex;
+ width:36px;height:36px;
+ align-items:center;justify-content:center;
+ background:#e8f2fc;
+ color:var(--blue);
+ font-weight:bold;
+ border-radius:9px;
+ margin-bottom:10px;
+}
+.content-box{
+ background:white;
+ padding:23px;
+ border-radius:11px;
+ border:1px solid var(--border);
+ margin-top:15px;
+}
+.content-box h3{color:var(--blue);margin:16px 0 7px}
+.content-box h3:first-child{margin-top:0}
+.content-box ul,.content-box ol{padding-left:24px}
+.content-box li{margin-bottom:7px}
+.note{
+ background:#fff9e8;
+ border-left:4px solid var(--gold);
+ padding:14px 17px;
+ border-radius:7px;
+ margin:15px 0;
+}
+.success-note{
+ background:#eaf7ef;
+ border-left:4px solid var(--green);
+ padding:14px 17px;
+ border-radius:7px;
+ margin:15px 0;
+}
+.table-wrap{overflow-x:auto;margin-top:15px}
+table{
+ width:100%;
+ border-collapse:collapse;
+ background:white;
+ min-width:570px;
+}
+th,td{
+ padding:12px;
+ border:1px solid var(--border);
+ text-align:left;
+}
+th{background:var(--navy);color:white}
+tr:nth-child(even){background:#f5f8fc}
+.step{
+ display:flex;
+ gap:13px;
+ margin:14px 0;
+ align-items:flex-start;
+}
+.step-number{
+ min-width:32px;height:32px;
+ border-radius:50%;
+ background:var(--blue);
+ color:white;
+ text-align:center;
+ line-height:32px;
+ font-weight:bold;
+}
+.faq-item{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:9px;
+ padding:16px 19px;
+ margin-bottom:11px;
+}
+.faq-item h3{color:var(--blue);font-size:17px;margin-bottom:6px}
+.related a{
+ display:inline-block;
+ background:#eaf2fb;
+ padding:8px 13px;
+ border-radius:6px;
+ margin:5px;
+ font-size:14px;
+}
+.cta{
+ background:var(--navy);
+ color:white;
+ text-align:center;
+ padding:35px 20px;
+ border-radius:13px;
+}
+.cta h2{color:var(--gold);margin-bottom:10px}
+.cta p{max-width:700px;margin:0 auto 18px}
+footer{
+ background:#041426;
+ color:#d5dfeb;
+ padding:30px 0;
+ text-align:center;
+}
+.footer-links{margin:12px 0}
+.footer-links a{color:#d5dfeb;margin:5px 9px;font-size:14px}
+footer p{font-size:13px}
+@media(max-width:650px){
+ .hero{padding:45px 16px}
+ .hero h1{font-size:27px}
+ .section-title{font-size:22px}
+ .header-content{justify-content:center}
+ nav{justify-content:center}
+ .content-box{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="container header-content">
+  <a class="logo" href="index.html">Md Rifat <span>Ahmed</span></a>
+  <nav>
+   <a href="index.html">হোম</a>
+   <a href="about.html">আমার সম্পর্কে</a>
+   <a href="services.html">সেবাসমূহ</a>
+   <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+   <a href="contact.html">যোগাযোগ</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="container">
+  <span class="tag">Technology Learning Academy</span>
+  <h1>সফটওয়্যার প্রযুক্তি শিখুন</h1>
+  <p>Software Technology – কম্পিউটার ও স্মার্টফোনের সফটওয়্যার কীভাবে কাজ করে, কীভাবে ব্যবহার করতে হয় এবং কীভাবে নিরাপদ থাকতে হয়, তা শিখুন সহজ বাংলায়।</p>
+  <div class="hero-buttons">
+   <a href="#learning" class="btn btn-gold">শেখা শুরু করুন</a>
+   <a href="technology.html" class="btn btn-outline">প্রযুক্তি বিভাগের মূল পেজ</a>
+  </div>
+ </div>
+</section>
+
+<main class="container">
+
+<section class="section">
+ <h2 class="section-title">স্বাগতম সফটওয়্যার প্রযুক্তি শিক্ষায়</h2>
+ <div class="intro-box">
+  <p>আমরা প্রতিদিন কম্পিউটার, ল্যাপটপ ও স্মার্টফোন ব্যবহার করি। এসব ডিভাইসে বিভিন্ন কাজ সম্পন্ন করার জন্য সফটওয়্যার প্রয়োজন হয়। যেমন—Windows, Android, Microsoft Word, Excel, ব্রাউজার এবং বিভিন্ন মোবাইল অ্যাপ।</p>
+  <p>এই শিক্ষামূলক পেজে আপনি সফটওয়্যারের মৌলিক ধারণা থেকে শুরু করে ইনস্টলেশন, আপডেট, নিরাপত্তা এবং সাধারণ সমস্যা সমাধানের বিষয়গুলো ধাপে ধাপে শিখবেন।</p>
+  <div class="note"><strong>শেখার লক্ষ্য:</strong> সফটওয়্যার সম্পর্কে পরিষ্কার ধারণা তৈরি করা এবং নিরাপদে দৈনন্দিন কাজে সফটওয়্যার ব্যবহার করতে শেখা।</div>
+ </div>
+</section>
+
+<section class="section" id="learning">
+ <h2 class="section-title">এই পেজে যা যা শিখবেন</h2>
+ <div class="grid">
+  <div class="card"><span class="number">01</span><h3>সফটওয়্যার কী?</h3><p>সফটওয়্যারের সংজ্ঞা, কাজ এবং প্রয়োজনীয়তা সম্পর্কে জানুন।</p></div>
+  <div class="card"><span class="number">02</span><h3>সফটওয়্যারের ধরন</h3><p>System Software এবং Application Software-এর পার্থক্য শিখুন।</p></div>
+  <div class="card"><span class="number">03</span><h3>অপারেটিং সিস্টেম</h3><p>Windows, Android, Linux এবং অন্যান্য অপারেটিং সিস্টেম সম্পর্কে জানুন।</p></div>
+  <div class="card"><span class="number">04</span><h3>সফটওয়্যার ইনস্টলেশন</h3><p>নিরাপদ উৎস থেকে সফটওয়্যার ইনস্টল করার নিয়ম শিখুন।</p></div>
+  <div class="card"><span class="number">05</span><h3>আপডেট ও রক্ষণাবেক্ষণ</h3><p>সফটওয়্যার আপডেট, আনইনস্টল ও ব্যবস্থাপনা শিখুন।</p></div>
+  <div class="card"><span class="number">06</span><h3>সাইবার নিরাপত্তা</h3><p>ভাইরাস, ম্যালওয়্যার ও ঝুঁকিপূর্ণ সফটওয়্যার থেকে নিরাপদ থাকুন।</p></div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">১. সফটওয়্যার কী?</h2>
+ <div class="content-box">
+  <p>Software হলো কিছু নির্দেশনা, প্রোগ্রাম ও ডেটার সমষ্টি, যা কম্পিউটার বা স্মার্টফোনকে নির্দিষ্ট কাজ করতে সাহায্য করে। হার্ডওয়্যার হলো ডিভাইসের স্পর্শযোগ্য অংশ, আর সফটওয়্যার হলো সেই ডিভাইস পরিচালনার নির্দেশনা।</p>
+  <h3>সহজ উদাহরণ</h3>
+  <ul>
+   <li>Microsoft Word দিয়ে লেখা ও ডকুমেন্ট তৈরি করা যায়।</li>
+   <li>Microsoft Excel দিয়ে হিসাব ও ডেটা সাজানো যায়।</li>
+   <li>Google Chrome বা Firefox দিয়ে ওয়েবসাইট দেখা যায়।</li>
+   <li>Android অপারেটিং সিস্টেম দিয়ে স্মার্টফোন পরিচালিত হয়।</li>
+   <li>একটি ছবি সম্পাদনার সফটওয়্যার দিয়ে ছবির রং, আলো ও আকার পরিবর্তন করা যায়।</li>
+  </ul>
+  <div class="success-note"><strong>মনে রাখুন:</strong> হার্ডওয়্যার ছাড়া সফটওয়্যার চলতে পারে না, আবার সফটওয়্যার ছাড়া সাধারণ কম্পিউটার দিয়ে অধিকাংশ কাজ করাও সম্ভব নয়।</div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">২. সফটওয়্যারের প্রধান ধরন</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>System Software</h3>
+   <p>এই সফটওয়্যার কম্পিউটারের হার্ডওয়্যার ও অন্যান্য সফটওয়্যার পরিচালনায় সাহায্য করে।</p>
+   <p><strong>উদাহরণ:</strong> Windows, Linux, Android, Device Drivers।</p>
+  </div>
+  <div class="card">
+   <h3>Application Software</h3>
+   <p>ব্যবহারকারীর নির্দিষ্ট কাজ সম্পন্ন করার জন্য তৈরি সফটওয়্যার।</p>
+   <p><strong>উদাহরণ:</strong> Word, Excel, PowerPoint, Photoshop, Firefox।</p>
+  </div>
+  <div class="card">
+   <h3>Utility Software</h3>
+   <p>ডিভাইসের রক্ষণাবেক্ষণ, নিরাপত্তা ও ব্যবস্থাপনায় সহায়তা করে।</p>
+   <p><strong>উদাহরণ:</strong> Backup Tools, Security Software, Disk Management Tools।</p>
+  </div>
+ </div>
+ <div class="table-wrap">
+  <table>
+   <tr><th>বিষয়</th><th>System Software</th><th>Application Software</th></tr>
+   <tr><td>মূল কাজ</td><td>ডিভাইস পরিচালনা</td><td>নির্দিষ্ট কাজ সম্পন্ন করা</td></tr>
+   <tr><td>ব্যবহারের উদাহরণ</td><td>Windows</td><td>Microsoft Word</td></tr>
+   <tr><td>প্রয়োজন</td><td>সিস্টেম চালাতে গুরুত্বপূর্ণ</td><td>ব্যবহারকারীর কাজ অনুযায়ী</td></tr>
+  </table>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৩. অপারেটিং সিস্টেম কী?</h2>
+ <div class="content-box">
+  <p>Operating System বা OS হলো এমন একটি System Software, যা কম্পিউটার বা স্মার্টফোনের বিভিন্ন কাজ নিয়ন্ত্রণ করে। ব্যবহারকারী এবং ডিভাইসের হার্ডওয়্যারের মধ্যে এটি যোগাযোগ তৈরি করে।</p>
+  <h3>জনপ্রিয় অপারেটিং সিস্টেম</h3>
+  <ul>
+   <li><strong>Windows:</strong> ডেস্কটপ ও ল্যাপটপে বহুল ব্যবহৃত অপারেটিং সিস্টেম।</li>
+   <li><strong>Linux:</strong> বিভিন্ন কম্পিউটার, সার্ভার ও প্রযুক্তিগত কাজে ব্যবহৃত হয়।</li>
+   <li><strong>Android:</strong> বহু স্মার্টফোন ও ট্যাবলেটে ব্যবহৃত হয়।</li>
+   <li><strong>iOS:</strong> Apple-এর iPhone-এ ব্যবহৃত অপারেটিং সিস্টেম।</li>
+   <li><strong>macOS:</strong> Apple-এর Mac কম্পিউটারে ব্যবহৃত হয়।</li>
+  </ul>
+  <h3>অপারেটিং সিস্টেমের কাজ</h3>
+  <ul>
+   <li>ফাইল ও ফোল্ডার পরিচালনা করা।</li>
+   <li>মেমোরি ও প্রসেসর ব্যবস্থাপনা করা।</li>
+   <li>কিবোর্ড, মাউস, প্রিন্টারসহ ডিভাইস পরিচালনা করা।</li>
+   <li>অ্যাপ্লিকেশন চালানোর পরিবেশ তৈরি করা।</li>
+   <li>ব্যবহারকারীর অ্যাকাউন্ট ও নিরাপত্তা নিয়ন্ত্রণ করা।</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৪. সফটওয়্যার ইনস্টল করার নিয়ম</h2>
+ <div class="content-box">
+  <p>নতুন কোনো সফটওয়্যার ব্যবহারের আগে সেটি কোথা থেকে ডাউনলোড করছেন, তা যাচাই করা জরুরি। অজানা ওয়েবসাইটের ফাইল ডাউনলোড করলে ভাইরাস বা ক্ষতিকর প্রোগ্রাম ডিভাইসে প্রবেশ করতে পারে।</p>
+  <h3>Windows কম্পিউটারে ইনস্টলেশনের সাধারণ ধাপ</h3>
+  <div class="step"><span class="step-number">1</span><p>সফটওয়্যারটির অফিসিয়াল ওয়েবসাইট বা বিশ্বস্ত উৎস খুঁজুন।</p></div>
+  <div class="step"><span class="step-number">2</span><p>আপনার Windows-এর সঙ্গে সামঞ্জস্যপূর্ণ সংস্করণ নির্বাচন করুন।</p></div>
+  <div class="step"><span class="step-number">3</span><p>ডাউনলোড করা ফাইলটি নিরাপত্তা সফটওয়্যার দিয়ে পরীক্ষা করুন।</p></div>
+  <div class="step"><span class="step-number">4</span><p>ইনস্টলেশন ফাইল চালিয়ে নির্দেশনা অনুসরণ করুন।</p></div>
+  <div class="step"><span class="step-number">5</span><p>অপ্রয়োজনীয় অতিরিক্ত সফটওয়্যার বা অনুমতি নির্বাচন করবেন না।</p></div>
+  <div class="step"><span class="step-number">6</span><p>ইনস্টলেশন শেষে সফটওয়্যারটি খুলে পরীক্ষা করুন।</p></div>
+  <div class="note"><strong>সতর্কতা:</strong> ক্র্যাক, পাইরেটেড বা পরিবর্তিত সফটওয়্যার ব্যবহার করবেন না। এগুলোতে নিরাপত্তা ঝুঁকি থাকতে পারে এবং লাইসেন্সের শর্তও লঙ্ঘিত হতে পারে।</div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৫. সফটওয়্যার আপডেট কেন প্রয়োজন?</h2>
+ <div class="content-box">
+  <p>Software Update হলো সফটওয়্যারের নতুন সংস্করণ বা সংশোধন ইনস্টল করা। আপডেটের মাধ্যমে নিরাপত্তার দুর্বলতা ঠিক করা, ত্রুটি দূর করা এবং নতুন সুবিধা যোগ করা হতে পারে।</p>
+  <h3>আপডেট করার উপকারিতা</h3>
+  <ul>
+   <li>পরিচিত নিরাপত্তা দুর্বলতা সংশোধন হতে পারে।</li>
+   <li>সফটওয়্যারের বিভিন্ন সমস্যা সমাধান হতে পারে।</li>
+   <li>নতুন ফিচার পাওয়া যেতে পারে।</li>
+   <li>অন্যান্য সফটওয়্যারের সঙ্গে সামঞ্জস্য উন্নত হতে পারে।</li>
+  </ul>
+  <h3>আপডেটের আগে যা করবেন</h3>
+  <ul>
+   <li>গুরুত্বপূর্ণ ফাইলের ব্যাকআপ রাখুন।</li>
+   <li>ডিভাইসে পর্যাপ্ত জায়গা আছে কি না দেখুন।</li>
+   <li>অফিসিয়াল Update System ব্যবহার করুন।</li>
+   <li>ল্যাপটপে পর্যাপ্ত চার্জ বা বিদ্যুৎ সংযোগ রাখুন।</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৬. সফটওয়্যার আনইনস্টল করার নিয়ম</h2>
+ <div class="content-box">
+  <p>যে সফটওয়্যার আর প্রয়োজন নেই, সেটি আনইনস্টল করলে ডিভাইসের জায়গা খালি হতে পারে। তবে প্রয়োজনীয় System Software মুছে ফেলা উচিত নয়।</p>
+  <h3>Windows-এ সাধারণ পদ্ধতি</h3>
+  <ol>
+   <li>Start Menu খুলুন।</li>
+   <li>Settings-এ প্রবেশ করুন।</li>
+   <li>Apps বা Installed Apps অপশন খুঁজুন।</li>
+   <li>যে সফটওয়্যারটি সরাতে চান সেটি নির্বাচন করুন।</li>
+   <li>Uninstall নির্বাচন করে নির্দেশনা অনুসরণ করুন।</li>
+  </ol>
+  <p>Windows-এর সংস্করণ অনুযায়ী মেনুর নাম ও অবস্থান কিছুটা আলাদা হতে পারে।</p>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৭. সফটওয়্যার নিরাপত্তা ও সাইবার সচেতনতা</h2>
+ <div class="content-box">
+  <p>সফটওয়্যার ব্যবহারের সময় নিরাপত্তার বিষয়টি খুব গুরুত্বপূর্ণ। ক্ষতিকর সফটওয়্যার আপনার ব্যক্তিগত তথ্য, ছবি, ডকুমেন্ট বা অ্যাকাউন্টের ক্ষতি করতে পারে।</p>
+  <h3>গুরুত্বপূর্ণ নিরাপত্তা ঝুঁকি</h3>
+  <ul>
+   <li><strong>Virus:</strong> ক্ষতিকর কোড, যা ফাইল বা সিস্টেমের ক্ষতি করতে পারে।</li>
+   <li><strong>Malware:</strong> বিভিন্ন ধরনের ক্ষতিকর সফটওয়্যারের সাধারণ নাম।</li>
+   <li><strong>Spyware:</strong> গোপনে ব্যবহারকারীর তথ্য সংগ্রহ করতে পারে।</li>
+   <li><strong>Ransomware:</strong> ফাইল লক বা এনক্রিপ্ট করে মুক্তিপণ দাবি করতে পারে।</li>
+   <li><strong>Phishing:</strong> ভুয়া ওয়েবসাইট বা বার্তার মাধ্যমে তথ্য হাতিয়ে নেওয়ার চেষ্টা।</li>
+  </ul>
+  <h3>নিরাপদ থাকার ১০টি নিয়ম</h3>
+  <ol>
+   <li>অফিসিয়াল উৎস থেকে সফটওয়্যার ডাউনলোড করুন।</li>
+   <li>অজানা ইমেইল বা মেসেজের লিংকে ক্লিক করবেন না।</li>
+   <li>অপরিচিত ফাইল খুলবেন না।</li>
+   <li>অপারেটিং সিস্টেম ও সফটওয়্যার আপডেট রাখুন।</li>
+   <li>শক্তিশালী ও আলাদা পাসওয়ার্ড ব্যবহার করুন।</li>
+   <li>যেখানে সম্ভব Two-Factor Authentication চালু রাখুন।</li>
+   <li>গুরুত্বপূর্ণ ফাইলের ব্যাকআপ রাখুন।</li>
+   <li>সফটওয়্যারের অনুমতি যাচাই করুন।</li>
+   <li>অপ্রয়োজনীয় অ্যাপ ও এক্সটেনশন সরিয়ে ফেলুন।</li>
+   <li>অস্বাভাবিক সতর্কবার্তা দেখলে যাচাই না করে কিছু ইনস্টল করবেন না।</li>
+  </ol>
+  <div class="success-note"><strong>মনে রাখবেন:</strong> কোনো সফটওয়্যার বা নিরাপত্তা ব্যবস্থা শতভাগ ঝুঁকিমুক্ত নয়। নিয়মিত সতর্কতা ও ব্যাকআপ খুবই জরুরি।</div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৮. Device Driver কী?</h2>
+ <div class="content-box">
+  <p>Device Driver হলো বিশেষ ধরনের System Software, যা অপারেটিং সিস্টেমকে বিভিন্ন হার্ডওয়্যার ডিভাইসের সঙ্গে যোগাযোগ করতে সাহায্য করে।</p>
+  <h3>কিছু উদাহরণ</h3>
+  <ul>
+   <li>Printer Driver – প্রিন্টার ব্যবহারের জন্য।</li>
+   <li>Audio Driver – সাউন্ড বা অডিও ব্যবস্থাপনার জন্য।</li>
+   <li>Graphics Driver – গ্রাফিক্স ও ডিসপ্লে ব্যবস্থাপনার জন্য।</li>
+   <li>Network Driver – নেটওয়ার্ক সংযোগ পরিচালনার জন্য।</li>
+  </ul>
+  <p>Driver সমস্যা হলে কোনো ডিভাইস সঠিকভাবে কাজ নাও করতে পারে। প্রয়োজন হলে কম্পিউটার বা হার্ডওয়্যার নির্মাতার অফিসিয়াল ওয়েবসাইট থেকে উপযুক্ত Driver সংগ্রহ করুন।</p>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">৯. সাধারণ সফটওয়্যার সমস্যা ও সমাধান</h2>
+ <div class="table-wrap">
+  <table>
+   <tr><th>সমস্যা</th><th>সম্ভাব্য কারণ</th><th>করণীয়</th></tr>
+   <tr><td>সফটওয়্যার খুলছে না</td><td>ত্রুটি বা অসম্পূর্ণ ইনস্টলেশন</td><td>রিস্টার্ট করে আপডেট বা পুনরায় ইনস্টল করুন</td></tr>
+   <tr><td>সফটওয়্যার ধীরগতিতে চলছে</td><td>কম RAM বা বেশি কাজ চালু</td><td>অপ্রয়োজনীয় অ্যাপ বন্ধ করুন</td></tr>
+   <tr><td>ইনস্টলেশন ব্যর্থ</td><td>কম জায়গা বা অসামঞ্জস্য</td><td>সিস্টেমের প্রয়োজনীয়তা যাচাই করুন</td></tr>
+   <tr><td>ইন্টারনেট সংযোগ নেই</td><td>নেটওয়ার্ক বা Driver সমস্যা</td><td>সংযোগ ও নেটওয়ার্ক সেটিং পরীক্ষা করুন</td></tr>
+   <tr><td>অ্যাপ ক্র্যাশ করছে</td><td>Bug বা পুরোনো সংস্করণ</td><td>আপডেট ও প্রয়োজনীয়তা যাচাই করুন</td></tr>
+  </table>
+ </div>
+ <div class="note">সমস্যা সমাধানের আগে গুরুত্বপূর্ণ ফাইল সংরক্ষণ করুন। অপরিচিত নির্দেশনা অনুসরণ করে System File মুছে ফেলবেন না।</div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">১০. দৈনন্দিন কাজে প্রয়োজনীয় সফটওয়্যার</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>Office Software</h3>
+   <p>ডকুমেন্ট, হিসাব, প্রেজেন্টেশন ও অফিসের কাজের জন্য।</p>
+   <p><strong>উদাহরণ:</strong> Microsoft Word, Excel, PowerPoint।</p>
+  </div>
+  <div class="card">
+   <h3>Web Browser</h3>
+   <p>ইন্টারনেট ব্যবহার ও ওয়েবসাইট দেখার জন্য।</p>
+   <p><strong>উদাহরণ:</strong> Firefox, Chrome, Edge।</p>
+  </div>
+  <div class="card">
+   <h3>Graphic Design</h3>
+   <p>ছবি, পোস্টার, ব্যানার ও ডিজাইন তৈরির জন্য।</p>
+   <p><strong>উদাহরণ:</strong> GIMP, Inkscape এবং অন্যান্য ডিজাইন টুল।</p>
+  </div>
+  <div class="card">
+   <h3>Communication</h3>
+   <p>অনলাইনে যোগাযোগ ও মিটিং করার জন্য।</p>
+   <p><strong>উদাহরণ:</strong> ইমেইল ও ভিডিও কনফারেন্সিং অ্যাপ।</p>
+  </div>
+  <div class="card">
+   <h3>Media Software</h3>
+   <p>অডিও, ভিডিও ও ছবি চালানো বা সম্পাদনার জন্য।</p>
+   <p><strong>উদাহরণ:</strong> VLC Media Player এবং বিভিন্ন এডিটর।</p>
+  </div>
+  <div class="card">
+   <h3>Development Tools</h3>
+   <p>ওয়েবসাইট ও সফটওয়্যার তৈরির কাজে ব্যবহৃত হয়।</p>
+   <p><strong>উদাহরণ:</strong> Visual Studio Code, Git।</p>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">১১. নতুনদের জন্য ব্যবহারিক অনুশীলন</h2>
+ <div class="content-box">
+  <p>শুধু পড়লেই হবে না, নিজে হাতে অনুশীলন করলে সফটওয়্যার সম্পর্কে ভালো ধারণা তৈরি হবে।</p>
+  <h3>অনুশীলন ১: সফটওয়্যার শনাক্ত করুন</h3>
+  <ul>
+   <li>আপনার কম্পিউটারে কোন Operating System আছে তা দেখুন।</li>
+   <li>কম্পিউটারে ইনস্টল করা পাঁচটি সফটওয়্যারের নাম লিখুন।</li>
+   <li>কোনটি System Software এবং কোনটি Application Software তা চিহ্নিত করুন।</li>
+  </ul>
+  <h3>অনুশীলন ২: সফটওয়্যার ব্যবস্থাপনা</h3>
+  <ul>
+   <li>একটি সফটওয়্যারের অফিসিয়াল ওয়েবসাইট খুঁজে বের করুন।</li>
+   <li>সফটওয়্যারটির System Requirements পড়ুন।</li>
+   <li>ইনস্টল করার আগে কী কী বিষয় যাচাই করতে হয় তা লিখুন।</li>
+  </ul>
+  <h3>অনুশীলন ৩: নিরাপত্তা সচেতনতা</h3>
+  <ul>
+   <li>একটি শক্তিশালী পাসওয়ার্ড তৈরির নিয়ম শিখুন।</li>
+   <li>ব্যাকআপ রাখার জন্য একটি পরিকল্পনা তৈরি করুন।</li>
+   <li>অজানা লিংক ও ফাইল কেন ঝুঁকিপূর্ণ তা লিখুন।</li>
+  </ul>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">১২. গুরুত্বপূর্ণ প্রযুক্তিগত শব্দ</h2>
+ <div class="table-wrap">
+  <table>
+   <tr><th>English Term</th><th>বাংলা অর্থ ও ব্যাখ্যা</th></tr>
+   <tr><td>Software</td><td>কম্পিউটার পরিচালনার নির্দেশনা ও প্রোগ্রাম</td></tr>
+   <tr><td>Operating System</td><td>ডিভাইস পরিচালনার মূল সিস্টেম সফটওয়্যার</td></tr>
+   <tr><td>Application</td><td>নির্দিষ্ট কাজের জন্য তৈরি প্রোগ্রাম</td></tr>
+   <tr><td>Installation</td><td>ডিভাইসে সফটওয়্যার স্থাপন</td></tr>
+   <tr><td>Update</td><td>সফটওয়্যারের নতুন সংস্করণ বা সংশোধন</td></tr>
+   <tr><td>Uninstall</td><td>সফটওয়্যার সরিয়ে ফেলা</td></tr>
+   <tr><td>Driver</td><td>হার্ডওয়্যার পরিচালনায় সহায়ক সফটওয়্যার</td></tr>
+   <tr><td>Malware</td><td>ক্ষতিকর সফটওয়্যার</td></tr>
+   <tr><td>Backup</td><td>গুরুত্বপূর্ণ ডেটার অতিরিক্ত কপি</td></tr>
+   <tr><td>License</td><td>সফটওয়্যার ব্যবহারের অনুমতি ও শর্ত</td></tr>
+  </table>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">১৩. সচরাচর জিজ্ঞাসা (FAQ)</h2>
+ <div class="faq-item">
+  <h3>১. সফটওয়্যার ছাড়া কি কম্পিউটার চালানো যায়?</h3>
+  <p>সাধারণ ব্যবহারকারীর কাজের জন্য অপারেটিং সিস্টেমসহ প্রয়োজনীয় সফটওয়্যার দরকার হয়।</p>
+ </div>
+ <div class="faq-item">
+  <h3>২. সব সফটওয়্যার কি বিনামূল্যে পাওয়া যায়?</h3>
+  <p>না। কিছু সফটওয়্যার বিনামূল্যে, কিছু পেইড এবং কিছু সফটওয়্যার সীমিত ফিচারসহ বিনামূল্যে ব্যবহার করা যায়। ব্যবহারের আগে লাইসেন্স যাচাই করুন।</p>
+ </div>
+ <div class="faq-item">
+  <h3>৩. সফটওয়্যার আপডেট না করলে কী হতে পারে?</h3>
+  <p>কিছু ক্ষেত্রে নিরাপত্তা দুর্বলতা, বাগ বা সামঞ্জস্যের সমস্যা থেকে যেতে পারে।</p>
+ </div>
+ <div class="faq-item">
+  <h3>৪. মোবাইল অ্যাপ কি সফটওয়্যার?</h3>
+  <p>হ্যাঁ। মোবাইল অ্যাপ হলো Application Software-এর একটি উদাহরণ।</p>
+ </div>
+ <div class="faq-item">
+  <h3>৫. সফটওয়্যার কোথা থেকে ডাউনলোড করা উচিত?</h3>
+  <p>সফটওয়্যারের অফিসিয়াল ওয়েবসাইট অথবা ডিভাইসের বিশ্বস্ত অ্যাপ স্টোর থেকে ডাউনলোড করা উচিত।</p>
+ </div>
+ <div class="faq-item">
+  <h3>৬. সফটওয়্যার শেখার জন্য প্রোগ্রামিং জানা কি জরুরি?</h3>
+  <p>না। সাধারণ সফটওয়্যার ব্যবহার শেখার জন্য প্রোগ্রামিং জানা জরুরি নয়। তবে সফটওয়্যার তৈরি করতে চাইলে প্রোগ্রামিং শেখা প্রয়োজন হতে পারে।</p>
+ </div>
+ <div class="faq-item">
+  <h3>৭. সফটওয়্যার শিখে কি কাজ করা সম্ভব?</h3>
+  <p>সফটওয়্যার ব্যবহারের দক্ষতা অফিসের কাজ, ডেটা এন্ট্রি, ডিজাইন, শিক্ষা এবং বিভিন্ন ডিজিটাল কাজে সহায়তা করতে পারে। তবে কাজ পাওয়া বা আয় নিশ্চিত নয়; অনুশীলন, দক্ষতা ও অভিজ্ঞতা প্রয়োজন।</p>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title">১৪. অন্যান্য প্রযুক্তি শেখার পেজ</h2>
+ <div class="intro-box related">
+  <p>প্রযুক্তি সম্পর্কে আরও জানতে নিচের পৃথক শিক্ষামূলক পেজগুলো দেখুন:</p>
+  <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+  <a href="computer-technology.html">কম্পিউটার প্রযুক্তি</a>
+  <a href="internet-technology.html">ইন্টারনেট প্রযুক্তি</a>
+  <a href="smartphone-technology.html">স্মার্টফোন প্রযুক্তি</a>
+  <a href="artificial-intelligence.html">কৃত্রিম বুদ্ধিমত্তা (AI)</a>
+  <a href="cloud-technology.html">ক্লাউড প্রযুক্তি</a>
+ </div>
+</section>
+
+<section class="section">
+ <div class="cta">
+  <h2>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</h2>
+  <p>প্রযুক্তির জ্ঞান প্রতিদিনের কাজকে আরও সহজ ও কার্যকর করতে পারে। নিয়মিত শিখুন, অনুশীলন করুন এবং নিরাপদ প্রযুক্তি ব্যবহারে সচেতন থাকুন।</p>
+  <a href="technology.html" class="btn btn-gold">প্রযুক্তি শিক্ষার মূল পেজে ফিরে যান</a>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <h3>Md Rifat Ahmed</h3>
+  <p>Personal & Online Business | Technology Learning</p>
+  <div class="footer-links">
+   <a href="index.html">হোম</a>
+   <a href="about.html">আমার সম্পর্কে</a>
+   <a href="services.html">সেবাসমূহ</a>
+   <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+   <a href="contact.html">যোগাযোগ</a>
+   <a href="privacy-policy.html">গোপনীয়তা নীতি</a>
+  </div>
+  <p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
+  <p>শিক্ষা, দক্ষতা ও প্রযুক্তি ব্যবহারে সচেতনতা তৈরিই আমাদের লক্ষ্য।</p>
+ </div>
+</footer>
+
+</body>
+</html>
