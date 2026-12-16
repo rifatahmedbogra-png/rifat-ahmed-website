@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>অফিস অ্যাপ্লিকেশন ও ডিজিটাল দক্ষতা | Office & Digital Skills - Md Rifat Ahmed</title>
+
+<meta name="description" content="বাংলায় Microsoft Excel, Word, PowerPoint, Data Entry, Data Management এবং Office Productivity শিখুন। নতুনদের জন্য সহজ গাইড, ব্যবহারিক অনুশীলন ও ডিজিটাল দক্ষতা উন্নয়নের সুযোগ।">
+
+<meta name="keywords" content="Microsoft Excel Bangla, Microsoft Word Bangla, PowerPoint Tutorial Bangla, Data Entry, Data Management, Office Skills, Digital Skills, Excel Learning">
+
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/office-digital-skills.html">
+
+<meta property="og:title" content="Office Applications & Digital Skills | Md Rifat Ahmed">
+<meta property="og:description" content="শিখুন Microsoft Office, Excel, Word, PowerPoint, Data Entry এবং প্রয়োজনীয় ডিজিটাল দক্ষতা।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/office-digital-skills.html">
+
+<style>
+:root {
+    --navy: #071d35;
+    --navy-light: #102f50;
+    --blue: #1769aa;
+    --gold: #f0c040;
+    --white: #ffffff;
+    --light: #f3f7fc;
+    --text: #26384a;
+    --muted: #64748b;
+    --border: #e1e9f2;
+    --green: #16845b;
+    --shadow: 0 10px 30px rgba(7,29,53,.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", "Noto Sans Bengali", Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    color: var(--white);
+    border-bottom: 3px solid var(--gold);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--gold);
+}
+
+.brand small {
+    display: block;
+    font-size: 11px;
+    color: #dce8f5;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 19px;
+}
+
+.nav-links a {
+    color: #fff;
+    font-size: 14px;
+    transition: .25s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(130deg, #071d35, #123e68);
+    color: white;
+    padding: 75px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    display: inline-block;
+    background: rgba(240,192,64,.15);
+    color: var(--gold);
+    border: 1px solid rgba(240,192,64,.5);
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #dce8f5;
+    font-size: 17px;
+    max-width: 760px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 23px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: .25s;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-primary:hover {
+    background: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,.65);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* COMMON */
+
+section {
+    padding: 65px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 35px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.section-tag {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #b7cfe7;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card-icon {
+    width: 53px;
+    height: 53px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #eaf3fc;
+    color: var(--blue);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-top: 13px;
+    font-size: 14px;
+}
+
+.card li {
+    margin-bottom: 5px;
+}
+
+/* INTRO */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.intro-box {
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.intro-box h2 {
+    color: var(--navy);
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.intro-box p {
+    margin-bottom: 12px;
+}
+
+.highlight-box {
+    background: var(--navy);
+    color: white;
+    border-radius: 14px;
+    padding: 28px;
+}
+
+.highlight-box h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.highlight-box ul {
+    padding-left: 20px;
+}
+
+/* COURSE DETAILS */
+
+.course-section {
+    background: #fff;
+}
+
+.course-card {
+    border-top: 4px solid var(--blue);
+}
+
+.course-card .level {
+    display: inline-block;
+    padding: 3px 10px;
+    background: #eaf3fc;
+    color: var(--blue);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* STEPS */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.step {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background: var(--navy);
+    color: var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 12px;
+    font-weight: 800;
+}
+
+/* PROJECTS */
+
+.project-card {
+    border-left: 4px solid var(--gold);
+}
+
+/* NOTICE */
+
+.notice {
+    background: #fff8e5;
+    border-left: 5px solid var(--gold);
+    padding: 22px;
+    border-radius: 9px;
+    margin-top: 25px;
+}
+
+.notice h3 {
+    color: var(--navy);
+    margin-bottom: 7px;
+}
+
+/* FAQ */
+
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+details {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    margin-bottom: 13px;
+    padding: 17px 20px;
+}
+
+summary {
+    cursor: pointer;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+details p {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CTA */
+
+.cta {
+    background: linear-gradient(120deg, #071d35, #164d7c);
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+    padding: 45px 25px;
+}
+
+.cta h2 {
+    color: var(--gold);
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    max-width: 700px;
+    margin: 0 auto 22px;
+    color: #e0eaf4;
+}
+
+/* FOOTER */
+
+footer {
+    background: #041426;
+    color: #dce5ef;
+    padding: 40px 0 20px;
+    margin-top: 65px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+footer p,
+footer a {
+    font-size: 13px;
+    color: #c4d1df;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.footer-links {
+    display: grid;
+    gap: 7px;
+}
+
+.copyright {
+    border-top: 1px solid #294057;
+    padding-top: 17px;
+    text-align: center;
+    font-size: 12px;
+    color: #9fb0c1;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 16px 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 48px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .grid,
+    .steps,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .intro-box {
+        padding: 21px;
+    }
+
+    .cta h2 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a class="brand" href="index.html">
+            Md Rifat Ahmed
+            <small>PERSONAL & ONLINE BUSINESS</small>
+        </a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+            <a href="index.html">হোম</a>
+            <a href="about.html">আমার সম্পর্কে</a>
+            <a href="services.html">সেবাসমূহ</a>
+            <a href="education.html">শিক্ষা</a>
+            <a href="technology.html">প্রযুক্তি</a>
+            <a href="contact.html">যোগাযোগ</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="eyebrow">LEARN • PRACTICE • IMPROVE</span>
+
+            <h1>
+                অফিস অ্যাপ্লিকেশন ও <span>ডিজিটাল দক্ষতা</span>
+                <br>
+                Office Applications & Digital Skills
+            </h1>
+
+            <p>
+                আধুনিক কর্মক্ষেত্র, শিক্ষা, অনলাইন কাজ এবং ব্যক্তিগত ও ব্যবসায়িক প্রয়োজনে
+                প্রয়োজনীয় ডিজিটাল দক্ষতা অর্জন করুন। Microsoft Excel, Word, PowerPoint,
+                Data Entry এবং Data Management শিখুন সহজ বাংলায়।
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#learning-topics" class="btn btn-primary">
+                    শেখা শুরু করুন
+                </a>
+
+                <a href="#practice" class="btn btn-outline">
+                    ব্যবহারিক অনুশীলন
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+
+<section>
+    <div class="container intro-grid">
+
+        <div class="intro-box">
+            <span class="section-tag">ABOUT THIS LEARNING CATEGORY</span>
+
+            <h2>ডিজিটাল দক্ষতা কেন গুরুত্বপূর্ণ?</h2>
+
+            <p>
+                বর্তমান সময়ে শিক্ষা, চাকরি, ব্যবসা এবং অনলাইন কাজের প্রায় প্রতিটি ক্ষেত্রেই
+                কম্পিউটার ও ডিজিটাল প্রযুক্তির ব্যবহার বাড়ছে।
+            </p>
+
+            <p>
+                Microsoft Office-এর বিভিন্ন সফটওয়্যার, ডেটা ব্যবস্থাপনা এবং অফিসের
+                প্রয়োজনীয় কাজ জানা থাকলে দৈনন্দিন কাজ আরও সুন্দর, দ্রুত ও
+                সংগঠিতভাবে সম্পন্ন করা যায়।
+            </p>
+
+            <p>
+                এই বিভাগে নতুনদের জন্য ধাপে ধাপে শেখার বিষয়, উদাহরণ,
+                অনুশীলন এবং বাস্তব কাজের ধারণা তুলে ধরা হবে।
+            </p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>এই বিভাগে যা অর্জন করতে পারবেন</h3>
+
+            <ul>
+                <li>কম্পিউটারভিত্তিক অফিসের কাজের ধারণা</li>
+                <li>Excel-এ হিসাব ও তথ্য ব্যবস্থাপনা</li>
+                <li>Word-এ পেশাদার ডকুমেন্ট তৈরি</li>
+                <li>PowerPoint-এ প্রেজেন্টেশন তৈরি</li>
+                <li>Data Entry ও Data Organization</li>
+                <li>বাস্তব কাজের মাধ্যমে দক্ষতা বৃদ্ধি</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- LEARNING TOPICS -->
+
+<section id="learning-topics" class="course-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">LEARNING PROGRAMS</span>
+            <h2>আমাদের শেখার বিষয়সমূহ</h2>
+            <p>
+                প্রয়োজনীয় অফিস সফটওয়্যার ও ডিজিটাল কাজগুলো
+                ধাপে ধাপে শিখুন।
+            </p>
+        </div>
+
+        <div class="grid">
+
+            <article class="card course-card">
+                <div class="card-icon">📊</div>
+                <span class="level">BEGINNER TO ADVANCED</span>
+                <h3>১. Microsoft Excel</h3>
+                <p>
+                    হিসাব-নিকাশ, তথ্য সংরক্ষণ, বিশ্লেষণ এবং রিপোর্ট তৈরির জন্য Excel শিখুন।
+                </p>
+                <ul>
+                    <li>Excel পরিচিতি ও Interface</li>
+                    <li>Cell, Row, Column ও Worksheet</li>
+                    <li>Formula ও Function</li>
+                    <li>SUM, AVERAGE, COUNT, IF</li>
+                    <li>Sorting ও Filtering</li>
+                    <li>Chart, Table ও Report</li>
+                    <li>বাজেট ও হিসাব তৈরি</li>
+                </ul>
+            </article>
+
+            <article class="card course-card">
+                <div class="card-icon">📝</div>
+                <span class="level">DOCUMENT MANAGEMENT</span>
+                <h3>২. Microsoft Word</h3>
+                <p>
+                    চিঠি, আবেদনপত্র, CV, প্রতিবেদন এবং প্রয়োজনীয় ডকুমেন্ট তৈরি শিখুন।
+                </p>
+                <ul>
+                    <li>Document তৈরি ও সম্পাদনা</li>
+                    <li>Font ও Paragraph Formatting</li>
+                    <li>Page Setup ও Layout</li>
+                    <li>Table ও Image যুক্ত করা</li>
+                    <li>Header ও Footer</li>
+                    <li>CV ও আবেদনপত্র তৈরি</li>
+                    <li>PDF হিসেবে সংরক্ষণ</li>
+                </ul>
+            </article>
+
+            <article class="card course-card">
+                <div class="card-icon">📽️</div>
+                <span class="level">PRESENTATION SKILLS</span>
+                <h3>৩. Microsoft PowerPoint</h3>
+                <p>
+                    শিক্ষা, ব্যবসা এবং বিভিন্ন উপস্থাপনার জন্য সুন্দর Presentation তৈরি শিখুন।
+                </p>
+                <ul>
+                    <li>Slide তৈরি ও পরিচালনা</li>
+                    <li>Theme ও Design নির্বাচন</li>
+                    <li>Text, Image ও Chart ব্যবহার</li>
+                    <li>Animation ও Transition</li>
+                    <li>Professional Slide Design</li>
+                    <li>Presentation প্রস্তুত ও প্রদর্শন</li>
+                </ul>
+            </article>
+
+            <article class="card course-card">
+                <div class="card-icon">⌨️</div>
+                <span class="level">PRACTICAL SKILLS</span>
+                <h3>৪. Data Entry & Data Management</h3>
+                <p>
+                    তথ্য সংগ্রহ, ইনপুট, যাচাই, সংশোধন এবং সুশৃঙ্খলভাবে সংরক্ষণ শিখুন।
+                </p>
+                <ul>
+                    <li>Data Entry-এর মৌলিক ধারণা</li>
+                    <li>Typing ও তথ্য ইনপুট</li>
+                    <li>Spreadsheet ব্যবস্থাপনা</li>
+                    <li>Data Sorting ও Filtering</li>
+                    <li>Data Cleaning ও Validation</li>
+                    <li>তথ্যের নির্ভুলতা যাচাই</li>
+                </ul>
+            </article>
+
+            <article class="card course-card">
+                <div class="card-icon">🗂️</div>
+                <span class="level">OFFICE PRODUCTIVITY</span>
+                <h3>৫. Office Productivity</h3>
+                <p>
+                    দৈনন্দিন অফিসের ডিজিটাল কাজ আরও দক্ষ ও সংগঠিতভাবে সম্পন্ন করতে শিখুন।
+                </p>
+                <ul>
+                    <li>File ও Folder Management</li>
+                    <li>PDF তৈরি ও ব্যবস্থাপনা</li>
+                    <li>Email-এর ব্যবহার</li>
+                    <li>অনলাইন ডকুমেন্ট ব্যবস্থাপনা</li>
+                    <li>Cloud Storage-এর ধারণা</li>
+                    <li>ফাইল শেয়ারিং ও নিরাপত্তা</li>
+                </ul>
+            </article>
+
+            <article class="card course-card">
+                <div class="card-icon">💼</div>
+                <span class="level">CAREER DEVELOPMENT</span>
+                <h3>৬. Freelancing & Career Skills</h3>
+                <p>
+                    অফিসভিত্তিক ডিজিটাল দক্ষতা কাজে লাগিয়ে পেশাগত প্রস্তুতি নিন।
+                </p>
+                <ul>
+                    <li>Data Entry কাজের ধারণা</li>
+                    <li>Excel-ভিত্তিক কাজের প্রস্তুতি</li>
+                    <li>Portfolio তৈরির ধারণা</li>
+                    <li>কাজের নমুনা প্রস্তুত</li>
+                    <li>Client Communication</li>
+                    <li>Freelancing Marketplace পরিচিতি</li>
+                </ul>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- LEARNING ROADMAP -->
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">YOUR LEARNING JOURNEY</span>
+            <h2>ধাপে ধাপে শেখার পরিকল্পনা</h2>
+            <p>
+                নতুনদের জন্য একটি সহজ শেখার পথ অনুসরণ করুন।
+            </p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="step-number">১</div>
+                <h3>প্রাথমিক ধারণা</h3>
+                <p>কম্পিউটার, কিবোর্ড, ফাইল ও সফটওয়্যারের মৌলিক ব্যবহার শিখুন।</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">২</div>
+                <h3>সফটওয়্যার শেখা</h3>
+                <p>Excel, Word ও PowerPoint-এর প্রয়োজনীয় ফিচার অনুশীলন করুন।</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">৩</div>
+                <h3>বাস্তব অনুশীলন</h3>
+                <p>নিজের হাতে ডকুমেন্ট, হিসাবের শিট ও প্রেজেন্টেশন তৈরি করুন।</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">৪</div>
+                <h3>দক্ষতা উন্নয়ন</h3>
+                <p>প্রজেক্ট তৈরি করুন এবং নিজের কাজ যাচাই ও উন্নত করুন।</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRACTICAL PROJECTS -->
+
+<section id="practice" class="course-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">PRACTICAL LEARNING</span>
+            <h2>বাস্তব অনুশীলন ও প্রজেক্ট</h2>
+            <p>
+                শুধু পড়লেই হবে না, শেখা বিষয়গুলো নিজে ব্যবহার করে অনুশীলন করতে হবে।
+            </p>
+        </div>
+
+        <div class="grid">
+
+            <article class="card project-card">
+                <div class="card-icon">📈</div>
+                <h3>প্রজেক্ট ১: মাসিক আয়-ব্যয়ের হিসাব</h3>
+                <p>
+                    Excel ব্যবহার করে একটি মাসিক আয়-ব্যয়ের হিসাবের শিট তৈরি করুন।
+                </p>
+            </article>
+
+            <article class="card project-card">
+                <div class="card-icon">👥</div>
+                <h3>প্রজেক্ট ২: তথ্য ব্যবস্থাপনা</h3>
+                <p>
+                    Excel-এ একটি নমুনা কর্মী বা শিক্ষার্থীদের তথ্য তালিকা তৈরি করুন।
+                </p>
+            </article>
+
+            <article class="card project-card">
+                <div class="card-icon">📄</div>
+                <h3>প্রজেক্ট ৩: Professional CV</h3>
+                <p>
+                    Microsoft Word ব্যবহার করে একটি পরিচ্ছন্ন ও পেশাদার CV তৈরি করুন।
+                </p>
+            </article>
+
+            <article class="card project-card">
+                <div class="card-icon">📊</div>
+                <h3>প্রজেক্ট ৪: Business Report</h3>
+                <p>
+                    নমুনা তথ্য ব্যবহার করে Excel-এ একটি রিপোর্ট ও Chart তৈরি করুন।
+                </p>
+            </article>
+
+            <article class="card project-card">
+                <div class="card-icon">🎯</div>
+                <h3>প্রজেক্ট ৫: Presentation</h3>
+                <p>
+                    PowerPoint দিয়ে একটি ছোট শিক্ষা বা ব্যবসায়িক Presentation তৈরি করুন।
+                </p>
+            </article>
+
+            <article class="card project-card">
+                <div class="card-icon">🗃️</div>
+                <h3>প্রজেক্ট ৬: Digital File Organization</h3>
+                <p>
+                    কম্পিউটারে বিষয়ভিত্তিক Folder তৈরি করে ফাইলগুলো সুশৃঙ্খলভাবে সাজান।
+                </p>
+            </article>
+
+        </div>
+
+        <div class="notice">
+            <h3>অনুশীলনের জন্য গুরুত্বপূর্ণ পরামর্শ</h3>
+            <p>
+                বাস্তব ব্যক্তিগত তথ্য ব্যবহার না করে নমুনা বা কাল্পনিক তথ্য দিয়ে
+                অনুশীলন করুন। প্রতিটি কাজ শেষ হলে ফাইল সংরক্ষণ করুন এবং
+                নিজের ভুলগুলো যাচাই করে সংশোধন করুন।
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CAREER OPPORTUNITIES -->
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">SKILLS & CAREER</span>
+            <h2>এই দক্ষতাগুলো কোথায় কাজে লাগবে?</h2>
+            <p>
+                অফিস অ্যাপ্লিকেশন ও ডিজিটাল দক্ষতা বিভিন্ন ক্ষেত্রে
+                ব্যবহার করা যায়।
+            </p>
+        </div>
+
+        <div class="grid">
+
+            <article class="card">
+                <div class="card-icon">🏢</div>
+                <h3>অফিস ও প্রতিষ্ঠান</h3>
+                <p>
+                    ডকুমেন্ট তৈরি, হিসাব সংরক্ষণ, তথ্য ব্যবস্থাপনা
+                    এবং অফিস রিপোর্ট প্রস্তুত করতে।
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🎓</div>
+                <h3>শিক্ষা ও ব্যক্তিগত কাজ</h3>
+                <p>
+                    অ্যাসাইনমেন্ট, প্রেজেন্টেশন, ফলাফল ও
+                    প্রয়োজনীয় তথ্য সাজানোর কাজে।
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🌐</div>
+                <h3>অনলাইন ও ফ্রিল্যান্সিং</h3>
+                <p>
+                    উপযুক্ত দক্ষতা ও অভিজ্ঞতা অর্জনের পর
+                    বিভিন্ন ডিজিটাল সার্ভিসের কাজের প্রস্তুতিতে।
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🛒</div>
+                <h3>ব্যবসা ও উদ্যোক্তা</h3>
+                <p>
+                    পণ্যের তালিকা, বিক্রির হিসাব, খরচ ও
+                    ব্যবসায়িক তথ্য ব্যবস্থাপনায়।
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">📑</div>
+                <h3>ডকুমেন্ট সার্ভিস</h3>
+                <p>
+                    CV, আবেদনপত্র, প্রতিবেদন ও অন্যান্য
+                    প্রয়োজনীয় ডকুমেন্ট তৈরির কাজে।
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🚀</div>
+                <h3>নিজের দক্ষতা উন্নয়ন</h3>
+                <p>
+                    নতুন প্রযুক্তি শেখা এবং ব্যক্তিগত
+                    কর্মদক্ষতা ও উৎপাদনশীলতা বাড়াতে।
+                </p>
+            </article>
+
+        </div>
+
+        <div class="notice">
+            <h3>বাস্তবতা ও দায়িত্বশীলতা</h3>
+            <p>
+                শুধু একটি সফটওয়্যার জানলেই চাকরি বা অনলাইন আয় নিশ্চিত হয় না।
+                দক্ষতার পাশাপাশি নিয়মিত অনুশীলন, কাজের মান, যোগাযোগ,
+                অভিজ্ঞতা এবং উপযুক্ত সুযোগ প্রয়োজন।
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LEARNING TIPS -->
+
+<section class="course-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">LEARNING TIPS</span>
+            <h2>দক্ষতা বাড়ানোর কার্যকর উপায়</h2>
+            <p>
+                নিয়মিত অনুশীলন ও সঠিক শেখার পদ্ধতি আপনার অগ্রগতিতে সহায়তা করবে।
+            </p>
+        </div>
+
+        <div class="grid">
+
+            <article class="card">
+                <h3>১. প্রতিদিন অনুশীলন করুন</h3>
+                <p>প্রতিদিন কিছু সময় নির্দিষ্ট একটি সফটওয়্যার শেখার জন্য রাখুন।</p>
+            </article>
+
+            <article class="card">
+                <h3>২. নিজে কাজ তৈরি করুন</h3>
+                <p>শুধু ভিডিও বা লেখা দেখবেন না, নিজে হাতে কাজ করে শিখুন।</p>
+            </article>
+
+            <article class="card">
+                <h3>৩. ভুল থেকে শিখুন</h3>
+                <p>কাজের ভুলগুলো শনাক্ত করুন এবং সঠিক পদ্ধতিতে সংশোধন করুন।</p>
+            </article>
+
+            <article class="card">
+                <h3>৪. কাজ সংরক্ষণ করুন</h3>
+                <p>নিজের তৈরি প্রজেক্টগুলো আলাদা Folder-এ সংরক্ষণ করুন।</p>
+            </article>
+
+            <article class="card">
+                <h3>৫. নতুন ফিচার জানুন</h3>
+                <p>সফটওয়্যারের নতুন সুবিধা ও কার্যকর পদ্ধতি সম্পর্কে জানুন।</p>
+            </article>
+
+            <article class="card">
+                <h3>৬. তথ্যের নিরাপত্তা বজায় রাখুন</h3>
+                <p>ব্যক্তিগত ও গুরুত্বপূর্ণ তথ্য নিরাপদে সংরক্ষণ করুন।</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">FREQUENTLY ASKED QUESTIONS</span>
+            <h2>সাধারণ কিছু প্রশ্ন ও উত্তর</h2>
+            <p>
+                অফিস অ্যাপ্লিকেশন ও ডিজিটাল দক্ষতা শেখা সম্পর্কে
+                নতুনদের কিছু গুরুত্বপূর্ণ প্রশ্ন।
+            </p>
+        </div>
+
+        <div class="faq-list">
+
+            <details>
+                <summary>১. নতুনরা কি Excel, Word ও PowerPoint শিখতে পারবেন?</summary>
+                <p>
+                    অবশ্যই। প্রাথমিক ধারণা থেকে শুরু করে নিয়মিত অনুশীলনের মাধ্যমে
+                    ধীরে ধীরে প্রয়োজনীয় দক্ষতা অর্জন করা সম্ভব।
+                </p>
+            </details>
+
+            <details>
+                <summary>২. Microsoft Excel কেন শেখা প্রয়োজন?</summary>
+                <p>
+                    Excel দিয়ে হিসাব-নিকাশ, তথ্য সংরক্ষণ, বিশ্লেষণ,
+                    বাজেট এবং বিভিন্ন ধরনের রিপোর্ট তৈরি করা যায়।
+                </p>
+            </details>
+
+            <details>
+                <summary>৩. Data Entry কাজ করতে কী কী জানা প্রয়োজন?</summary>
+                <p>
+                    নির্ভুল টাইপিং, তথ্য যাচাই, Spreadsheet ব্যবহার,
+                    ফাইল ব্যবস্থাপনা এবং মনোযোগ দিয়ে কাজ করার অভ্যাস প্রয়োজন।
+                </p>
+            </details>
+
+            <details>
+                <summary>৪. শুধু মোবাইল দিয়ে কি এসব শেখা সম্ভব?</summary>
+                <p>
+                    মোবাইলে কিছু বিষয় শেখা ও অনুশীলন করা যায়।
+                    তবে Excel, Word ও PowerPoint-এর পূর্ণাঙ্গ ব্যবহারিক
+                    দক্ষতার জন্য কম্পিউটার বা ল্যাপটপ বেশি উপযোগী।
+                </p>
+            </details>
+
+            <details>
+                <summary>৫. এসব দক্ষতা শিখে কি অনলাইনে কাজ করা যাবে?</summary>
+                <p>
+                    দক্ষতা ও অভিজ্ঞতা অনুযায়ী বিভিন্ন অনলাইন কাজের জন্য
+                    প্রস্তুতি নেওয়া যায়। তবে কাজ পাওয়া বা আয় নিশ্চিত নয়।
+                    কাজের নমুনা, যোগাযোগ এবং প্রতিযোগিতাও গুরুত্বপূর্ণ।
+                </p>
+            </details>
+
+            <details>
+                <summary>৬. শেখার জন্য কি ব্যয়বহুল সফটওয়্যার প্রয়োজন?</summary>
+                <p>
+                    শুরুতে আপনার ডিভাইসে থাকা উপযুক্ত সফটওয়্যার বা
+                    বৈধভাবে ব্যবহারযোগ্য বিকল্প দিয়ে মৌলিক অনুশীলন
+                    শুরু করতে পারেন। সফটওয়্যার ব্যবহারের লাইসেন্সের
+                    শর্ত অবশ্যই মেনে চলুন।
+                </p>
+            </details>
+
+            <details>
+                <summary>৭. কীভাবে নিজের দক্ষতার প্রমাণ তৈরি করব?</summary>
+                <p>
+                    নিজের তৈরি Excel Sheet, Word Document,
+                    PowerPoint Presentation এবং অন্যান্য কাজের
+                    নমুনা সাজিয়ে একটি Portfolio তৈরি করতে পারেন।
+                </p>
+            </details>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+
+<section>
+    <div class="container">
+
+        <div class="cta">
+            <h2>আজ থেকেই ডিজিটাল দক্ষতা শেখা শুরু করুন</h2>
+
+            <p>
+                নতুন কিছু শেখার জন্য বড় কোনো পদক্ষেপের প্রয়োজন নেই।
+                একটি ছোট বিষয় দিয়ে শুরু করুন, নিয়মিত অনুশীলন করুন
+                এবং ধাপে ধাপে নিজের দক্ষতা উন্নত করুন।
+            </p>
+
+            <a href="education.html" class="btn btn-primary">
+                আরও শিক্ষামূলক কনটেন্ট দেখুন
+            </a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Md Rifat Ahmed</h3>
+                <p>
+                    শেখা, জ্ঞান অর্জন, ডিজিটাল দক্ষতা উন্নয়ন
+                    এবং প্রয়োজনীয় অনলাইন কাজের জন্য একটি
+                    তথ্যভিত্তিক ব্যক্তিগত ওয়েবসাইট।
+                </p>
+                <p style="margin-top:12px;color:#f0c040;">
+                    শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
+                </p>
+            </div>
+
+            <div>
+                <h3>গুরুত্বপূর্ণ লিংক</h3>
+                <div class="footer-links">
+                    <a href="index.html">হোম</a>
+                    <a href="about.html">আমার সম্পর্কে</a>
+                    <a href="services.html">সেবাসমূহ</a>
+                    <a href="education.html">শিক্ষা</a>
+                    <a href="technology.html">প্রযুক্তি</a>
+                    <a href="contact.html">যোগাযোগ</a>
+                </div>
+            </div>
+
+            <div>
+                <h3>অন্যান্য বিভাগ</h3>
+                <div class="footer-links">
+                    <a href="freelancing.html">ফ্রিল্যান্সিং</a>
+                    <a href="online-income.html">অনলাইন আয়</a>
+                    <a href="digital-marketing.html">ডিজিটাল মার্কেটিং</a>
+                    <a href="online-business.html">অনলাইন ব্যবসা</a>
+                    <a href="website-creation.html">ওয়েবসাইট তৈরি ও ব্লগিং</a>
+                    <a href="privacy-policy.html">গোপনীয়তা নীতি</a>
+                    <a href="terms-and-conditions.html">শর্তাবলি</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="currentYear">2026</span> Md Rifat Ahmed.
+            All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script>
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
