@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>অনলাইন ব্যবসা | Online Business - Md Rifat Ahmed</title>
-<meta name="description" content="অনলাইন ব্যবসা শুরু, ই-কমার্স, বাজার যাচাই, ব্যবসার পরিকল্পনা, পণ্যের মূল্য নির্ধারণ, লাভ-ক্ষতির হিসাব ও উদ্যোক্তা হওয়ার ব্যবহারিক শিক্ষা জানুন।">
-<meta name="keywords" content="অনলাইন ব্যবসা, Online Business, E-commerce, Business Ideas, Entrepreneurship, Digital Business, Online Selling">
+<title>অনলাইন ব্যবসা শেখার সম্পূর্ণ গাইড | Online Business - Md Rifat Ahmed</title>
+<meta name="description" content="অনলাইন ব্যবসা, ই-কমার্স, ব্যবসার পরিকল্পনা, বাজার যাচাই, পণ্যের মূল্য নির্ধারণ, ডিজিটাল মার্কেটিং, লাভ-ক্ষতির হিসাব ও উদ্যোক্তা হওয়ার ব্যবহারিক শিক্ষা।">
+<meta name="keywords" content="অনলাইন ব্যবসা, Online Business, E-commerce, Business Planning, Entrepreneurship, Digital Business, Online Selling, Bangladesh">
 <meta name="author" content="Md Rifat Ahmed">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#071d35">
@@ -14,174 +14,291 @@
 <link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/online-business.html">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="অনলাইন ব্যবসা | Online Business - Md Rifat Ahmed">
-<meta property="og:description" content="অনলাইন ব্যবসা শেখা, বাজার যাচাই, পরিকল্পনা, বিক্রি ও উদ্যোক্তা হওয়ার ব্যবহারিক নির্দেশনা।">
+<meta property="og:title" content="অনলাইন ব্যবসা শেখার সম্পূর্ণ গাইড | Md Rifat Ahmed">
+<meta property="og:description" content="শূন্য থেকে অনলাইন ব্যবসা সম্পর্কে জানুন। বাজার যাচাই, পরিকল্পনা, বিক্রি, মার্কেটিং ও ব্যবসার হিসাব শিখুন।">
 <meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/online-business.html">
 <meta property="og:site_name" content="Md Rifat Ahmed - Personal & Online Business">
 
 <style>
+:root{
+    --navy:#071d35;
+    --navy2:#102a43;
+    --blue:#1769aa;
+    --blue2:#2196c8;
+    --gold:#f0c040;
+    --text:#263445;
+    --muted:#68798b;
+    --bg:#f2f5f9;
+    --white:#fff;
+    --border:#e1e9f1;
+    --green:#21845f;
+    --shadow:0 8px 28px rgba(7,29,53,.07);
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:85px;
+}
 body{
     margin:0;
     font-family:Arial,"Noto Sans Bengali",sans-serif;
-    background:#f3f6fa;
-    color:#263445;
-    line-height:1.85;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.9;
+}
+a{overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible{
+    outline:3px solid var(--gold);
+    outline-offset:3px;
 }
 header{
-    background:linear-gradient(135deg,#071d35,#1769aa,#2196c8);
+    background:
+    radial-gradient(circle at 85% 15%,rgba(255,255,255,.13),transparent 28%),
+    linear-gradient(130deg,var(--navy),var(--blue),var(--blue2));
     color:white;
+    padding:76px 20px 70px;
     text-align:center;
-    padding:58px 20px;
 }
-header h1{margin:0;font-size:34px;line-height:1.5}
-header p{max-width:850px;margin:10px auto 0;font-size:16px}
-.tagline{color:#f0c040;font-weight:bold}
+.hero-content{
+    max-width:900px;
+    margin:auto;
+}
+.hero-label{
+    display:inline-block;
+    border:1px solid rgba(240,192,64,.6);
+    color:var(--gold);
+    padding:5px 15px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:.4px;
+}
+header h1{
+    font-size:clamp(28px,5vw,43px);
+    line-height:1.4;
+    margin:18px 0 10px;
+}
+header p{
+    max-width:780px;
+    margin:10px auto;
+    font-size:16px;
+}
+.tagline{
+    color:var(--gold);
+    font-weight:bold;
+    letter-spacing:.3px;
+}
+.hero-actions{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+.hero-actions a{
+    display:inline-block;
+    padding:10px 22px;
+    border-radius:7px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.hero-primary{
+    background:var(--gold);
+    color:var(--navy);
+}
+.hero-secondary{
+    color:white;
+    border:1px solid rgba(255,255,255,.6);
+}
 nav{
-    background:#102a43;
-    padding:12px 10px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:var(--navy2);
+    padding:10px 12px;
     text-align:center;
-    position:relative;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
 }
 nav a{
+    display:inline-block;
     color:white;
     text-decoration:none;
-    margin:6px 9px;
-    display:inline-block;
+    padding:5px 9px;
+    margin:2px;
+    border-radius:5px;
+    font-size:13px;
+    transition:.2s;
+}
+nav a:hover{
+    background:rgba(255,255,255,.12);
+    color:var(--gold);
+}
+.container{
+    max-width:1120px;
+    margin:30px auto;
+    padding:0 18px;
+}
+.breadcrumb{
+    color:var(--muted);
     font-size:14px;
+    margin:0 0 20px;
 }
-nav a:hover{color:#f0c040}
-.container{max-width:1100px;margin:28px auto;padding:0 18px}
-.breadcrumb{font-size:14px;color:#68798b;margin:0 0 18px}
-.breadcrumb a{color:#1769aa;text-decoration:none}
+.breadcrumb a{
+    color:var(--blue);
+    text-decoration:none;
+}
 .section{
-    background:white;
-    padding:26px;
-    margin-bottom:22px;
-    border-radius:12px;
-    box-shadow:0 3px 14px rgba(0,0,0,.06);
+    background:var(--white);
+    padding:30px;
+    margin-bottom:24px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    box-shadow:var(--shadow);
 }
-h2{
-    color:#1769aa;
-    font-size:23px;
-    margin:0 0 17px;
-    border-bottom:2px solid #e6edf5;
-    padding-bottom:10px;
+.section h2{
+    color:var(--blue);
+    font-size:24px;
+    line-height:1.5;
+    margin:0 0 18px;
+    padding-bottom:12px;
+    border-bottom:2px solid #e8eef5;
 }
-h3{color:#102a43;margin-top:0}
+h3{
+    color:var(--navy2);
+    margin:0 0 10px;
+    font-size:18px;
+}
 p{margin:10px 0}
-li{margin:6px 0}
-a{overflow-wrap:anywhere}
-.english{
-    background:#eef5fb;
-    border-left:4px solid #2196c8;
-    padding:15px;
-    margin-top:16px;
-    border-radius:6px;
-}
-.english strong{color:#1769aa}
+li{margin:7px 0}
+ul,ol{padding-left:24px}
 .grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:16px;
-    margin-top:18px;
+    gap:17px;
+    margin-top:20px;
 }
 .topic{
-    background:#f5f8fc;
-    border:1px solid #e2eaf2;
-    border-radius:10px;
-    padding:18px;
+    background:#f7f9fc;
+    border:1px solid var(--border);
+    border-radius:11px;
+    padding:20px;
+    transition:transform .2s,box-shadow .2s;
 }
-.topic h3{color:#1769aa;margin-bottom:8px}
+.topic:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(7,29,53,.08);
+}
+.topic h3{color:var(--blue)}
+.topic p{margin-bottom:0}
+.english{
+    background:#eef5fb;
+    border-left:4px solid var(--blue2);
+    padding:15px 17px;
+    margin-top:16px;
+    border-radius:7px;
+}
+.english strong{color:var(--blue)}
 .notice{
     background:#fff8e6;
     border-left:4px solid #e4aa24;
-    padding:17px;
-    border-radius:6px;
-    margin-top:16px;
+    padding:17px 19px;
+    border-radius:7px;
+    margin-top:18px;
 }
 .example{
-    background:#f1f8f5;
-    border-left:4px solid #26966c;
-    padding:17px;
-    border-radius:6px;
-    margin-top:16px;
+    background:#f0f8f4;
+    border-left:4px solid var(--green);
+    padding:19px;
+    border-radius:8px;
+    margin-top:18px;
 }
+.example h3{color:var(--green)}
 .toc{
-    background:#f5f8fc;
-    border:1px solid #e2eaf2;
-    border-radius:10px;
-    padding:20px 24px;
+    background:linear-gradient(135deg,#fff,#f4f8fc);
 }
-.toc h2{font-size:21px}
-.toc ol{columns:2;column-gap:35px;padding-left:23px}
-.toc li{break-inside:avoid;margin:7px 0}
-.toc a{color:#1769aa;text-decoration:none}
+.toc ol{
+    columns:2;
+    column-gap:40px;
+    padding-left:24px;
+}
+.toc li{
+    break-inside:avoid;
+    margin:7px 0;
+}
+.toc a{
+    color:var(--blue);
+    text-decoration:none;
+}
 .toc a:hover{text-decoration:underline}
+.table-wrap{
+    width:100%;
+    overflow-x:auto;
+    margin:18px 0;
+    border-radius:8px;
+}
 table{
     width:100%;
+    min-width:470px;
     border-collapse:collapse;
-    margin:18px 0;
     background:white;
 }
 th,td{
-    border:1px solid #dce5ee;
-    padding:11px;
+    border:1px solid var(--border);
+    padding:12px;
     text-align:left;
 }
-th{background:#102a43;color:white}
+th{
+    background:var(--navy2);
+    color:white;
+}
 tr:nth-child(even){background:#f5f8fc}
 .formula{
-    background:#102a43;
-    color:#f0c040;
-    padding:13px 18px;
-    border-radius:7px;
     display:inline-block;
+    background:var(--navy2);
+    color:var(--gold);
+    padding:12px 20px;
+    border-radius:7px;
     font-family:monospace;
     font-size:17px;
     font-weight:bold;
 }
 .resource-list a{
-    color:#1769aa;
+    color:var(--blue);
     text-decoration:none;
     font-weight:bold;
 }
 .resource-list a:hover{text-decoration:underline}
-.cta{
-    background:linear-gradient(135deg,#102a43,#1769aa);
-    color:white;
-    padding:35px 22px;
-    text-align:center;
-    border-radius:12px;
-    margin-bottom:25px;
+.checklist{
+    list-style:none;
+    padding-left:0;
 }
-.cta h2{color:white;border:0}
-.cta a{
-    display:inline-block;
-    background:#f0c040;
-    color:#102a43;
-    padding:11px 25px;
+.checklist li{
+    padding:9px 12px;
+    background:#f5f9f7;
+    border:1px solid #e1eee7;
     border-radius:6px;
-    text-decoration:none;
+    margin:8px 0;
+}
+.checklist li::before{
+    content:"✓ ";
+    color:var(--green);
     font-weight:bold;
-    margin-top:12px;
 }
 .author{
     display:flex;
     gap:18px;
     align-items:center;
     background:#f5f8fc;
-    border:1px solid #e2eaf2;
-    border-radius:10px;
-    padding:18px;
+    border:1px solid var(--border);
+    border-radius:11px;
+    padding:20px;
 }
 .author-mark{
-    min-width:65px;
-    height:65px;
+    flex:0 0 68px;
+    height:68px;
     border-radius:50%;
-    background:#102a43;
-    color:#f0c040;
+    background:var(--navy2);
+    color:var(--gold);
     display:flex;
     align-items:center;
     justify-content:center;
@@ -189,41 +306,81 @@ tr:nth-child(even){background:#f5f8fc}
     font-weight:bold;
 }
 .author p{margin:4px 0}
-.checklist li{list-style:none;margin:10px 0}
-.checklist li::before{content:"✓ ";color:#26966c;font-weight:bold}
+.author a{color:var(--blue)}
+.cta{
+    background:linear-gradient(130deg,var(--navy),var(--blue));
+    color:white;
+    padding:40px 24px;
+    text-align:center;
+    border-radius:14px;
+    margin:28px 0;
+}
+.cta h2{
+    color:white;
+    border:0;
+    font-size:27px;
+}
+.cta a{
+    display:inline-block;
+    background:var(--gold);
+    color:var(--navy);
+    padding:11px 25px;
+    border-radius:7px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:12px;
+}
+.cta a:hover,.hero-primary:hover{
+    background:#ffda67;
+}
 footer{
-    background:#071d35;
+    background:var(--navy);
     color:white;
     text-align:center;
-    padding:30px 15px;
+    padding:35px 18px;
 }
-.footer-links{margin-bottom:15px}
+.footer-links{
+    max-width:1000px;
+    margin:0 auto 18px;
+}
 .footer-links a{
     color:white;
     text-decoration:none;
-    margin:5px 8px;
     display:inline-block;
-    font-size:14px;
+    margin:5px 8px;
+    font-size:13px;
 }
-.footer-links a:hover{color:#f0c040}
+.footer-links a:hover{color:var(--gold)}
 footer p{margin:8px 0}
 .back-top{
     display:inline-block;
-    margin-top:12px;
-    color:#f0c040;
+    color:var(--gold);
     text-decoration:none;
+    margin-top:14px;
+    font-weight:bold;
+}
+.small-note{
+    font-size:13px;
+    color:var(--muted);
 }
 @media(max-width:650px){
-    header{padding:42px 16px}
-    header h1{font-size:27px}
+    header{padding:50px 16px}
     header p{font-size:15px}
-    .section{padding:19px}
-    h2{font-size:21px}
+    nav{padding:7px}
+    nav a{font-size:12px;padding:4px 6px}
+    .container{padding:0 12px;margin:20px auto}
+    .section{padding:20px 17px;border-radius:10px}
+    .section h2{font-size:21px}
     .toc ol{columns:1}
-    table{font-size:13px}
-    th,td{padding:7px}
-    nav a{font-size:13px;margin:5px}
+    .grid{grid-template-columns:1fr}
     .author{align-items:flex-start}
+    .cta{padding:30px 17px}
+    .cta h2{font-size:23px}
+}
+@media print{
+    nav,.hero-actions,.cta,.back-top{display:none}
+    body{background:white}
+    .section{box-shadow:none;break-inside:avoid}
 }
 </style>
 </head>
@@ -231,16 +388,23 @@ footer p{margin:8px 0}
 <body id="top">
 
 <header>
-    <h1>অনলাইন ব্যবসা | Online Business</h1>
-    <p class="tagline">শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
-    <p>অনলাইন ব্যবসা, ই-কমার্স ও উদ্যোক্তা হওয়ার ব্যবহারিক শিক্ষা।</p>
-    <p>Learn, Explore, Improve Your Skills, and Grow.</p>
+    <div class="hero-content">
+        <span class="hero-label">BUSINESS EDUCATION • ENTREPRENEURSHIP</span>
+        <h1>অনলাইন ব্যবসা শেখার সম্পূর্ণ গাইড</h1>
+        <p class="tagline">শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+        <p>ব্যবসার ধারণা থেকে পরিকল্পনা, বাজার যাচাই, অনলাইন বিক্রি, মার্কেটিং ও হিসাব ব্যবস্থাপনা—ধাপে ধাপে শিখুন।</p>
+        <p>Learn, Explore, Improve Your Skills, and Grow.</p>
+        <div class="hero-actions">
+            <a class="hero-primary" href="#intro">শেখা শুরু করুন</a>
+            <a class="hero-secondary" href="#practical">ব্যবহারিক প্রজেক্ট</a>
+        </div>
+    </div>
 </header>
 
-<nav>
-    <a href="index.html">হোম | Home</a>
-    <a href="about.html">আমার সম্পর্কে | About</a>
-    <a href="services.html">সার্ভিস | Services</a>
+<nav aria-label="প্রধান নেভিগেশন">
+    <a href="index.html">হোম</a>
+    <a href="about.html">আমার সম্পর্কে</a>
+    <a href="services.html">সার্ভিস</a>
     <a href="online-income.html">অনলাইন আয়</a>
     <a href="freelancing.html">ফ্রিল্যান্সিং</a>
     <a href="digital-marketing.html">ডিজিটাল মার্কেটিং</a>
@@ -257,7 +421,7 @@ footer p{margin:8px 0}
 </p>
 
 <section class="section toc">
-    <h2>এই পেজে যা শিখবেন | Table of Contents</h2>
+    <h2>এই পেজে যা শিখবেন | Learning Contents</h2>
     <ol>
         <li><a href="#intro">অনলাইন ব্যবসা কী?</a></li>
         <li><a href="#types">ব্যবসার জনপ্রিয় ধরন</a></li>
@@ -284,469 +448,405 @@ footer p{margin:8px 0}
 </section>
 
 <section class="section" id="intro">
-    <h2>১. অনলাইন ব্যবসা কী? | What Is Online Business?</h2>
-    <p>
-        অনলাইন ব্যবসা হলো ইন্টারনেট ব্যবহার করে পণ্য বা সেবা ক্রয়-বিক্রয় এবং গ্রাহকের কাছে পৌঁছে দেওয়ার একটি আধুনিক ব্যবসায়িক পদ্ধতি। ওয়েবসাইট, ফেসবুক পেজ, অনলাইন মার্কেটপ্লেস কিংবা অন্যান্য ডিজিটাল প্ল্যাটফর্মের মাধ্যমে এই ব্যবসা পরিচালনা করা যায়।
-    </p>
-    <div class="english">
-        <strong>English:</strong>
-        Online business is a modern way of selling products or services through the internet. It can be operated through websites, social media pages, online marketplaces, and other digital platforms.
-    </div>
+<h2>১. অনলাইন ব্যবসা কী? | What Is Online Business?</h2>
+<p>অনলাইন ব্যবসা হলো ইন্টারনেট ব্যবহার করে পণ্য বা সেবা ক্রয়-বিক্রয় এবং গ্রাহকের কাছে পৌঁছে দেওয়ার একটি আধুনিক ব্যবসায়িক পদ্ধতি। ওয়েবসাইট, সামাজিক যোগাযোগমাধ্যম, অনলাইন মার্কেটপ্লেস কিংবা অন্যান্য ডিজিটাল প্ল্যাটফর্মের মাধ্যমে এই ব্যবসা পরিচালনা করা যায়।</p>
+<p>অনলাইন ব্যবসা পরিচালনার জন্য শুধু একটি পেজ বা ওয়েবসাইট তৈরি করাই যথেষ্ট নয়। পণ্যের মান, বাজারের চাহিদা, গ্রাহকসেবা, সঠিক মূল্য, নিরাপদ পেমেন্ট এবং নিয়মিত হিসাব রাখা গুরুত্বপূর্ণ।</p>
+<div class="english"><strong>English:</strong> Online business is a modern way of selling products or services through the internet. It can operate through websites, social media, online marketplaces, and other digital platforms. Good products, customer service, pricing, and financial records are essential.</div>
 </section>
 
 <section class="section" id="types">
-    <h2>২. অনলাইন ব্যবসার জনপ্রিয় ধরন | Popular Types</h2>
-    <div class="grid">
-        <div class="topic">
-            <h3>পণ্য বিক্রির ব্যবসা</h3>
-            <p>পোশাক, ইলেকট্রনিকস, খাবার, প্রসাধনী ও অন্যান্য পণ্য অনলাইনে বিক্রি করা।</p>
-            <div class="english"><strong>Product Selling:</strong> Selling clothing, electronics, food, cosmetics, and other products online.</div>
-        </div>
-        <div class="topic">
-            <h3>সেবা প্রদান</h3>
-            <p>গ্রাফিক ডিজাইন, ওয়েব ডিজাইন ও ডিজিটাল মার্কেটিংয়ের মতো সেবা প্রদান করা।</p>
-            <div class="english"><strong>Service-Based Business:</strong> Offering graphic design, web design, and digital marketing services.</div>
-        </div>
-        <div class="topic">
-            <h3>ডিজিটাল পণ্য</h3>
-            <p>ই-বুক, অনলাইন কোর্স, টেমপ্লেট ও ডিজিটাল ফাইল বিক্রি করা।</p>
-            <div class="english"><strong>Digital Products:</strong> Selling e-books, online courses, templates, and digital files.</div>
-        </div>
-        <div class="topic">
-            <h3>অনলাইন শিক্ষাদান</h3>
-            <p>ইন্টারনেটের মাধ্যমে শিক্ষার্থীদের প্রশিক্ষণ ও পাঠদান করা।</p>
-            <div class="english"><strong>Online Teaching:</strong> Providing lessons and educational services online.</div>
-        </div>
-        <div class="topic">
-            <h3>ই-কমার্স</h3>
-            <p>নিজস্ব ওয়েবসাইট বা মার্কেটপ্লেসের মাধ্যমে পণ্য বিক্রি করা।</p>
-            <div class="english"><strong>E-commerce:</strong> Selling products through an online store or marketplace.</div>
-        </div>
-        <div class="topic">
-            <h3>ড্রপশিপিং</h3>
-            <p>সরবরাহকারীর মাধ্যমে সরাসরি ক্রেতার কাছে পণ্য পাঠানোর ব্যবসায়িক পদ্ধতি।</p>
-            <div class="english"><strong>Dropshipping:</strong> A model where suppliers ship products directly to customers on behalf of the seller.</div>
-        </div>
-    </div>
-    <div class="notice">
-        <strong>মনে রাখবেন:</strong> প্রতিটি ব্যবসার মডেলের নিজস্ব খরচ, ঝুঁকি ও পরিচালন পদ্ধতি রয়েছে। শুরু করার আগে ভালোভাবে যাচাই করুন।
-    </div>
+<h2>২. অনলাইন ব্যবসার জনপ্রিয় ধরন | Popular Business Models</h2>
+<div class="grid">
+<div class="topic"><h3>পণ্য বিক্রির ব্যবসা</h3><p>পোশাক, ইলেকট্রনিকস, খাবার, প্রসাধনী ও অন্যান্য পণ্য অনলাইনে বিক্রি করা।</p><div class="english">Product Selling: Selling physical products online.</div></div>
+<div class="topic"><h3>সেবা প্রদান</h3><p>গ্রাফিক ডিজাইন, ওয়েব ডিজাইন, ডাটা এন্ট্রি ও ডিজিটাল মার্কেটিংয়ের মতো সেবা দেওয়া।</p><div class="english">Service Business: Offering professional digital services.</div></div>
+<div class="topic"><h3>ডিজিটাল পণ্য</h3><p>ই-বুক, টেমপ্লেট, ডিজিটাল ফাইল ও নিজস্ব তৈরি শিক্ষামূলক উপকরণ বিক্রি করা।</p><div class="english">Digital Products: Selling e-books, templates, and digital resources.</div></div>
+<div class="topic"><h3>অনলাইন শিক্ষাদান</h3><p>ইন্টারনেটের মাধ্যমে শিক্ষার্থীদের প্রশিক্ষণ ও পাঠদান করা।</p><div class="english">Online Teaching: Providing lessons and educational services.</div></div>
+<div class="topic"><h3>ই-কমার্স</h3><p>নিজস্ব ওয়েবসাইট বা অনলাইন মার্কেটপ্লেসের মাধ্যমে পণ্য বিক্রি করা।</p><div class="english">E-commerce: Selling products through an online store.</div></div>
+<div class="topic"><h3>ড্রপশিপিং</h3><p>সরবরাহকারীর মাধ্যমে সরাসরি ক্রেতার কাছে পণ্য পাঠানোর একটি ব্যবসায়িক পদ্ধতি।</p><div class="english">Dropshipping: A model where suppliers ship products directly to customers.</div></div>
+</div>
+<div class="notice"><strong>মনে রাখবেন:</strong> প্রতিটি ব্যবসার মডেলের নিজস্ব খরচ, ঝুঁকি, সরবরাহ ব্যবস্থা ও পরিচালন পদ্ধতি রয়েছে। শুরু করার আগে ভালোভাবে যাচাই করুন।</div>
 </section>
 
 <section class="section" id="idea">
-    <h2>৩. ব্যবসার আইডিয়া নির্বাচন | Choosing a Business Idea</h2>
-    <p>এমন একটি আইডিয়া নির্বাচন করা প্রয়োজন, যার বাজারে চাহিদা রয়েছে এবং যা আপনি বুঝতে ও পরিচালনা করতে পারবেন।</p>
-    <ul>
-        <li>কোন পণ্য বা সেবার চাহিদা রয়েছে?</li>
-        <li>আপনার সম্ভাব্য ক্রেতা কারা?</li>
-        <li>প্রতিযোগীরা কী ধরনের পণ্য বা সেবা দিচ্ছে?</li>
-        <li>পণ্য সংগ্রহ বা সেবা প্রদানের খরচ কত?</li>
-        <li>সম্ভাব্য লাভ ও ঝুঁকি কেমন?</li>
-        <li>আপনার দক্ষতা ও সামর্থ্যের সঙ্গে ব্যবসাটি মানানসই কি না?</li>
-    </ul>
-    <div class="english"><strong>English:</strong> Choose an idea that has market demand and matches your knowledge and ability. Research customers, competitors, costs, potential profit, and risks.</div>
+<h2>৩. ব্যবসার আইডিয়া নির্বাচন | Choosing a Business Idea</h2>
+<p>এমন একটি আইডিয়া নির্বাচন করা প্রয়োজন, যার বাজারে বাস্তব চাহিদা রয়েছে এবং যা আপনি বুঝতে ও পরিচালনা করতে পারবেন।</p>
+<ul>
+<li>কোন পণ্য বা সেবার চাহিদা রয়েছে?</li>
+<li>আপনার সম্ভাব্য ক্রেতা কারা?</li>
+<li>প্রতিযোগীরা কী ধরনের পণ্য বা সেবা দিচ্ছে?</li>
+<li>পণ্য সংগ্রহ বা সেবা প্রদানের খরচ কত?</li>
+<li>সম্ভাব্য লাভ ও ঝুঁকি কেমন?</li>
+<li>আপনার দক্ষতা ও সামর্থ্যের সঙ্গে ব্যবসাটি মানানসই কি না?</li>
+<li>প্রয়োজনীয় সময় ও পরিচালন ব্যবস্থা আপনার আছে কি না?</li>
+</ul>
+<div class="english"><strong>English:</strong> Choose an idea that has genuine market demand and matches your knowledge and resources. Research customers, competitors, costs, possible profit, and risks.</div>
 </section>
 
 <section class="section" id="market">
-    <h2>৪. বাজার যাচাই ও ক্রেতা চেনা | Market Research</h2>
-    <p>বাজার যাচাই হলো ব্যবসা শুরুর আগে ক্রেতাদের প্রয়োজন, পণ্যের চাহিদা, প্রতিযোগিতা এবং সম্ভাব্য মূল্য সম্পর্কে তথ্য সংগ্রহ করা।</p>
-    <ul>
-        <li>সম্ভাব্য ক্রেতাদের চাহিদা বোঝা।</li>
-        <li>প্রতিযোগীদের পণ্য ও মূল্য বিশ্লেষণ করা।</li>
-        <li>ক্রেতাদের মতামত সংগ্রহ করা।</li>
-        <li>কোন এলাকায় বা শ্রেণির মানুষের কাছে পণ্য বিক্রি করবেন তা নির্ধারণ করা।</li>
-        <li>সম্ভাব্য সরবরাহকারীদের সঙ্গে যোগাযোগ করা।</li>
-        <li>পণ্যের গুণগত মান যাচাই করা।</li>
-    </ul>
-    <div class="example">
-        <h3>বাস্তব অনুশীলন | Practical Exercise</h3>
-        <p>ধরুন, আপনি অনলাইনে কাগজের কাপ বিক্রি করতে চান। স্থানীয় দোকান, রেস্টুরেন্ট ও সম্ভাব্য ক্রেতাদের সঙ্গে কথা বলুন। তারা কোন মাপের কাপ চান, কত দামে কিনতে চান এবং নিয়মিত কত পরিমাণ প্রয়োজন—এসব তথ্য সংগ্রহ করুন।</p>
-        <div class="english"><strong>English:</strong> If you want to sell paper cups online, talk to local shops, restaurants, and potential customers. Find out which sizes they need, what prices they expect, and how much they may purchase regularly.</div>
-    </div>
+<h2>৪. বাজার যাচাই ও ক্রেতা চেনা | Market Research</h2>
+<p>বাজার যাচাই হলো ব্যবসা শুরুর আগে ক্রেতাদের প্রয়োজন, পণ্যের চাহিদা, প্রতিযোগিতা এবং সম্ভাব্য মূল্য সম্পর্কে তথ্য সংগ্রহ করা।</p>
+<ul>
+<li>সম্ভাব্য ক্রেতাদের প্রয়োজন বোঝার চেষ্টা করুন।</li>
+<li>প্রতিযোগীদের পণ্য, মূল্য ও সেবার মান বিশ্লেষণ করুন।</li>
+<li>ক্রেতাদের মতামত সংগ্রহ করুন।</li>
+<li>কোন এলাকায় বা শ্রেণির মানুষের কাছে পণ্য বিক্রি করবেন তা নির্ধারণ করুন।</li>
+<li>সম্ভাব্য সরবরাহকারীদের সঙ্গে যোগাযোগ করুন।</li>
+<li>পণ্যের গুণগত মান ও সরবরাহের নির্ভরযোগ্যতা যাচাই করুন।</li>
+</ul>
+<div class="example">
+<h3>বাস্তব অনুশীলন | Practical Exercise</h3>
+<p>ধরুন, আপনি অনলাইনে কাগজের কাপ বিক্রি করতে চান। স্থানীয় দোকান, রেস্টুরেন্ট ও সম্ভাব্য ক্রেতাদের সঙ্গে কথা বলুন। তারা কোন মাপের কাপ চান, কত দামে কিনতে চান এবং নিয়মিত কত পরিমাণ প্রয়োজন—এসব তথ্য সংগ্রহ করুন।</p>
+<p>এরপর কয়েকজন সরবরাহকারীর মূল্য ও পণ্যের মান তুলনা করে একটি তালিকা তৈরি করুন।</p>
+</div>
+<div class="english"><strong>English:</strong> Talk to potential customers, compare suppliers, study competitors, and collect information before choosing a product.</div>
 </section>
 
 <section class="section" id="plan">
-    <h2>৫. ব্যবসার পরিকল্পনা তৈরি | Creating a Business Plan</h2>
-    <p>একটি ভালো ব্যবসার পরিকল্পনায় থাকবে:</p>
-    <ol>
-        <li>ব্যবসার নাম ও উদ্দেশ্য।</li>
-        <li>পণ্য বা সেবার বিবরণ।</li>
-        <li>সম্ভাব্য ক্রেতা।</li>
-        <li>প্রাথমিক বিনিয়োগ ও অন্যান্য খরচ।</li>
-        <li>পণ্যের মূল্য ও লাভের হিসাব।</li>
-        <li>প্রচার ও বিক্রির কৌশল।</li>
-        <li>ডেলিভারি ও গ্রাহকসেবা পরিকল্পনা।</li>
-        <li>সম্ভাব্য ঝুঁকি ও বিকল্প ব্যবস্থা।</li>
-    </ol>
-    <div class="english"><strong>English:</strong> A business plan should include objectives, products or services, target customers, startup costs, pricing, marketing strategy, delivery arrangements, customer support, and risk management.</div>
+<h2>৫. ব্যবসার পরিকল্পনা তৈরি | Creating a Business Plan</h2>
+<p>একটি ভালো ব্যবসার পরিকল্পনা আপনাকে লক্ষ্য নির্ধারণ, খরচ বোঝা এবং সম্ভাব্য ঝুঁকি মোকাবিলায় সাহায্য করবে।</p>
+<ol>
+<li>ব্যবসার নাম ও উদ্দেশ্য লিখুন।</li>
+<li>পণ্য বা সেবার বিবরণ তৈরি করুন।</li>
+<li>সম্ভাব্য ক্রেতা নির্ধারণ করুন।</li>
+<li>প্রাথমিক বিনিয়োগ ও অন্যান্য খরচ লিখুন।</li>
+<li>পণ্যের মূল্য ও সম্ভাব্য লাভের হিসাব করুন।</li>
+<li>প্রচার ও বিক্রির কৌশল নির্ধারণ করুন।</li>
+<li>ডেলিভারি ও গ্রাহকসেবার পরিকল্পনা করুন।</li>
+<li>সম্ভাব্য ঝুঁকি ও বিকল্প ব্যবস্থা লিখুন।</li>
+</ol>
+<div class="english"><strong>English:</strong> A business plan should include objectives, products or services, target customers, startup costs, pricing, marketing, delivery, customer support, and risk management.</div>
 </section>
 
 <section class="section" id="platforms">
-    <h2>৬. অনলাইন ব্যবসার প্রয়োজনীয় প্ল্যাটফর্ম | Online Platforms</h2>
-    <div class="grid">
-        <div class="topic"><h3>Facebook Page</h3><p>পণ্য পরিচিতি, প্রচার ও ক্রেতাদের সঙ্গে যোগাযোগ।</p><div class="english">Promoting products and communicating with customers.</div></div>
-        <div class="topic"><h3>Instagram</h3><p>ছবি ও ভিডিওর মাধ্যমে পণ্য প্রদর্শন।</p><div class="english">Showcasing products through photos and videos.</div></div>
-        <div class="topic"><h3>WhatsApp Business</h3><p>ক্রেতাদের সঙ্গে যোগাযোগ ও ব্যবসায়িক তথ্য পরিচালনা।</p><div class="english">Managing customer communication and business information.</div></div>
-        <div class="topic"><h3>নিজস্ব ওয়েবসাইট</h3><p>নিজস্ব অনলাইন স্টোর ও ব্যবসায়িক পরিচিতি তৈরি।</p><div class="english">Creating your own online store and business presence.</div></div>
-        <div class="topic"><h3>অনলাইন মার্কেটপ্লেস</h3><p>বিভিন্ন অনলাইন মার্কেটপ্লেসে পণ্য বিক্রি।</p><div class="english">Selling products through online marketplaces.</div></div>
-        <div class="topic"><h3>YouTube</h3><p>ভিডিওর মাধ্যমে পণ্য ও ব্যবসার পরিচিতি তুলে ধরা।</p><div class="english">Introducing products and businesses through videos.</div></div>
-    </div>
-    <div class="english"><strong>English:</strong> Online businesses can use social media, messaging applications, websites, marketplaces, and video platforms. Choose platforms based on your business needs and understand their policies.</div>
+<h2>৬. অনলাইন ব্যবসার প্রয়োজনীয় প্ল্যাটফর্ম | Online Platforms</h2>
+<div class="grid">
+<div class="topic"><h3>Facebook Page</h3><p>পণ্য পরিচিতি, প্রচার ও ক্রেতাদের সঙ্গে যোগাযোগ।</p></div>
+<div class="topic"><h3>Instagram</h3><p>ছবি ও ভিডিওর মাধ্যমে পণ্য প্রদর্শন ও প্রচার।</p></div>
+<div class="topic"><h3>WhatsApp Business</h3><p>ক্রেতাদের সঙ্গে যোগাযোগ ও ব্যবসায়িক তথ্য পরিচালনা।</p></div>
+<div class="topic"><h3>নিজস্ব ওয়েবসাইট</h3><p>নিজস্ব অনলাইন স্টোর ও ব্যবসায়িক পরিচিতি তৈরি।</p></div>
+<div class="topic"><h3>অনলাইন মার্কেটপ্লেস</h3><p>বিভিন্ন অনলাইন মার্কেটপ্লেসে পণ্য বিক্রি।</p></div>
+<div class="topic"><h3>YouTube</h3><p>ভিডিওর মাধ্যমে পণ্য, সেবা ও ব্যবসার পরিচিতি তুলে ধরা।</p></div>
+</div>
+<div class="notice"><strong>শুরুর পরামর্শ:</strong> একসঙ্গে অনেক প্ল্যাটফর্মে কাজ শুরু না করে আপনার ক্রেতারা যেখানে বেশি সক্রিয়, প্রথমে সেখানে মনোযোগ দিন। প্রতিটি প্ল্যাটফর্মের নিয়ম ও শর্ত মেনে চলুন।</div>
+<div class="english"><strong>English:</strong> Businesses can use social media, messaging applications, websites, marketplaces, and video platforms. Choose platforms based on your customers and business needs.</div>
 </section>
 
 <section class="section" id="pricing">
-    <h2>৭. পণ্যের মূল্য নির্ধারণ | Product Pricing</h2>
-    <p>পণ্যের মূল্য নির্ধারণের সময় শুধু ক্রয়মূল্য নয়, প্যাকেজিং, ডেলিভারি, বিজ্ঞাপন এবং অন্যান্য পরিচালন খরচও হিসাব করতে হবে।</p>
-    <div class="example">
-        <h3>একটি কাল্পনিক হিসাব | Sample Calculation</h3>
-        <table>
-            <tr><th>বিবরণ | Description</th><th>টাকা | Amount</th></tr>
-            <tr><td>পণ্য ক্রয়মূল্য | Purchase Cost</td><td>২০০ টাকা</td></tr>
-            <tr><td>প্যাকেজিং | Packaging</td><td>১০ টাকা</td></tr>
-            <tr><td>অন্যান্য খরচ | Other Costs</td><td>২০ টাকা</td></tr>
-            <tr><td><strong>মোট খরচ | Total Cost</strong></td><td><strong>২৩০ টাকা</strong></td></tr>
-            <tr><td>বিক্রয়মূল্য | Selling Price</td><td>৩০০ টাকা</td></tr>
-            <tr><td><strong>আনুমানিক লাভ | Estimated Profit</strong></td><td><strong>৭০ টাকা</strong></td></tr>
-        </table>
-        <p>এই উদাহরণে অন্যান্য সব খরচ অন্তর্ভুক্ত আছে ধরে নেওয়া হয়েছে। বাস্তবে কর, পেমেন্ট চার্জ, ফেরত, ক্ষতি বা অতিরিক্ত ডেলিভারি খরচ থাকলে সেগুলোও হিসাব করতে হবে।</p>
-    </div>
-    <div class="notice">
-        <strong>মূল্য নির্ধারণের নিয়ম:</strong>
-        <p>বিক্রয়মূল্য নির্ধারণের আগে সব খরচ যোগ করুন। তারপর বাজারের মূল্য, পণ্যের মান এবং ক্রেতার সামর্থ্য বিবেচনা করুন। শুধু প্রতিযোগী কম দামে বিক্রি করছে বলে নিজের খরচের নিচে বিক্রি করবেন না।</p>
-    </div>
-    <div class="english"><strong>English:</strong> Product pricing should consider purchase cost, packaging, delivery, advertising, and other operating expenses. The figures above are illustrative only.</div>
+<h2>৭. পণ্যের মূল্য নির্ধারণ | Product Pricing</h2>
+<p>পণ্যের মূল্য নির্ধারণের সময় শুধু ক্রয়মূল্য নয়, প্যাকেজিং, ডেলিভারি, বিজ্ঞাপন, পেমেন্ট চার্জ এবং অন্যান্য পরিচালন খরচও হিসাব করতে হবে।</p>
+<div class="example">
+<h3>একটি কাল্পনিক হিসাব | Sample Calculation</h3>
+<div class="table-wrap">
+<table>
+<tr><th>বিবরণ | Description</th><th>টাকা | Amount</th></tr>
+<tr><td>পণ্য ক্রয়মূল্য</td><td>২০০ টাকা</td></tr>
+<tr><td>প্যাকেজিং</td><td>১০ টাকা</td></tr>
+<tr><td>অন্যান্য খরচ</td><td>২০ টাকা</td></tr>
+<tr><td><strong>মোট খরচ</strong></td><td><strong>২৩০ টাকা</strong></td></tr>
+<tr><td>বিক্রয়মূল্য</td><td>৩০০ টাকা</td></tr>
+<tr><td><strong>আনুমানিক লাভ</strong></td><td><strong>৭০ টাকা</strong></td></tr>
+</table>
+</div>
+<p>এই উদাহরণে সব খরচ অন্তর্ভুক্ত আছে ধরে নেওয়া হয়েছে। বাস্তবে কর, পেমেন্ট চার্জ, ফেরত, ক্ষতি বা অতিরিক্ত ডেলিভারি খরচ থাকলে সেগুলোও হিসাব করতে হবে।</p>
+</div>
+<div class="notice">
+<strong>মূল্য নির্ধারণের নিয়ম:</strong>
+<p>বিক্রয়মূল্য নির্ধারণের আগে সব খরচ যোগ করুন। তারপর বাজারের মূল্য, পণ্যের মান এবং ক্রেতার সামর্থ্য বিবেচনা করুন। শুধু প্রতিযোগী কম দামে বিক্রি করছে বলে নিজের খরচের নিচে বিক্রি করবেন না।</p>
+</div>
+<div class="english"><strong>English:</strong> Product pricing should consider purchase cost, packaging, delivery, advertising, payment charges, and other operating expenses. The figures above are illustrative only.</div>
 </section>
 
 <section class="section" id="delivery">
-    <h2>৮. অর্ডার ব্যবস্থাপনা ও ডেলিভারি | Order Management</h2>
-    <p>অনলাইন অর্ডার পরিচালনার একটি সাধারণ ধাপ হতে পারে:</p>
-    <ol>
-        <li>ক্রেতার কাছ থেকে অর্ডার গ্রহণ করুন।</li>
-        <li>পণ্যের নাম, পরিমাণ ও মূল্য নিশ্চিত করুন।</li>
-        <li>ক্রেতার ডেলিভারি ঠিকানা যাচাই করুন।</li>
-        <li>পণ্য ভালোভাবে প্যাকেজিং করুন।</li>
-        <li>ডেলিভারি প্রতিষ্ঠানের মাধ্যমে পণ্য পাঠান।</li>
-        <li>অর্ডারের অবস্থা ক্রেতাকে জানান।</li>
-        <li>পণ্য পৌঁছানোর পর প্রয়োজনীয় সহযোগিতা করুন।</li>
-    </ol>
-    <div class="notice"><strong>বিশেষ সতর্কতা:</strong> পণ্যের ডেলিভারি চার্জ, সম্ভাব্য সময়, অগ্রিম পেমেন্ট, ক্যাশ অন ডেলিভারি এবং রিটার্নের শর্ত ক্রেতাকে অর্ডারের আগেই পরিষ্কারভাবে জানিয়ে দিন।</div>
-    <div class="english"><strong>English:</strong> Receive the order, confirm product details, check the delivery address, package the product, ship it, update the customer, and provide after-sales support.</div>
+<h2>৮. অর্ডার ব্যবস্থাপনা ও ডেলিভারি | Order Management</h2>
+<p>অনলাইন অর্ডার পরিচালনার একটি সাধারণ ধাপ হতে পারে:</p>
+<ol>
+<li>ক্রেতার কাছ থেকে অর্ডার গ্রহণ করুন।</li>
+<li>পণ্যের নাম, পরিমাণ ও মূল্য নিশ্চিত করুন।</li>
+<li>ক্রেতার ডেলিভারি ঠিকানা যাচাই করুন।</li>
+<li>পণ্য ভালোভাবে প্যাকেজিং করুন।</li>
+<li>ডেলিভারি প্রতিষ্ঠানের মাধ্যমে পণ্য পাঠান।</li>
+<li>অর্ডারের অবস্থা ক্রেতাকে জানান।</li>
+<li>পণ্য পৌঁছানোর পর প্রয়োজনীয় সহযোগিতা করুন।</li>
+</ol>
+<div class="notice"><strong>বিশেষ সতর্কতা:</strong> ডেলিভারি চার্জ, সম্ভাব্য সময়, অগ্রিম পেমেন্ট, ক্যাশ অন ডেলিভারি এবং রিটার্নের শর্ত ক্রেতাকে অর্ডারের আগেই পরিষ্কারভাবে জানিয়ে দিন।</div>
+<div class="english"><strong>English:</strong> Receive the order, confirm product details, check the address, package the product, ship it, update the customer, and provide after-sales support.</div>
 </section>
 
 <section class="section" id="trust">
-    <h2>৯. গ্রাহকের আস্থা ও ভালো সেবা | Customer Trust</h2>
-    <ul>
-        <li>পণ্যের বাস্তব ও পরিষ্কার ছবি ব্যবহার করুন।</li>
-        <li>পণ্যের সঠিক বিবরণ প্রকাশ করুন।</li>
-        <li>মূল্য ও অতিরিক্ত খরচ স্পষ্টভাবে লিখুন।</li>
-        <li>ক্রেতার প্রশ্নের ভদ্রভাবে উত্তর দিন।</li>
-        <li>অর্ডার ও পেমেন্টের রেকর্ড রাখুন।</li>
-        <li>অভিযোগ ও রিটার্ন নীতিমালা পরিষ্কার রাখুন।</li>
-        <li>ভুল হলে দায়িত্ব নিয়ে সমাধানের চেষ্টা করুন।</li>
-    </ul>
-    <div class="english"><strong>English:</strong> Build customer trust with genuine product photos, accurate descriptions, transparent pricing, polite communication, proper order records, clear return policies, and responsible problem-solving.</div>
+<h2>৯. গ্রাহকের আস্থা ও ভালো সেবা | Customer Trust</h2>
+<ul>
+<li>পণ্যের বাস্তব ও পরিষ্কার ছবি ব্যবহার করুন।</li>
+<li>পণ্যের সঠিক বিবরণ প্রকাশ করুন।</li>
+<li>মূল্য ও অতিরিক্ত খরচ স্পষ্টভাবে লিখুন।</li>
+<li>ক্রেতার প্রশ্নের ভদ্রভাবে উত্তর দিন।</li>
+<li>অর্ডার ও পেমেন্টের রেকর্ড রাখুন।</li>
+<li>অভিযোগ ও রিটার্ন নীতিমালা পরিষ্কার রাখুন।</li>
+<li>ভুল হলে দায়িত্ব নিয়ে সমাধানের চেষ্টা করুন।</li>
+<li>পণ্য বা সেবা সম্পর্কে অতিরঞ্জিত দাবি করবেন না।</li>
+</ul>
+<div class="english"><strong>English:</strong> Build customer trust with genuine product photos, accurate descriptions, transparent pricing, polite communication, proper records, and responsible problem-solving.</div>
 </section>
 
 <section class="section" id="marketing">
-    <h2>১০. অনলাইন মার্কেটিং | Online Marketing</h2>
-    <p>পণ্য বা সেবা সম্পর্কে সম্ভাব্য ক্রেতাদের জানাতে অনলাইন মার্কেটিং ব্যবহার করা হয়।</p>
-    <div class="grid">
-        <div class="topic"><h3>সোশ্যাল মিডিয়া মার্কেটিং</h3><p>সামাজিক যোগাযোগমাধ্যমে পণ্যের প্রচার।</p><div class="english">Promoting products on social platforms.</div></div>
-        <div class="topic"><h3>SEO</h3><p>সার্চ ইঞ্জিনে ওয়েবসাইটের দৃশ্যমানতা উন্নত করা।</p><div class="english">Improving website visibility in search results.</div></div>
-        <div class="topic"><h3>কনটেন্ট মার্কেটিং</h3><p>উপকারী লেখা, ছবি ও ভিডিও দিয়ে দর্শকদের আকৃষ্ট করা।</p><div class="english">Attracting audiences through useful content.</div></div>
-        <div class="topic"><h3>ভিডিও মার্কেটিং</h3><p>ভিডিওর মাধ্যমে পণ্য ও সেবার প্রচার।</p><div class="english">Promoting products and services through videos.</div></div>
-        <div class="topic"><h3>ইমেইল মার্কেটিং</h3><p>অনুমতিপ্রাপ্ত গ্রাহকদের কাছে ব্যবসায়িক তথ্য পাঠানো।</p><div class="english">Sending updates to customers who agreed to receive them.</div></div>
-        <div class="topic"><h3>পেইড বিজ্ঞাপন</h3><p>বাজেট অনুযায়ী অনলাইনে বিজ্ঞাপন প্রচার।</p><div class="english">Promoting products through paid campaigns.</div></div>
-    </div>
-    <div class="notice">
-        <strong>শুরুর পরামর্শ:</strong> প্রথমে বিনামূল্যের উপকারী কনটেন্ট তৈরি করুন। ক্রেতাদের প্রশ্নের উত্তর দিন এবং তাদের প্রয়োজন বুঝুন। ফলাফল না বুঝে বিজ্ঞাপনে বড় বাজেট খরচ করবেন না।
-    </div>
+<h2>১০. অনলাইন মার্কেটিং | Online Marketing</h2>
+<p>পণ্য বা সেবা সম্পর্কে সম্ভাব্য ক্রেতাদের জানাতে অনলাইন মার্কেটিং ব্যবহার করা হয়।</p>
+<div class="grid">
+<div class="topic"><h3>সোশ্যাল মিডিয়া মার্কেটিং</h3><p>সামাজিক যোগাযোগমাধ্যমে পণ্যের প্রচার।</p></div>
+<div class="topic"><h3>SEO</h3><p>সার্চ ইঞ্জিনে ওয়েবসাইটের দৃশ্যমানতা উন্নত করা।</p></div>
+<div class="topic"><h3>কনটেন্ট মার্কেটিং</h3><p>উপকারী লেখা, ছবি ও ভিডিও দিয়ে দর্শকদের আকৃষ্ট করা।</p></div>
+<div class="topic"><h3>ভিডিও মার্কেটিং</h3><p>ভিডিওর মাধ্যমে পণ্য ও সেবার প্রচার।</p></div>
+<div class="topic"><h3>ইমেইল মার্কেটিং</h3><p>অনুমতিপ্রাপ্ত গ্রাহকদের কাছে ব্যবসায়িক তথ্য পাঠানো।</p></div>
+<div class="topic"><h3>পেইড বিজ্ঞাপন</h3><p>বাজেট অনুযায়ী অনলাইনে বিজ্ঞাপন প্রচার।</p></div>
+</div>
+<div class="notice"><strong>শুরুর পরামর্শ:</strong> প্রথমে বিনামূল্যের উপকারী কনটেন্ট তৈরি করুন। ক্রেতাদের প্রশ্নের উত্তর দিন এবং তাদের প্রয়োজন বুঝুন। ফলাফল না বুঝে বিজ্ঞাপনে বড় বাজেট খরচ করবেন না।</div>
+<div class="english"><strong>English:</strong> Online marketing includes social media, SEO, content, video, email, and paid advertising. Start with useful content and measure results before increasing advertising expenses.</div>
 </section>
 
 <section class="section" id="accounts">
-    <h2>১১. খরচ, বিক্রি ও লাভের হিসাব | Cost, Sales and Profit</h2>
-    <p>ব্যবসা পরিচালনায় প্রতিটি আয় ও ব্যয়ের হিসাব রাখা জরুরি। এতে ব্যবসার প্রকৃত অবস্থা বোঝা সহজ হয়।</p>
-    <div class="notice">
-        <strong>লাভ = মোট বিক্রয় − মোট খরচ</strong>
-        <p>খরচের মধ্যে পণ্য ক্রয়, প্যাকেজিং, ডেলিভারি, বিজ্ঞাপন, কর্মচারী ও অন্যান্য পরিচালন ব্যয় অন্তর্ভুক্ত হতে পারে।</p>
-    </div>
-    <p>Excel ব্যবহার করে একটি সাধারণ হিসাবের খাতা তৈরি করতে পারেন:</p>
-    <table>
-        <tr><th>তারিখ</th><th>বিক্রয়</th><th>খরচ</th><th>লাভ</th></tr>
-        <tr><td>০১-১১-২০২৬</td><td>১০০০</td><td>৭০০</td><td>৩০০</td></tr>
-        <tr><td>০২-১১-২০২৬</td><td>১৫০০</td><td>১১০০</td><td>৪০০</td></tr>
-    </table>
-    <p>Excel-এ লাভের হিসাবের জন্য সূত্র লিখতে পারেন:</p>
-    <p><span class="formula">=B2-C2</span></p>
-    <div class="example">
-        <h3>Excel অনুশীলন | Excel Practice</h3>
-        <ol>
-            <li>Excel খুলে একটি নতুন Workbook তৈরি করুন।</li>
-            <li>A1 ঘরে লিখুন Date, B1 ঘরে Sales, C1 ঘরে Expenses এবং D1 ঘরে Profit।</li>
-            <li>দ্বিতীয় সারিতে একটি নমুনা বিক্রি ও খরচ লিখুন।</li>
-            <li>D2 ঘরে লিখুন <strong>=B2-C2</strong>।</li>
-            <li>Enter চাপুন এবং ফলাফল দেখুন।</li>
-            <li>আরও কয়েক দিনের তথ্য লিখে হিসাব অনুশীলন করুন।</li>
-        </ol>
-    </div>
-    <div class="english"><strong>English:</strong> Maintain accurate financial records. Use Excel to record daily sales and expenses. A simple profit calculation is Total Sales minus Total Expenses.</div>
+<h2>১১. খরচ, বিক্রি ও লাভের হিসাব | Cost, Sales and Profit</h2>
+<p>ব্যবসা পরিচালনায় প্রতিটি আয় ও ব্যয়ের হিসাব রাখা জরুরি। এতে ব্যবসার প্রকৃত অবস্থা বোঝা সহজ হয়।</p>
+<div class="notice">
+<strong>লাভ = মোট বিক্রয় − মোট খরচ</strong>
+<p>খরচের মধ্যে পণ্য ক্রয়, প্যাকেজিং, ডেলিভারি, বিজ্ঞাপন, কর্মচারী ও অন্যান্য পরিচালন ব্যয় অন্তর্ভুক্ত হতে পারে।</p>
+</div>
+<h3>নমুনা হিসাব</h3>
+<div class="table-wrap">
+<table>
+<tr><th>তারিখ</th><th>বিক্রয়</th><th>খরচ</th><th>লাভ</th></tr>
+<tr><td>০১-১১-২০২৬</td><td>১০০০</td><td>৭০০</td><td>৩০০</td></tr>
+<tr><td>০২-১১-২০২৬</td><td>১৫০০</td><td>১১০০</td><td>৪০০</td></tr>
+</table>
+</div>
+<p>Excel-এ লাভের হিসাবের জন্য সূত্র লিখতে পারেন:</p>
+<p><span class="formula">=B2-C2</span></p>
+<div class="example">
+<h3>Excel অনুশীলন | Excel Practice</h3>
+<ol>
+<li>Excel খুলে একটি নতুন Workbook তৈরি করুন।</li>
+<li>A1 ঘরে Date, B1 ঘরে Sales, C1 ঘরে Expenses এবং D1 ঘরে Profit লিখুন।</li>
+<li>দ্বিতীয় সারিতে নমুনা বিক্রি ও খরচ লিখুন।</li>
+<li>D2 ঘরে লিখুন <strong>=B2-C2</strong>।</li>
+<li>Enter চাপুন এবং ফলাফল দেখুন।</li>
+<li>আরও কয়েক দিনের তথ্য লিখে অনুশীলন করুন।</li>
+</ol>
+<p><a href="microsoft-excel.html">Excel শেখার বিস্তারিত গাইড পড়ুন →</a></p>
+</div>
+<div class="english"><strong>English:</strong> Maintain accurate financial records. Use Excel to record daily sales and expenses. A simple profit calculation is Total Sales minus Total Expenses.</div>
 </section>
 
 <section class="section" id="bangladesh">
-    <h2>১২. বাংলাদেশের প্রেক্ষাপটে ব্যবসা শুরু | Starting in Bangladesh</h2>
-    <p>বাংলাদেশে অনলাইন ব্যবসা শুরু করতে স্থানীয় বাজার, সরবরাহকারী, ক্রেতার চাহিদা, পেমেন্ট ব্যবস্থা এবং ডেলিভারি সুবিধা সম্পর্কে ধারণা নেওয়া প্রয়োজন।</p>
-    <ul>
-        <li>নিজের এলাকার বাজার ও সম্ভাব্য ক্রেতা যাচাই করুন।</li>
-        <li>বিশ্বস্ত সরবরাহকারী নির্বাচন করুন।</li>
-        <li>পণ্যের মান ও আসল উৎস যাচাই করুন।</li>
-        <li>প্রযোজ্য ব্যবসায়িক নিবন্ধন, ট্রেড লাইসেন্স ও করসংক্রান্ত নিয়ম সম্পর্কে জানুন।</li>
-        <li>অনলাইন পেমেন্ট ও ডেলিভারি প্রতিষ্ঠানের শর্ত বুঝুন।</li>
-        <li>প্রযোজ্য ভোক্তা অধিকার ও অনলাইন ব্যবসার নিয়ম মেনে চলুন।</li>
-    </ul>
-    <div class="notice"><strong>মনে রাখবেন:</strong> ব্যবসার ধরন, অবস্থান ও কার্যক্রম অনুযায়ী প্রয়োজনীয় আইনগত কাগজপত্র ও অনুমোদন ভিন্ন হতে পারে। সিদ্ধান্ত নেওয়ার আগে সংশ্লিষ্ট সরকারি কর্তৃপক্ষের কাছ থেকে হালনাগাদ তথ্য যাচাই করুন।</div>
-    <div class="english"><strong>English:</strong> Research local demand, suppliers, customer needs, payment options, and delivery services. Check applicable business registration, trade licence, tax, consumer protection, and e-commerce requirements with relevant authorities.</div>
+<h2>১২. বাংলাদেশের প্রেক্ষাপটে ব্যবসা শুরু | Starting in Bangladesh</h2>
+<p>বাংলাদেশে অনলাইন ব্যবসা শুরু করতে স্থানীয় বাজার, সরবরাহকারী, ক্রেতার চাহিদা, পেমেন্ট ব্যবস্থা এবং ডেলিভারি সুবিধা সম্পর্কে ধারণা নেওয়া প্রয়োজন।</p>
+<ul>
+<li>নিজের এলাকার বাজার ও সম্ভাব্য ক্রেতা যাচাই করুন।</li>
+<li>বিশ্বস্ত সরবরাহকারী নির্বাচন করুন।</li>
+<li>পণ্যের মান ও আসল উৎস যাচাই করুন।</li>
+<li>প্রযোজ্য ব্যবসায়িক নিবন্ধন, ট্রেড লাইসেন্স ও করসংক্রান্ত নিয়ম সম্পর্কে জানুন।</li>
+<li>অনলাইন পেমেন্ট ও ডেলিভারি প্রতিষ্ঠানের শর্ত বুঝুন।</li>
+<li>প্রযোজ্য ভোক্তা অধিকার ও অনলাইন ব্যবসার নিয়ম মেনে চলুন।</li>
+</ul>
+<div class="notice"><strong>মনে রাখবেন:</strong> ব্যবসার ধরন, অবস্থান ও কার্যক্রম অনুযায়ী প্রয়োজনীয় আইনগত কাগজপত্র ও অনুমোদন ভিন্ন হতে পারে। সিদ্ধান্ত নেওয়ার আগে সংশ্লিষ্ট সরকারি কর্তৃপক্ষের কাছ থেকে হালনাগাদ তথ্য যাচাই করুন।</div>
+<div class="english"><strong>English:</strong> Research local demand, suppliers, customer needs, payment options, and delivery services. Check applicable business registration, trade licence, tax, consumer protection, and e-commerce requirements with relevant authorities.</div>
 </section>
 
 <section class="section" id="security">
-    <h2>১৩. অনলাইন ব্যবসার নিরাপত্তা | Online Business Security</h2>
-    <ul>
-        <li>শক্তিশালী পাসওয়ার্ড ব্যবহার করুন।</li>
-        <li>Two-Factor Authentication চালু রাখুন।</li>
-        <li>অপরিচিত লিংকে ক্লিক করবেন না।</li>
-        <li>পেমেন্টের ভুয়া স্ক্রিনশট যাচাই ছাড়া বিশ্বাস করবেন না।</li>
-        <li>গ্রাহকের ব্যক্তিগত তথ্য নিরাপদ রাখুন।</li>
-        <li>ব্যবসার গুরুত্বপূর্ণ নথির ব্যাকআপ রাখুন।</li>
-        <li>কাউকে OTP, পাসওয়ার্ড বা গোপন PIN দেবেন না।</li>
-    </ul>
-    <div class="english"><strong>English:</strong> Use strong passwords, enable two-factor authentication, avoid suspicious links, verify payments, protect customer information, and keep backups of important records.</div>
+<h2>১৩. অনলাইন ব্যবসার নিরাপত্তা | Online Business Security</h2>
+<ul>
+<li>শক্তিশালী ও আলাদা পাসওয়ার্ড ব্যবহার করুন।</li>
+<li>Two-Factor Authentication চালু রাখুন।</li>
+<li>অপরিচিত লিংকে ক্লিক করবেন না।</li>
+<li>পেমেন্টের ভুয়া স্ক্রিনশট যাচাই ছাড়া বিশ্বাস করবেন না।</li>
+<li>গ্রাহকের ব্যক্তিগত তথ্য নিরাপদ রাখুন।</li>
+<li>ব্যবসার গুরুত্বপূর্ণ নথির ব্যাকআপ রাখুন।</li>
+<li>কাউকে OTP, পাসওয়ার্ড বা গোপন PIN দেবেন না।</li>
+<li>ব্যবসার অ্যাকাউন্টে কার প্রবেশাধিকার আছে তা নিয়ন্ত্রণ করুন।</li>
+</ul>
+<div class="english"><strong>English:</strong> Use strong passwords, enable two-factor authentication, avoid suspicious links, verify payments, protect customer information, and keep backups of important records.</div>
 </section>
 
 <section class="section" id="mistakes">
-    <h2>১৪. নতুনদের সাধারণ ভুল | Common Beginner Mistakes</h2>
-    <ul>
-        <li>বাজার যাচাই না করে ব্যবসা শুরু করা।</li>
-        <li>সব টাকা একবারে বিনিয়োগ করা।</li>
-        <li>পণ্যের গুণগত মান উপেক্ষা করা।</li>
-        <li>অতিরিক্ত লাভের আশায় ভুল সিদ্ধান্ত নেওয়া।</li>
-        <li>গ্রাহকের অভিযোগ উপেক্ষা করা।</li>
-        <li>আয় নিশ্চিত—এমন প্রতিশ্রুতিতে বিশ্বাস করা।</li>
-        <li>আয়-ব্যয়ের হিসাব না রাখা।</li>
-        <li>ব্যবসার নিরাপত্তা ও গ্রাহকের তথ্যের সুরক্ষা অবহেলা করা।</li>
-    </ul>
-    <div class="english"><strong>English:</strong> Avoid starting without research, investing all your money at once, ignoring product quality, expecting unrealistic profits, neglecting customers, trusting guaranteed-income claims, and failing to maintain records.</div>
+<h2>১৪. নতুনদের সাধারণ ভুল | Common Beginner Mistakes</h2>
+<ul>
+<li>বাজার যাচাই না করে ব্যবসা শুরু করা।</li>
+<li>সব টাকা একবারে বিনিয়োগ করা।</li>
+<li>পণ্যের গুণগত মান উপেক্ষা করা।</li>
+<li>অতিরিক্ত লাভের আশায় ভুল সিদ্ধান্ত নেওয়া।</li>
+<li>গ্রাহকের অভিযোগ উপেক্ষা করা।</li>
+<li>আয় নিশ্চিত—এমন প্রতিশ্রুতিতে বিশ্বাস করা।</li>
+<li>আয়-ব্যয়ের হিসাব না রাখা।</li>
+<li>ব্যবসার নিরাপত্তা ও গ্রাহকের তথ্যের সুরক্ষা অবহেলা করা।</li>
+<li>প্রতিযোগীদের নকল করে নিজের ব্যবসার পরিচিতি তৈরি করার চেষ্টা করা।</li>
+</ul>
+<div class="english"><strong>English:</strong> Avoid starting without research, investing all your money at once, ignoring product quality, expecting unrealistic profits, neglecting customers, trusting guaranteed-income claims, and failing to maintain records.</div>
 </section>
 
 <section class="section" id="learning">
-    <h2>১৫. ৩০ দিনের প্রাথমিক শেখার পরিকল্পনা | 30-Day Learning Plan</h2>
-    <div class="grid">
-        <div class="topic"><h3>দিন ১–৭</h3><p>অনলাইন ব্যবসার ধারণা ও ব্যবসার ধরন শিখুন।</p><div class="english">Days 1–7: Learn business basics and business models.</div></div>
-        <div class="topic"><h3>দিন ৮–১৪</h3><p>বাজার যাচাই ও ক্রেতা নির্বাচন শিখুন।</p><div class="english">Days 8–14: Study market research and target customers.</div></div>
-        <div class="topic"><h3>দিন ১৫–২১</h3><p>ব্যবসার পরিকল্পনা ও খরচের হিসাব শিখুন।</p><div class="english">Days 15–21: Learn business planning and budgeting.</div></div>
-        <div class="topic"><h3>দিন ২২–২৬</h3><p>অনলাইন মার্কেটিং ও গ্রাহকসেবা শিখুন।</p><div class="english">Days 22–26: Learn online marketing and customer service.</div></div>
-        <div class="topic"><h3>দিন ২৭–৩০</h3><p>ছোট পরিসরে পরীক্ষা ও ফলাফল পর্যালোচনা করুন।</p><div class="english">Days 27–30: Test your idea on a small scale and review results.</div></div>
-    </div>
+<h2>১৫. ৩০ দিনের শেখার পরিকল্পনা | 30-Day Learning Plan</h2>
+<div class="grid">
+<div class="topic"><h3>দিন ১–৭</h3><p>অনলাইন ব্যবসার ধারণা, ব্যবসার ধরন ও প্রাথমিক শব্দগুলো শিখুন।</p><div class="english">Days 1–7: Learn business basics and business models.</div></div>
+<div class="topic"><h3>দিন ৮–১৪</h3><p>বাজার যাচাই, ক্রেতা নির্বাচন ও প্রতিযোগী বিশ্লেষণ শিখুন।</p><div class="english">Days 8–14: Study market research and target customers.</div></div>
+<div class="topic"><h3>দিন ১৫–২১</h3><p>ব্যবসার পরিকল্পনা, মূল্য নির্ধারণ ও খরচের হিসাব শিখুন।</p><div class="english">Days 15–21: Learn planning, pricing, and budgeting.</div></div>
+<div class="topic"><h3>দিন ২২–২৬</h3><p>অনলাইন মার্কেটিং, অর্ডার ও গ্রাহকসেবা শিখুন।</p><div class="english">Days 22–26: Learn marketing and customer service.</div></div>
+<div class="topic"><h3>দিন ২৭–৩০</h3><p>ছোট পরিসরে একটি নমুনা পরিকল্পনা তৈরি ও পর্যালোচনা করুন।</p><div class="english">Days 27–30: Prepare a sample plan and review it.</div></div>
+</div>
 </section>
 
 <section class="section resource-list" id="resources">
-    <h2>১৬. বিনামূল্যে শেখার রিসোর্স | Free Learning Resources</h2>
-    <ul>
-        <li><a href="https://skillshop.withgoogle.com/" target="_blank" rel="noopener noreferrer">Google Skillshop</a> — ডিজিটাল মার্কেটিং ও গুগলের বিভিন্ন টুল শেখা।</li>
-        <li><a href="https://www.facebook.com/business/learn" target="_blank" rel="noopener noreferrer">Meta Business Learn</a> — ফেসবুক ও ইনস্টাগ্রাম ব্যবসায়িক প্রশিক্ষণ।</li>
-        <li><a href="https://www.shopify.com/blog" target="_blank" rel="noopener noreferrer">Shopify Blog</a> — ই-কমার্স সম্পর্কে শেখা।</li>
-        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a> — বিভিন্ন ব্যবসায়িক টিউটোরিয়াল।</li>
-    </ul>
-    <div class="english"><strong>English:</strong> These resources can help learners understand digital marketing, social media business tools, e-commerce, and practical business strategies. Some platforms may offer both free and paid learning materials.</div>
+<h2>১৬. বিনামূল্যে শেখার রিসোর্স | Learning Resources</h2>
+<ul>
+<li><a href="https://skillshop.withgoogle.com/" target="_blank" rel="noopener noreferrer">Google Skillshop</a> — ডিজিটাল মার্কেটিং ও গুগলের বিভিন্ন টুল শেখা।</li>
+<li><a href="https://www.facebook.com/business/learn" target="_blank" rel="noopener noreferrer">Meta Business Learn</a> — ফেসবুক ও ইনস্টাগ্রাম ব্যবসায়িক প্রশিক্ষণ।</li>
+<li><a href="https://www.shopify.com/blog" target="_blank" rel="noopener noreferrer">Shopify Blog</a> — ই-কমার্স সম্পর্কে শেখা।</li>
+<li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a> — বিভিন্ন ব্যবসায়িক টিউটোরিয়াল।</li>
+</ul>
+<div class="notice">কিছু প্ল্যাটফর্মে বিনামূল্যের পাশাপাশি পেইড কোর্স বা সেবাও থাকতে পারে। কোনো কোর্স কেনার আগে তার বিষয়বস্তু, মূল্য ও শর্ত যাচাই করুন।</div>
+<div class="english"><strong>English:</strong> These resources can help learners understand digital marketing, social media business tools, e-commerce, and practical business strategies. Some platforms offer both free and paid materials.</div>
 </section>
 
 <section class="section" id="practical">
-    <h2>১৭. বাস্তব ব্যবসা প্রস্তুতি প্রজেক্ট | Practical Business Project</h2>
-    <p>এবার একটি কাল্পনিক ছোট অনলাইন ব্যবসার পরিকল্পনা তৈরি করে অনুশীলন করুন। এখানে কোনো টাকা বিনিয়োগ করতে হবে না। প্রথমে শুধু কাগজে বা Excel-এ পরিকল্পনা তৈরি করুন।</p>
-
-    <div class="example">
-        <h3>নমুনা ব্যবসা: অনলাইনে নোটবুক বিক্রি</h3>
-        <p><strong>ব্যবসার ধরন:</strong> ছোট পরিসরে স্টেশনারি পণ্য বিক্রি।</p>
-        <p><strong>সম্ভাব্য ক্রেতা:</strong> শিক্ষার্থী, শিক্ষক ও অফিসে কাজ করেন এমন মানুষ।</p>
-        <p><strong>পণ্য:</strong> নোটবুক, কলম ও খাতা।</p>
-        <p><strong>বিক্রির মাধ্যম:</strong> একটি সামাজিক যোগাযোগমাধ্যমের পেজ ও নিজস্ব ওয়েবসাইট।</p>
-        <p><strong>প্রচার:</strong> পণ্যের ছবি, ব্যবহারিক তথ্য ও মূল্য প্রকাশ।</p>
-        <p><strong>গ্রাহকসেবা:</strong> অর্ডার নিশ্চিতকরণ, ডেলিভারি তথ্য ও অভিযোগের সমাধান।</p>
-    </div>
-
-    <h3>আপনার ব্যবসার পরিকল্পনা তৈরির ধাপ</h3>
-    <ol>
-        <li>একটি ব্যবসার নাম নির্বাচন করুন।</li>
-        <li>একটি পণ্য বা সেবা নির্বাচন করুন।</li>
-        <li>কমপক্ষে কয়েকজন সম্ভাব্য ক্রেতার মতামত সংগ্রহ করুন।</li>
-        <li>প্রতিযোগীদের মূল্য ও পণ্যের মান তুলনা করুন।</li>
-        <li>সম্ভাব্য খরচের তালিকা তৈরি করুন।</li>
-        <li>পণ্যের সম্ভাব্য বিক্রয়মূল্য নির্ধারণ করুন।</li>
-        <li>একটি নমুনা বিজ্ঞাপন বা পণ্যের বিবরণ লিখুন।</li>
-        <li>অর্ডার ও ডেলিভারি পরিচালনার পদ্ধতি লিখুন।</li>
-        <li>সম্ভাব্য ঝুঁকি এবং তার সমাধান লিখুন।</li>
-        <li>সবকিছু পর্যালোচনা করে পরিকল্পনা সংশোধন করুন।</li>
-    </ol>
-
-    <h3>প্রজেক্ট সম্পন্ন করার তালিকা</h3>
-    <ul class="checklist">
-        <li>ব্যবসার নাম ও উদ্দেশ্য লিখেছি।</li>
-        <li>পণ্য বা সেবা নির্বাচন করেছি।</li>
-        <li>সম্ভাব্য ক্রেতা নির্ধারণ করেছি।</li>
-        <li>বাজার ও প্রতিযোগী যাচাই করেছি।</li>
-        <li>খরচ ও বিক্রয়মূল্যের হিসাব করেছি।</li>
-        <li>একটি নমুনা বিজ্ঞাপন তৈরি করেছি।</li>
-        <li>অর্ডার ও গ্রাহকসেবা পরিকল্পনা করেছি।</li>
-        <li>সম্ভাব্য ঝুঁকি লিখেছি।</li>
-    </ul>
-
-    <div class="notice">
-        <strong>গুরুত্বপূর্ণ:</strong> এটি শেখার জন্য একটি কাল্পনিক অনুশীলন। বাজার যাচাই ও প্রয়োজনীয় প্রস্তুতি ছাড়া বাস্তবে বিনিয়োগ করবেন না।
-    </div>
-    <div class="english"><strong>English:</strong> Create a sample business plan, research customers and competitors, calculate costs, prepare a product description, and plan order management. This exercise does not require any financial investment.</div>
+<h2>১৭. বাস্তব ব্যবসা প্রস্তুতি প্রজেক্ট | Practical Business Project</h2>
+<p>এবার একটি কাল্পনিক ছোট অনলাইন ব্যবসার পরিকল্পনা তৈরি করে অনুশীলন করুন। এখানে কোনো টাকা বিনিয়োগ করতে হবে না। প্রথমে শুধু কাগজে বা Excel-এ পরিকল্পনা তৈরি করুন।</p>
+<div class="example">
+<h3>নমুনা ব্যবসা: অনলাইনে নোটবুক বিক্রি</h3>
+<p><strong>ব্যবসার ধরন:</strong> ছোট পরিসরে স্টেশনারি পণ্য বিক্রি।</p>
+<p><strong>সম্ভাব্য ক্রেতা:</strong> শিক্ষার্থী, শিক্ষক ও অফিসে কাজ করেন এমন মানুষ।</p>
+<p><strong>পণ্য:</strong> নোটবুক, কলম ও খাতা।</p>
+<p><strong>বিক্রির মাধ্যম:</strong> সামাজিক যোগাযোগমাধ্যমের পেজ ও নিজস্ব ওয়েবসাইট।</p>
+<p><strong>প্রচার:</strong> পণ্যের ছবি, ব্যবহারিক তথ্য ও মূল্য প্রকাশ।</p>
+<p><strong>গ্রাহকসেবা:</strong> অর্ডার নিশ্চিতকরণ, ডেলিভারি তথ্য ও অভিযোগের সমাধান।</p>
+</div>
+<h3>আপনার ব্যবসার পরিকল্পনা তৈরির ধাপ</h3>
+<ol>
+<li>একটি ব্যবসার নাম নির্বাচন করুন।</li>
+<li>একটি পণ্য বা সেবা নির্বাচন করুন।</li>
+<li>সম্ভাব্য ক্রেতাদের মতামত সংগ্রহ করুন।</li>
+<li>প্রতিযোগীদের মূল্য ও পণ্যের মান তুলনা করুন।</li>
+<li>সম্ভাব্য খরচের তালিকা তৈরি করুন।</li>
+<li>পণ্যের সম্ভাব্য বিক্রয়মূল্য নির্ধারণ করুন।</li>
+<li>একটি নমুনা বিজ্ঞাপন বা পণ্যের বিবরণ লিখুন।</li>
+<li>অর্ডার ও ডেলিভারি পরিচালনার পদ্ধতি লিখুন।</li>
+<li>সম্ভাব্য ঝুঁকি এবং তার সমাধান লিখুন।</li>
+<li>সবকিছু পর্যালোচনা করে পরিকল্পনা সংশোধন করুন।</li>
+</ol>
+<h3>প্রজেক্ট সম্পন্ন করার তালিকা</h3>
+<ul class="checklist">
+<li>ব্যবসার নাম ও উদ্দেশ্য লিখেছি।</li>
+<li>পণ্য বা সেবা নির্বাচন করেছি।</li>
+<li>সম্ভাব্য ক্রেতা নির্ধারণ করেছি।</li>
+<li>বাজার ও প্রতিযোগী যাচাই করেছি।</li>
+<li>খরচ ও বিক্রয়মূল্যের হিসাব করেছি।</li>
+<li>একটি নমুনা বিজ্ঞাপন তৈরি করেছি।</li>
+<li>অর্ডার ও গ্রাহকসেবা পরিকল্পনা করেছি।</li>
+<li>সম্ভাব্য ঝুঁকি লিখেছি।</li>
+</ul>
+<div class="notice"><strong>গুরুত্বপূর্ণ:</strong> এটি শেখার জন্য একটি কাল্পনিক অনুশীলন। বাজার যাচাই ও প্রয়োজনীয় প্রস্তুতি ছাড়া বাস্তবে বিনিয়োগ করবেন না।</div>
+<div class="english"><strong>English:</strong> Create a sample business plan, research customers and competitors, calculate costs, prepare a product description, and plan order management. This exercise does not require financial investment.</div>
 </section>
 
 <section class="section" id="website">
-    <h2>১৮. নিজস্ব ওয়েবসাইট দিয়ে অনলাইন ব্যবসা | Business Through Your Own Website</h2>
-    <p>নিজস্ব ওয়েবসাইট ব্যবসার পণ্য, সেবা, যোগাযোগের তথ্য এবং প্রয়োজনীয় নির্দেশনা এক জায়গায় উপস্থাপন করতে সাহায্য করে। এটি ব্যবসার পরিচিতি ও গ্রাহকের আস্থা তৈরিতে সহায়ক হতে পারে।</p>
-
-    <div class="grid">
-        <div class="topic">
-            <h3>ব্যবসার পরিচিতি</h3>
-            <p>ওয়েবসাইটে ব্যবসার উদ্দেশ্য, পরিচিতি ও যোগাযোগের তথ্য প্রকাশ করুন।</p>
-        </div>
-        <div class="topic">
-            <h3>পণ্য বা সেবা</h3>
-            <p>পণ্যের ছবি, বৈশিষ্ট্য, মূল্য ও বিস্তারিত বিবরণ লিখুন।</p>
-        </div>
-        <div class="topic">
-            <h3>শিক্ষামূলক কনটেন্ট</h3>
-            <p>ক্রেতাদের কাজে লাগে এমন নির্দেশনা, গাইড ও তথ্য প্রকাশ করুন।</p>
-        </div>
-        <div class="topic">
-            <h3>যোগাযোগ</h3>
-            <p>ইমেইল, যোগাযোগের পেজ ও প্রয়োজনীয় ব্যবসায়িক তথ্য দিন।</p>
-        </div>
-        <div class="topic">
-            <h3>গ্রাহকসেবা</h3>
-            <p>সাধারণ প্রশ্ন, ডেলিভারি, রিটার্ন ও সহায়তার তথ্য রাখুন।</p>
-        </div>
-        <div class="topic">
-            <h3>নিরাপত্তা ও নীতিমালা</h3>
-            <p>গোপনীয়তা, শর্তাবলি এবং গ্রাহকের তথ্য সুরক্ষার ব্যবস্থা রাখুন।</p>
-        </div>
-    </div>
-
-    <h3>একটি সাধারণ ব্যবসায়িক ওয়েবসাইটের পেজ</h3>
-    <ol>
-        <li>Home — ব্যবসার মূল পরিচিতি।</li>
-        <li>About — ব্যবসা সম্পর্কে তথ্য।</li>
-        <li>Products / Services — পণ্য ও সেবা।</li>
-        <li>Contact — যোগাযোগের তথ্য।</li>
-        <li>Privacy Policy — গোপনীয়তা নীতি।</li>
-        <li>Terms & Conditions — ব্যবহারের শর্তাবলি।</li>
-    </ol>
-
-    <div class="notice">
-        **মনে রাখবেন:** ওয়েবসাইট তৈরি করলেই বিক্রি নিশ্চিত হয় না। ভালো পণ্য, সঠিক তথ্য, গ্রাহকসেবা, প্রচার এবং বিশ্বাসযোগ্য ব্যবসায়িক পদ্ধতি প্রয়োজন।
-    </div>
-    <div class="english"><strong>English:</strong> A business website can introduce your business, display products or services, provide useful information, and support customer communication. A website alone does not guarantee sales.</div>
+<h2>১৮. নিজস্ব ওয়েবসাইট দিয়ে অনলাইন ব্যবসা | Business Through Your Own Website</h2>
+<p>নিজস্ব ওয়েবসাইট ব্যবসার পণ্য, সেবা, যোগাযোগের তথ্য এবং প্রয়োজনীয় নির্দেশনা এক জায়গায় উপস্থাপন করতে সাহায্য করে। এটি ব্যবসার পরিচিতি ও গ্রাহকের আস্থা তৈরিতে সহায়ক হতে পারে।</p>
+<div class="grid">
+<div class="topic"><h3>ব্যবসার পরিচিতি</h3><p>ব্যবসার উদ্দেশ্য, পরিচিতি ও যোগাযোগের তথ্য প্রকাশ করুন।</p></div>
+<div class="topic"><h3>পণ্য বা সেবা</h3><p>পণ্যের ছবি, বৈশিষ্ট্য, মূল্য ও বিস্তারিত বিবরণ লিখুন।</p></div>
+<div class="topic"><h3>শিক্ষামূলক কনটেন্ট</h3><p>ক্রেতাদের কাজে লাগে এমন নির্দেশনা, গাইড ও তথ্য প্রকাশ করুন।</p></div>
+<div class="topic"><h3>যোগাযোগ</h3><p>ইমেইল, যোগাযোগের পেজ ও প্রয়োজনীয় ব্যবসায়িক তথ্য দিন।</p></div>
+<div class="topic"><h3>গ্রাহকসেবা</h3><p>সাধারণ প্রশ্ন, ডেলিভারি, রিটার্ন ও সহায়তার তথ্য রাখুন।</p></div>
+<div class="topic"><h3>নিরাপত্তা ও নীতিমালা</h3><p>গোপনীয়তা, শর্তাবলি ও গ্রাহকের তথ্য সুরক্ষার ব্যবস্থা রাখুন।</p></div>
+</div>
+<h3>একটি সাধারণ ব্যবসায়িক ওয়েবসাইটের পেজ</h3>
+<ol>
+<li>Home — ব্যবসার মূল পরিচিতি।</li>
+<li>About — ব্যবসা সম্পর্কে তথ্য।</li>
+<li>Products / Services — পণ্য ও সেবা।</li>
+<li>Contact — যোগাযোগের তথ্য।</li>
+<li>Privacy Policy — গোপনীয়তা নীতি।</li>
+<li>Terms & Conditions — ব্যবহারের শর্তাবলি।</li>
+</ol>
+<p><a href="website-creation.html">ওয়েবসাইট তৈরি শেখার গাইড পড়ুন →</a></p>
+<div class="notice"><strong>মনে রাখবেন:</strong> ওয়েবসাইট তৈরি করলেই বিক্রি নিশ্চিত হয় না। ভালো পণ্য, সঠিক তথ্য, গ্রাহকসেবা, প্রচার এবং বিশ্বাসযোগ্য ব্যবসায়িক পদ্ধতি প্রয়োজন।</div>
+<div class="english"><strong>English:</strong> A business website can introduce your business, display products or services, provide useful information, and support customer communication. A website alone does not guarantee sales.</div>
 </section>
 
 <section class="section" id="records">
-    <h2>১৯. অর্ডার ও গ্রাহকের রেকর্ড রাখা | Order and Customer Records</h2>
-    <p>ব্যবসার প্রতিটি অর্ডারের তথ্য সুশৃঙ্খলভাবে সংরক্ষণ করলে অর্ডারের অবস্থা, বিক্রি ও খরচ বুঝতে সুবিধা হয়।</p>
-
-    <table>
-        <tr>
-            <th>অর্ডার নম্বর</th>
-            <th>পণ্য</th>
-            <th>পরিমাণ</th>
-            <th>অবস্থা</th>
-        </tr>
-        <tr>
-            <td>ORD-001</td>
-            <td>নোটবুক</td>
-            <td>২</td>
-            <td>প্রস্তুত</td>
-        </tr>
-        <tr>
-            <td>ORD-002</td>
-            <td>কলম</td>
-            <td>৫</td>
-            <td>পাঠানো হয়েছে</td>
-        </tr>
-    </table>
-
-    <p>আপনার Excel ফাইলে এই কলামগুলো রাখতে পারেন:</p>
-    <ul>
-        <li>Order ID — অর্ডারের নম্বর।</li>
-        <li>Date — অর্ডারের তারিখ।</li>
-        <li>Product — পণ্যের নাম।</li>
-        <li>Quantity — পরিমাণ।</li>
-        <li>Amount — মোট মূল্য।</li>
-        <li>Payment Status — পেমেন্টের অবস্থা।</li>
-        <li>Delivery Status — ডেলিভারির অবস্থা।</li>
-    </ul>
-
-    <div class="notice">
-        <strong>গ্রাহকের তথ্য সুরক্ষা:</strong> প্রয়োজনের অতিরিক্ত ব্যক্তিগত তথ্য সংগ্রহ করবেন না। গ্রাহকের ঠিকানা, ফোন নম্বর ও পেমেন্ট-সংক্রান্ত তথ্য অননুমোদিত ব্যক্তির সঙ্গে শেয়ার করবেন না।
-    </div>
-    <div class="english"><strong>English:</strong> Keep organized order records using an order ID, date, product, quantity, amount, payment status, and delivery status. Collect only necessary customer information and protect it carefully.</div>
+<h2>১৯. অর্ডার ও গ্রাহকের রেকর্ড রাখা | Order and Customer Records</h2>
+<p>ব্যবসার প্রতিটি অর্ডারের তথ্য সুশৃঙ্খলভাবে সংরক্ষণ করলে অর্ডারের অবস্থা, বিক্রি ও খরচ বুঝতে সুবিধা হয়।</p>
+<div class="table-wrap">
+<table>
+<tr><th>অর্ডার নম্বর</th><th>পণ্য</th><th>পরিমাণ</th><th>অবস্থা</th></tr>
+<tr><td>ORD-001</td><td>নোটবুক</td><td>২</td><td>প্রস্তুত</td></tr>
+<tr><td>ORD-002</td><td>কলম</td><td>৫</td><td>পাঠানো হয়েছে</td></tr>
+</table>
+</div>
+<p>আপনার Excel ফাইলে এই কলামগুলো রাখতে পারেন:</p>
+<ul>
+<li>Order ID — অর্ডারের নম্বর।</li>
+<li>Date — অর্ডারের তারিখ।</li>
+<li>Product — পণ্যের নাম।</li>
+<li>Quantity — পরিমাণ।</li>
+<li>Amount — মোট মূল্য।</li>
+<li>Payment Status — পেমেন্টের অবস্থা।</li>
+<li>Delivery Status — ডেলিভারির অবস্থা।</li>
+</ul>
+<div class="notice"><strong>গ্রাহকের তথ্য সুরক্ষা:</strong> প্রয়োজনের অতিরিক্ত ব্যক্তিগত তথ্য সংগ্রহ করবেন না। গ্রাহকের ঠিকানা, ফোন নম্বর ও পেমেন্ট-সংক্রান্ত তথ্য অননুমোদিত ব্যক্তির সঙ্গে শেয়ার করবেন না।</div>
+<div class="english"><strong>English:</strong> Keep organized order records using an order ID, date, product, quantity, amount, payment status, and delivery status. Collect only necessary customer information and protect it carefully.</div>
 </section>
 
 <section class="section" id="mission">
-    <h2>২০. আমাদের উদ্দেশ্য | Our Mission</h2>
-    <p>আমাদের লক্ষ্য হলো নতুন উদ্যোক্তাদের অনলাইন ব্যবসা সম্পর্কে সঠিক ধারণা দেওয়া, প্রয়োজনীয় দক্ষতা শেখানো এবং দায়িত্বশীলভাবে ব্যবসা শুরু করার জন্য প্রস্তুত করা। আমরা চাই, দর্শকরা শুধু তথ্য পড়বেন না—বাস্তব জীবনে কাজে লাগানোর মতো জ্ঞান অর্জন করবেন।</p>
-    <div class="english"><strong>English:</strong> Our mission is to help aspiring entrepreneurs understand online business, develop practical skills, and prepare to start and manage businesses responsibly.</div>
+<h2>২০. আমাদের উদ্দেশ্য | Our Mission</h2>
+<p>আমাদের লক্ষ্য হলো নতুন উদ্যোক্তাদের অনলাইন ব্যবসা সম্পর্কে সঠিক ধারণা দেওয়া, প্রয়োজনীয় দক্ষতা শেখানো এবং দায়িত্বশীলভাবে ব্যবসা শুরু করার জন্য প্রস্তুত করা। আমরা চাই, দর্শকরা শুধু তথ্য পড়বেন না—বাস্তব জীবনে কাজে লাগানোর মতো জ্ঞান অর্জন করবেন।</p>
+<div class="english"><strong>English:</strong> Our mission is to help aspiring entrepreneurs understand online business, develop practical skills, and prepare to start and manage businesses responsibly.</div>
 </section>
 
 <section class="section" id="disclaimer">
-    <h2>২১. গুরুত্বপূর্ণ সতর্কতা | Important Disclaimer</h2>
-    <p>অনলাইন ব্যবসায় লাভের নিশ্চয়তা নেই। ব্যবসা শুরু করার আগে নিজের সামর্থ্য, বাজারের চাহিদা, সম্ভাব্য ঝুঁকি এবং প্রয়োজনীয় আইনগত ও করসংক্রান্ত নিয়ম যাচাই করুন। কোনো সিদ্ধান্ত নেওয়ার আগে যথাযথ গবেষণা করুন।</p>
-    <div class="english"><strong>English:</strong> Online business does not guarantee profit. Before starting, assess your resources, market demand, and potential risks. Check applicable legal, tax, payment, and platform requirements, and conduct proper research before making business decisions.</div>
+<h2>২১. গুরুত্বপূর্ণ সতর্কতা | Important Disclaimer</h2>
+<p>অনলাইন ব্যবসায় লাভের নিশ্চয়তা নেই। ব্যবসা শুরু করার আগে নিজের সামর্থ্য, বাজারের চাহিদা, সম্ভাব্য ঝুঁকি এবং প্রয়োজনীয় আইনগত ও করসংক্রান্ত নিয়ম যাচাই করুন। কোনো সিদ্ধান্ত নেওয়ার আগে যথাযথ গবেষণা করুন।</p>
+<p>কোনো ব্যক্তি বা প্রতিষ্ঠান যদি নিশ্চিত লাভ, অল্প সময়ে বিপুল আয় অথবা বিনা ঝুঁকিতে ব্যবসা সফল হওয়ার প্রতিশ্রুতি দেয়, তাহলে সতর্ক থাকুন।</p>
+<div class="english"><strong>English:</strong> Online business does not guarantee profit. Before starting, assess your resources, market demand, and potential risks. Check applicable legal, tax, payment, and platform requirements, and conduct proper research before making business decisions.</div>
 </section>
 
 <section class="section">
-    <h2>লেখক পরিচিতি | About the Author</h2>
-    <div class="author">
-        <div class="author-mark">RA</div>
-        <div>
-            <h3>Md Rifat Ahmed</h3>
-            <p>Personal & Online Business</p>
-            <p>অনলাইন ব্যবসা, প্রযুক্তি, ফ্রিল্যান্সিং ও ডিজিটাল দক্ষতা বিষয়ে শিক্ষামূলক তথ্য শেয়ার করার উদ্যোগ।</p>
-            <p>Email: <a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
-        </div>
-    </div>
+<h2>লেখক পরিচিতি | About the Author</h2>
+<div class="author">
+<div class="author-mark">RA</div>
+<div>
+<h3>Md Rifat Ahmed</h3>
+<p><strong>Personal & Online Business</strong></p>
+<p>অনলাইন ব্যবসা, প্রযুক্তি, ফ্রিল্যান্সিং ও ডিজিটাল দক্ষতা বিষয়ে শিক্ষামূলক তথ্য শেয়ার করার উদ্যোগ।</p>
+<p>Email: <a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
+</div>
+</div>
 </section>
 
 <section class="cta">
-    <h2>শিখুন, জানুন, নিজের দক্ষতা বাড়ান</h2>
-    <p>সঠিক জ্ঞান ও পরিকল্পনার মাধ্যমে আপনার ব্যবসায়িক যাত্রা শুরু করুন।</p>
-    <p>Learn, explore, and improve your skills. Start your business journey with knowledge and careful planning.</p>
-    <a href="services.html">আরও শিখুন | Explore More</a>
+<h2>শিখুন, জানুন, নিজের দক্ষতা বাড়ান</h2>
+<p>সঠিক জ্ঞান, পরিকল্পনা ও দায়িত্বশীলতার মাধ্যমে আপনার ব্যবসায়িক যাত্রার প্রস্তুতি নিন।</p>
+<p>Learn, explore, and improve your skills. Start your business journey with knowledge and careful planning.</p>
+<a href="services.html">আরও শিখুন | Explore More</a>
 </section>
 
 </main>
 
 <footer>
-    <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="services.html">Services</a>
-        <a href="online-income.html">Online Income</a>
-        <a href="freelancing.html">Freelancing</a>
-        <a href="digital-marketing.html">Digital Marketing</a>
-        <a href="technology.html">Technology</a>
-        <a href="education.html">Education</a>
-        <a href="website-creation.html">Website Creation</a>
-        <a href="photo-editing.html">Photo Editing</a>
-        <a href="contact.html">Contact</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms & Conditions</a>
-    </div>
-    <p>Email: rifatahmedbogra@gmail.com</p>
-    <p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
-    <p>Learn, Explore, Improve Your Skills, and Grow.</p>
-    <a class="back-top" href="#top">উপরে যান ↑ Back to Top</a>
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="services.html">Services</a>
+<a href="online-income.html">Online Income</a>
+<a href="freelancing.html">Freelancing</a>
+<a href="digital-marketing.html">Digital Marketing</a>
+<a href="technology.html">Technology</a>
+<a href="education.html">Education</a>
+<a href="website-creation.html">Website Creation</a>
+<a href="photo-editing.html">Photo Editing</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms-and-conditions.html">Terms & Conditions</a>
+</div>
+<p>Email: rifatahmedbogra@gmail.com</p>
+<p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
+<p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+<a class="back-top" href="#top">উপরে যান ↑ Back to Top</a>
 </footer>
 
 </body>
