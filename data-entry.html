@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Data Entry Masterclass | সম্পূর্ণ বাংলা শেখার গাইড - Md Rifat Ahmed</title>
+
+<meta name="description" content="Data Entry শেখার সম্পূর্ণ বাংলা কোর্স। Typing, Microsoft Excel, Google Sheets, Data Cleaning, PDF to Excel, Portfolio এবং Freelancing-এর প্রস্তুতি নিন।">
+
+<meta name="keywords" content="Data Entry Course Bangla, Data Entry Tutorial, Excel Data Entry, Freelancing, Google Sheets">
+
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#071d35">
+
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/data-entry.html">
+
+<style>
+:root{
+--navy:#071d35;
+--navy2:#102d4b;
+--blue:#1769aa;
+--cyan:#2196c8;
+--gold:#f0c040;
+--ink:#203247;
+--muted:#687b8f;
+--bg:#f3f7fc;
+--white:#ffffff;
+--line:#dce6f0;
+--green:#16875b;
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+font-family:Arial,"Noto Sans Bengali",sans-serif;
+background:var(--bg);
+color:var(--ink);
+line-height:1.8;
+}
+
+a{text-decoration:none;color:var(--blue)}
+a:hover{text-decoration:underline}
+
+.topbar{
+background:var(--navy);
+color:#fff;
+padding:13px 20px;
+}
+
+.nav{
+max-width:1180px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.logo{
+font-size:20px;
+font-weight:800;
+color:#fff;
+}
+
+.navlinks{
+display:flex;
+flex-wrap:wrap;
+gap:17px;
+}
+
+.navlinks a{
+color:#e2edf7;
+font-size:14px;
+}
+
+.hero{
+background:
+radial-gradient(circle at 85% 20%,rgba(33,150,200,.25),transparent 30%),
+linear-gradient(125deg,#06172b,#102f50 65%,#1769aa);
+color:#fff;
+padding:65px 20px;
+overflow:hidden;
+}
+
+.hero-inner{
+max-width:1180px;
+margin:auto;
+display:grid;
+grid-template-columns:1.5fr .8fr;
+align-items:center;
+gap:35px;
+}
+
+.eyebrow{
+color:var(--gold);
+font-weight:bold;
+letter-spacing:1.5px;
+font-size:13px;
+}
+
+.hero h1{
+font-size:clamp(32px,5vw,49px);
+line-height:1.25;
+margin:15px 0;
+}
+
+.hero p{
+color:#dceaf6;
+font-size:17px;
+max-width:730px;
+}
+
+.hero-box{
+background:rgba(255,255,255,.09);
+border:1px solid rgba(255,255,255,.18);
+border-radius:20px;
+padding:25px;
+backdrop-filter:blur(8px);
+}
+
+.hero-box h3{
+color:var(--gold);
+margin-top:0;
+}
+
+.hero-box p{
+font-size:14px;
+margin:7px 0;
+}
+
+.btn{
+display:inline-block;
+padding:12px 21px;
+border-radius:9px;
+background:var(--gold);
+color:#182b3e;
+font-weight:bold;
+margin:10px 8px 0 0;
+}
+
+.btn-outline{
+background:transparent;
+border:1px solid #b8d3eb;
+color:#fff;
+}
+
+.container{
+max-width:1180px;
+margin:35px auto;
+padding:0 18px;
+}
+
+.breadcrumb{
+font-size:14px;
+color:var(--muted);
+margin-bottom:20px;
+}
+
+.breadcrumb a{font-weight:bold}
+
+.overview{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:15px;
+margin-bottom:25px;
+}
+
+.stat{
+background:#fff;
+border:1px solid var(--line);
+border-radius:13px;
+padding:19px;
+box-shadow:0 4px 15px rgba(18,54,84,.04);
+}
+
+.stat strong{
+display:block;
+color:var(--blue);
+font-size:22px;
+}
+
+.stat span{
+color:var(--muted);
+font-size:13px;
+}
+
+.panel{
+background:#fff;
+border:1px solid var(--line);
+border-radius:16px;
+padding:27px;
+margin-bottom:23px;
+box-shadow:0 5px 20px rgba(18,54,84,.045);
+}
+
+.section-heading{
+margin-bottom:18px;
+}
+
+.section-heading small{
+color:var(--blue);
+font-weight:bold;
+letter-spacing:1px;
+}
+
+.section-heading h2{
+font-size:26px;
+color:var(--navy);
+margin:5px 0;
+}
+
+.section-heading p{
+color:var(--muted);
+margin:0;
+}
+
+.tag{
+display:inline-block;
+background:#fff5d9;
+color:#765600;
+border-radius:30px;
+padding:4px 12px;
+font-size:12px;
+font-weight:bold;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:17px;
+}
+
+.skill{
+background:#f3f8fd;
+border:1px solid #e1edf7;
+border-radius:13px;
+padding:20px;
+}
+
+.skill-icon{
+width:43px;
+height:43px;
+display:grid;
+place-items:center;
+background:#e1effb;
+border-radius:12px;
+font-size:21px;
+}
+
+.skill h3{
+color:var(--navy);
+margin:10px 0 5px;
+}
+
+.skill p{
+color:var(--muted);
+font-size:14px;
+margin:0;
+}
+
+.lesson{
+border:1px solid var(--line);
+border-radius:13px;
+padding:20px;
+margin:14px 0;
+background:#fff;
+}
+
+.lesson-header{
+display:flex;
+gap:13px;
+align-items:center;
+}
+
+.lesson-no{
+width:40px;
+height:40px;
+flex-shrink:0;
+display:grid;
+place-items:center;
+background:var(--navy);
+color:#fff;
+border-radius:11px;
+font-weight:bold;
+}
+
+.lesson h3{
+color:var(--navy);
+margin:0;
+}
+
+.lesson p{margin:10px 0}
+
+.highlight{
+background:#edf5fc;
+border-left:4px solid var(--blue);
+padding:16px 18px;
+border-radius:8px;
+margin:15px 0;
+}
+
+.warning{
+background:#fff8e7;
+border:1px solid #f0dfad;
+padding:19px;
+border-radius:12px;
+margin:18px 0;
+}
+
+.success{
+background:#eaf7f0;
+border:1px solid #c8e8d4;
+padding:18px;
+border-radius:12px;
+}
+
+.table-wrap{
+overflow-x:auto;
+margin:18px 0;
+}
+
+table{
+border-collapse:collapse;
+width:100%;
+min-width:570px;
+}
+
+th,td{
+border:1px solid var(--line);
+padding:12px;
+text-align:left;
+}
+
+th{
+background:#102f50;
+color:#fff;
+}
+
+tr:nth-child(even){background:#f5f9fd}
+
+code{
+background:#eaf1f8;
+padding:4px 8px;
+border-radius:5px;
+color:#123b60;
+}
+
+.checklist{
+list-style:none;
+padding:0;
+}
+
+.checklist li{
+padding:9px 10px;
+border-bottom:1px solid #edf1f5;
+}
+
+.checklist li::before{
+content:"✓";
+color:var(--green);
+font-weight:bold;
+margin-right:10px;
+}
+
+.roadmap{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:15px;
+}
+
+.day{
+background:#f0f6fc;
+border-radius:12px;
+padding:18px;
+border-top:4px solid var(--blue);
+}
+
+.day strong{color:var(--navy)}
+
+.faq details{
+border-bottom:1px solid var(--line);
+padding:15px 0;
+}
+
+.faq summary{
+cursor:pointer;
+font-weight:bold;
+color:var(--navy);
+}
+
+.faq details p{
+color:var(--muted);
+}
+
+.cta{
+background:linear-gradient(120deg,#071d35,#1769aa);
+color:#fff;
+padding:30px;
+border-radius:16px;
+text-align:center;
+margin-bottom:25px;
+}
+
+.cta h2{color:#fff}
+.cta p{color:#dceaf6}
+
+footer{
+background:#06172b;
+color:#dce8f4;
+padding:38px 18px;
+text-align:center;
+margin-top:45px;
+}
+
+footer a{
+color:#f5d66d;
+margin:5px 8px;
+display:inline-block;
+}
+
+footer p{margin:9px 0}
+
+@media(max-width:750px){
+.hero-inner{grid-template-columns:1fr}
+.hero{padding:45px 18px}
+.hero-box{max-width:500px}
+}
+
+@media(max-width:600px){
+.navlinks{gap:10px}
+.navlinks a{font-size:12px}
+.panel{padding:19px}
+.hero p{font-size:15px}
+.section-heading h2{font-size:23px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<nav class="nav">
+<a class="logo" href="index.html">Md Rifat Ahmed</a>
+
+<div class="navlinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="online-income.html">Online Income</a>
+<a href="freelancing.html">Freelancing</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+
+<div>
+<div class="eyebrow">PROFESSIONAL LEARNING SERIES</div>
+
+<h1>Data Entry Masterclass</h1>
+
+<p>
+একদম শুরু থেকে Data Entry শেখার জন্য একটি সাজানো বাংলা গাইড।
+Typing, Excel, Google Sheets, Data Organization এবং বাস্তব অনুশীলনের মাধ্যমে নিজের দক্ষতা তৈরি করুন।
+</p>
+
+<a class="btn" href="#course">কোর্স শুরু করুন →</a>
+<a class="btn btn-outline" href="freelancing.html">মূল গাইডে ফিরুন</a>
+</div>
+
+<div class="hero-box">
+<h3>YOUR LEARNING JOURNEY</h3>
+<p>✓ Data Entry Fundamentals</p>
+<p>✓ Microsoft Excel Basics</p>
+<p>✓ Data Cleaning & Formatting</p>
+<p>✓ Practical Assignments</p>
+<p>✓ Portfolio Preparation</p>
+<p>✓ Freelancing Readiness</p>
+</div>
+
+</div>
+</section>
+
+<main class="container">
+
+<div class="breadcrumb">
+<a href="index.html">Home</a> /
+<a href="freelancing.html">Freelancing</a> /
+Data Entry
+</div>
+
+<div class="overview">
+<div class="stat">
+<strong>Beginner</strong>
+<span>শেখার উপযোগী স্তর</span>
+</div>
+
+<div class="stat">
+<strong>06 Lessons</strong>
+<span>মূল শেখার অধ্যায়</span>
+</div>
+
+<div class="stat">
+<strong>Practice</strong>
+<span>বাস্তব অনুশীলন</span>
+</div>
+
+<div class="stat">
+<strong>Portfolio</strong>
+<span>কাজের নমুনা তৈরি</span>
+</div>
+</div>
+
+<section class="panel">
+<div class="section-heading">
+<small>COURSE INTRODUCTION</small>
+<h2>Data Entry কী?</h2>
+<p>ডেটা এন্ট্রির ভিত্তি বুঝে শেখা শুরু করুন।</p>
+</div>
+
+<p>
+Data Entry হলো বিভিন্ন উৎস থেকে তথ্য সংগ্রহ করে কম্পিউটার বা ডিজিটাল সিস্টেমে সঠিকভাবে প্রবেশ করানো, সাজানো এবং যাচাই করার প্রক্রিয়া।
+</p>
+
+<p>
+উদাহরণ হিসেবে কাগজের তথ্য Excel-এ লেখা, PDF থেকে Spreadsheet তৈরি, পণ্যের তালিকা সাজানো, Contact List তৈরি এবং বিভিন্ন তথ্য যাচাই করা Data Entry কাজের অন্তর্ভুক্ত।
+</p>
+
+<div class="highlight">
+<strong>Learning Goal:</strong>
+নিজে নির্ভুলভাবে তথ্য সাজানো, Spreadsheet তৈরি এবং কাজের মান যাচাই করতে শেখা।
+</div>
+</section>
+
+<section class="panel" id="course">
+<div class="section-heading">
+<small>CORE SKILLS</small>
+<h2>Data Entry-এর জন্য প্রয়োজনীয় দক্ষতা</h2>
+<p>একজন শিক্ষানবিশ হিসেবে যেসব দক্ষতা তৈরি করা প্রয়োজন।</p>
+</div>
+
+<div class="grid">
+
+<div class="skill">
+<div class="skill-icon">⌨️</div>
+<h3>Typing Skill</h3>
+<p>বাংলা ও ইংরেজি টাইপিংয়ের নির্ভুলতা ও গতি উন্নত করুন।</p>
+</div>
+
+<div class="skill">
+<div class="skill-icon">📊</div>
+<h3>Microsoft Excel</h3>
+<p>Row, Column, Cell, Table এবং সাধারণ Formula শিখুন।</p>
+</div>
+
+<div class="skill">
+<div class="skill-icon">📑</div>
+<h3>Google Sheets</h3>
+<p>অনলাইন Spreadsheet তৈরি, সাজানো ও শেয়ার করা শিখুন।</p>
+</div>
+
+<div class="skill">
+<div class="skill-icon">🔍</div>
+<h3>Data Accuracy</h3>
+<p>নাম, সংখ্যা, তারিখ ও অন্যান্য তথ্য নির্ভুলভাবে যাচাই করুন।</p>
+</div>
+
+<div class="skill">
+<div class="skill-icon">📁</div>
+<h3>File Management</h3>
+<p>ফাইল ও ফোল্ডার সঠিক নামে সংরক্ষণ ও গুছিয়ে রাখুন।</p>
+</div>
+
+<div class="skill">
+<div class="skill-icon">⏱️</div>
+<h3>Time Management</h3>
+<p>কাজের সময় নির্ধারণ ও সময়মতো কাজ শেষ করার অভ্যাস করুন।</p>
+</div>
+
+</div>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>LESSON 01</small>
+<h2>Data Entry-এর জনপ্রিয় কাজ</h2>
+<p>বিভিন্ন ধরনের কাজ সম্পর্কে প্রাথমিক ধারণা নিন।</p>
+</div>
+
+<div class="lesson">
+<div class="lesson-header">
+<div class="lesson-no">01</div>
+<h3>Copy Typing</h3>
+</div>
+<p>কাগজ, ছবি বা PDF দেখে তথ্য কম্পিউটারে টাইপ করা।</p>
+</div>
+
+<div class="lesson">
+<div class="lesson-header">
+<div class="lesson-no">02</div>
+<h3>PDF to Excel</h3>
+</div>
+<p>PDF ফাইল থেকে প্রয়োজনীয় তথ্য Spreadsheet-এ সাজানো।</p>
+</div>
+
+<div class="lesson">
+<div class="lesson-header">
+<div class="lesson-no">03</div>
+<h3>Product Listing</h3>
+</div>
+<p>পণ্যের নাম, কোড, মূল্য, পরিমাণ ও বিবরণ সাজানো।</p>
+</div>
+
+<div class="lesson">
+<div class="lesson-header">
+<div class="lesson-no">04</div>
+<h3>Contact List</h3>
+</div>
+<p>নাম, ফোন নম্বর ও ইমেইলের তালিকা তৈরি করা।</p>
+</div>
+
+<div class="lesson">
+<div class="lesson-header">
+<div class="lesson-no">05</div>
+<h3>Data Cleaning</h3>
+</div>
+<p>ভুল, Duplicate এবং অপ্রয়োজনীয় তথ্য সংশোধন করা।</p>
+</div>
+
+<div class="lesson">
+<div class="lesson-header">
+<div class="lesson-no">06</div>
+<h3>Web Research</h3>
+</div>
+<p>নির্দিষ্ট নির্দেশনা অনুযায়ী তথ্য সংগ্রহ ও যাচাই করা।</p>
+</div>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>LESSON 02</small>
+<h2>Microsoft Excel-এ Data Entry অনুশীলন</h2>
+<p>নিজের কম্পিউটারে নিচের নমুনা অনুযায়ী একটি Spreadsheet তৈরি করুন।</p>
+</div>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Product Name</th>
+<th>Quantity</th>
+<th>Unit Price</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Notebook</td><td>5</td><td>50</td><td>250</td></tr>
+<tr><td>Pen</td><td>10</td><td>10</td><td>100</td></tr>
+<tr><td>Pencil</td><td>8</td><td>5</td><td>40</td></tr>
+<tr><td>File</td><td>3</td><td>30</td><td>90</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>প্রয়োজনীয় Formula</h3>
+
+<p>প্রতিটি পণ্যের মোট মূল্য বের করতে D2 Cell-এ লিখুন:</p>
+
+<p><code>=B2*C2</code></p>
+
+<p>সব পণ্যের মোট মূল্য বের করতে ব্যবহার করুন:</p>
+
+<p><code>=SUM(D2:D5)</code></p>
+
+<p>গড় মূল্য বের করতে:</p>
+
+<p><code>=AVERAGE(D2:D5)</code></p>
+
+<div class="success">
+<strong>Practice Task:</strong>
+নিজে আরও ১০টি পণ্যের নাম, পরিমাণ ও দাম দিয়ে একটি Product List তৈরি করুন। Formula ব্যবহার করে মোট মূল্য বের করুন।
+</div>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>LESSON 03</small>
+<h2>Data Entry-এর প্রয়োজনীয় Software</h2>
+</div>
+
+<div class="grid">
+<div class="skill">
+<h3>Microsoft Excel</h3>
+<p>Spreadsheet, হিসাব ও Data Organization।</p>
+</div>
+<div class="skill">
+<h3>Microsoft Word</h3>
+<p>Document তৈরি ও সম্পাদনা।</p>
+</div>
+<div class="skill">
+<h3>Google Sheets</h3>
+<p>অনলাইন Spreadsheet ও তথ্য ব্যবস্থাপনা।</p>
+</div>
+<div class="skill">
+<h3>Google Docs</h3>
+<p>অনলাইন Document তৈরি ও সম্পাদনা।</p>
+</div>
+<div class="skill">
+<h3>PDF Reader</h3>
+<p>PDF ফাইল দেখা এবং তথ্য যাচাই।</p>
+</div>
+</div>
+
+<p class="muted">
+শুরুতে সব সফটওয়্যার শেখার প্রয়োজন নেই। Excel, Word এবং Google Sheets দিয়ে অনুশীলন শুরু করতে পারেন।
+</p>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>LESSON 04</small>
+<h2>নিজের Data Entry Portfolio তৈরি করুন</h2>
+<p>আপনার দক্ষতা দেখানোর জন্য কিছু অনুশীলনী কাজ তৈরি করুন।</p>
+</div>
+
+<ul class="checklist">
+<li>একটি Product List তৈরি করুন।</li>
+<li>একটি Contact List তৈরি করুন।</li>
+<li>একটি Attendance Sheet তৈরি করুন।</li>
+<li>একটি Expense Tracker তৈরি করুন।</li>
+<li>একটি PDF-to-Spreadsheet Demo তৈরি করুন।</li>
+<li>সব কাজ পরিষ্কার নামে সংরক্ষণ করুন।</li>
+</ul>
+
+<div class="warning">
+<strong>সততা বজায় রাখুন:</strong>
+ক্লায়েন্টের কাজ না করে থাকলে নিজের অনুশীলনী কাজকে Sample Project বা Practice Project হিসেবে উল্লেখ করবেন। অন্যের কাজ নিজের বলে দেখাবেন না।
+</div>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>LEARNING ROADMAP</small>
+<h2>৭ দিনের Data Entry Practice Plan</h2>
+<p>প্রতিদিন অল্প অল্প করে অনুশীলন করুন।</p>
+</div>
+
+<div class="roadmap">
+<div class="day">
+<strong>Day 01</strong>
+<p>Typing ও Keyboard Practice।</p>
+</div>
+<div class="day">
+<strong>Day 02</strong>
+<p>Excel Row, Column ও Cell।</p>
+</div>
+<div class="day">
+<strong>Day 03</strong>
+<p>Table ও Formatting।</p>
+</div>
+<div class="day">
+<strong>Day 04</strong>
+<p>Copy, Paste, Sort ও Filter।</p>
+</div>
+<div class="day">
+<strong>Day 05</strong>
+<p>Product List তৈরি।</p>
+</div>
+<div class="day">
+<strong>Day 06</strong>
+<p>Contact List ও Attendance Sheet।</p>
+</div>
+<div class="day">
+<strong>Day 07</strong>
+<p>নিজের কাজ যাচাই ও Portfolio সাজানো।</p>
+</div>
+</div>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>QUALITY CHECK</small>
+<h2>কাজ জমা দেওয়ার আগে যাচাই করুন</h2>
+</div>
+
+<ul class="checklist">
+<li>সব নাম ও সংখ্যা মূল উৎসের সঙ্গে মিলেছে কি না।</li>
+<li>বানান ও তারিখ সঠিক আছে কি না।</li>
+<li>Duplicate তথ্য আছে কি না।</li>
+<li>ফাইলের নাম ও Format ঠিক আছে কি না।</li>
+<li>সব Spreadsheet Formula সঠিকভাবে কাজ করছে কি না।</li>
+<li>ক্লায়েন্টের নির্দেশনা সম্পূর্ণ অনুসরণ হয়েছে কি না।</li>
+</ul>
+</section>
+
+<section class="panel faq">
+<div class="section-heading">
+<small>FREQUENTLY ASKED QUESTIONS</small>
+<h2>সাধারণ প্রশ্ন ও উত্তর</h2>
+</div>
+
+<details>
+<summary>Data Entry শিখতে কি অভিজ্ঞতা প্রয়োজন?</summary>
+<p>না। নতুনরাও Typing, Excel এবং নিয়মিত অনুশীলনের মাধ্যমে শুরু করতে পারেন।</p>
+</details>
+
+<details>
+<summary>Data Entry শেখার জন্য কি Excel জানা জরুরি?</summary>
+<p>সব ধরনের Data Entry কাজের জন্য Excel বাধ্যতামূলক নয়। তবে Excel ও Google Sheets জানা থাকলে অনেক কাজ বুঝতে সুবিধা হয়।</p>
+</details>
+
+<details>
+<summary>শুধু মোবাইল দিয়ে Data Entry শেখা যাবে?</summary>
+<p>মোবাইলে কিছু অনুশীলন সম্ভব। তবে অধিকাংশ Spreadsheet ও Document-এর কাজ ভালোভাবে শেখার জন্য কম্পিউটার ব্যবহার করা সুবিধাজনক।</p>
+</details>
+
+<details>
+<summary>Data Entry শিখলেই কি কাজ পাওয়া যাবে?</summary>
+<p>না। কাজ পাওয়ার সুযোগ দক্ষতা, কাজের মান, অভিজ্ঞতা, যোগাযোগ এবং বাজারের চাহিদার ওপর নির্ভর করে।</p>
+</details>
+
+</section>
+
+<section class="cta">
+<h2>আপনার পরবর্তী শেখার ধাপ</h2>
+<p>Data Entry-এর পাশাপাশি Microsoft Excel ভালোভাবে শিখুন।</p>
+<a class="btn" href="microsoft-excel.html">Microsoft Excel শিখুন →</a>
+<a class="btn btn-outline" href="freelancing.html">Freelancing মূল পেজ</a>
+</section>
+
+<section class="panel">
+<div class="section-heading">
+<small>ABOUT THE AUTHOR</small>
+<h2>লেখক ও যোগাযোগ</h2>
+</div>
+
+<p><strong>Md Rifat Ahmed</strong></p>
+
+<p>
+ইমেইল:
+<a href="mailto:rifatahmedbogra@gmail.com">
+rifatahmedbogra@gmail.com
+</a>
+</p>
+
+</section>
+
+<section class="warning">
+<strong>শিক্ষামূলক ঘোষণা:</strong>
+এই গাইডটি শেখার উদ্দেশ্যে তৈরি। কোনো চাকরি, ক্লায়েন্ট, নির্দিষ্ট আয় বা কাজ পাওয়ার নিশ্চয়তা দেওয়া হয় না। নিজের দক্ষতা ও কাজের মান উন্নত করাই প্রথম লক্ষ্য।
+</section>
+
+</main>
+
+<footer>
+<strong>Md Rifat Ahmed – Personal & Online Business</strong>
+
+<p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+
+<p>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="online-income.html">Online Income</a>
+<a href="freelancing.html">Freelancing</a>
+<a href="contact.html">Contact</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms-and-conditions.html">Terms</a>
+</p>
+
+<small>© 2026 Md Rifat Ahmed. All rights reserved.</small>
+</footer>
+
+</body>
+</html>
