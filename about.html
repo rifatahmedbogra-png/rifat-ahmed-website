@@ -6,17 +6,23 @@
 
 <title>আমার সম্পর্কে | About Me - Md Rifat Ahmed</title>
 
-<meta name="description" content="Md Rifat Ahmed সম্পর্কে জানুন। প্রযুক্তি, অনলাইন ব্যবসা, ফ্রিল্যান্সিং, ডিজিটাল মার্কেটিং, শিক্ষা ও ডিজিটাল টুলস নিয়ে আমার উদ্যোগ ও লক্ষ্য।">
-<meta name="keywords" content="Md Rifat Ahmed, About Me, Online Business, Freelancing, Digital Marketing, Technology, Education, Website Creation, Rifat Tools">
+<meta name="description" content="Md Rifat Ahmed সম্পর্কে জানুন। প্রযুক্তি, অনলাইন ব্যবসা, ফ্রিল্যান্সিং, ডিজিটাল মার্কেটিং, শিক্ষা, অফিস অ্যাপ্লিকেশন ও ডিজিটাল টুলস নিয়ে আমার উদ্যোগ ও লক্ষ্য।">
+<meta name="keywords" content="Md Rifat Ahmed, About Me, Online Business, Freelancing, Digital Marketing, Technology, Education, Office Skills, Website Creation, Rifat Tools">
 <meta name="author" content="Md Rifat Ahmed">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#071d35">
 
 <link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/about.html">
 
+<meta property="og:type" content="website">
+<meta property="og:title" content="আমার সম্পর্কে | About Me - Md Rifat Ahmed">
+<meta property="og:description" content="আমার পরিচিতি, লক্ষ্য, ডিজিটাল উদ্যোগ, শিক্ষামূলক বিষয় এবং অনলাইন রিসোর্স সম্পর্কে জানুন।">
+<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/about.html">
+
 <style>
 :root{
     --navy:#071d35;
+    --navy-light:#123e66;
     --blue:#1769aa;
     --light-blue:#2196c8;
     --gold:#f0c040;
@@ -26,6 +32,7 @@
     --white:#ffffff;
     --border:#e1eaf2;
     --shadow:0 8px 28px rgba(7,29,53,.08);
+    --radius:15px;
 }
 
 *{
@@ -36,6 +43,7 @@
 
 html{
     scroll-behavior:smooth;
+    scroll-padding-top:80px;
 }
 
 body{
@@ -88,24 +96,24 @@ a{
 .cover-overlay{
     position:absolute;
     inset:0;
-    background:linear-gradient(90deg,rgba(7,29,53,.75),rgba(7,29,53,.12));
+    background:linear-gradient(90deg,rgba(7,29,53,.78),rgba(7,29,53,.18));
     z-index:1;
 }
 
 header{
-    background:linear-gradient(135deg,var(--navy),#123e66,var(--blue));
+    background:linear-gradient(135deg,var(--navy),var(--navy-light),var(--blue));
     color:var(--white);
     text-align:center;
     padding:55px 20px 48px;
 }
 
 .header-content{
-    max-width:900px;
+    max-width:950px;
     margin:auto;
 }
 
 header h1{
-    font-size:clamp(28px,5vw,43px);
+    font-size:clamp(28px,5vw,44px);
     letter-spacing:1px;
     margin-bottom:5px;
 }
@@ -157,15 +165,15 @@ nav a.current{
 }
 
 .container{
-    width:min(1120px,calc(100% - 36px));
+    width:min(1140px,calc(100% - 36px));
     margin:35px auto;
 }
 
 .intro-banner{
     background:linear-gradient(135deg,#fff,#eaf4fc);
     border:1px solid var(--border);
-    border-radius:16px;
-    padding:30px;
+    border-radius:18px;
+    padding:38px 30px;
     margin-bottom:25px;
     box-shadow:var(--shadow);
     text-align:center;
@@ -173,35 +181,45 @@ nav a.current{
 
 .intro-banner .welcome{
     color:var(--blue);
-    font-size:15px;
+    font-size:14px;
     font-weight:bold;
-    letter-spacing:.5px;
+    letter-spacing:1px;
     margin-bottom:8px;
 }
 
 .intro-banner h2{
     color:var(--navy);
-    font-size:27px;
+    font-size:29px;
     margin-bottom:12px;
 }
 
 .intro-banner p{
-    max-width:800px;
+    max-width:850px;
     margin:0 auto;
     color:var(--muted);
 }
 
+.intro-tagline{
+    display:inline-block;
+    margin-top:18px !important;
+    padding:8px 18px;
+    border-radius:30px;
+    background:#fff5d6;
+    color:#79590b !important;
+    font-weight:bold;
+}
+
 .section{
     background:var(--white);
-    padding:32px;
+    padding:34px;
     margin-bottom:25px;
     border:1px solid var(--border);
-    border-radius:14px;
+    border-radius:var(--radius);
     box-shadow:var(--shadow);
 }
 
 .section-heading{
-    margin-bottom:22px;
+    margin-bottom:23px;
     padding-bottom:13px;
     border-bottom:2px solid #e8eff6;
     position:relative;
@@ -210,7 +228,7 @@ nav a.current{
 .section-heading:after{
     content:"";
     display:block;
-    width:65px;
+    width:70px;
     height:3px;
     background:var(--gold);
     position:absolute;
@@ -244,6 +262,20 @@ nav a.current{
     margin-top:12px;
 }
 
+.profile-highlight{
+    background:#f5f9fd;
+    border:1px solid var(--border);
+    border-left:5px solid var(--blue);
+    border-radius:11px;
+    padding:22px;
+    margin-top:20px;
+}
+
+.profile-highlight p{
+    margin:0;
+    text-align:left;
+}
+
 .topic-grid{
     display:grid;
     grid-template-columns:repeat(2,minmax(0,1fr));
@@ -254,9 +286,12 @@ nav a.current{
 .topic-card{
     background:#f7fafe;
     border:1px solid var(--border);
-    border-radius:12px;
-    padding:22px;
+    border-radius:13px;
+    padding:23px;
     transition:.25s ease;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
 }
 
 .topic-card:hover{
@@ -285,8 +320,9 @@ nav a.current{
 .topic-card p{
     font-size:15px;
     color:var(--muted);
-    margin-bottom:12px;
+    margin-bottom:14px;
     text-align:left;
+    flex-grow:1;
 }
 
 .topic-link{
@@ -313,8 +349,14 @@ nav a.current{
 .feature{
     background:#f7fafe;
     border:1px solid var(--border);
-    padding:22px;
+    padding:23px;
     border-radius:12px;
+    transition:.25s ease;
+}
+
+.feature:hover{
+    border-color:#9bc9e8;
+    transform:translateY(-3px);
 }
 
 .feature h3{
@@ -335,7 +377,7 @@ nav a.current{
     border:1px solid #f5e4ae;
     border-left:5px solid var(--gold);
     border-radius:10px;
-    padding:22px;
+    padding:23px;
     margin-top:22px;
 }
 
@@ -354,22 +396,63 @@ nav a.current{
 }
 
 .principle-list li{
-    margin-bottom:9px;
+    margin-bottom:10px;
     padding-left:5px;
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.process-card{
+    background:#f7fafe;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:20px 15px;
+    text-align:center;
+}
+
+.process-number{
+    display:inline-flex;
+    width:38px;
+    height:38px;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:var(--navy);
+    color:#fff;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.process-card h3{
+    color:var(--blue);
+    font-size:17px;
+    margin:0 0 7px;
+}
+
+.process-card p{
+    font-size:14px;
+    color:var(--muted);
+    text-align:center;
+    margin:0;
 }
 
 .contact-box{
     background:linear-gradient(135deg,var(--navy),#15558b,var(--blue));
     color:#fff;
-    padding:38px 25px;
-    border-radius:15px;
+    padding:40px 25px;
+    border-radius:16px;
     text-align:center;
     margin-bottom:28px;
     box-shadow:var(--shadow);
 }
 
 .contact-box h2{
-    font-size:25px;
+    font-size:26px;
     color:#fff;
     margin-bottom:15px;
 }
@@ -437,6 +520,12 @@ footer p{
     margin-top:15px;
 }
 
+@media(max-width:850px){
+    .process-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
 @media(max-width:700px){
     .cover-slider{
         height:180px;
@@ -474,7 +563,7 @@ footer p{
     }
 
     .section{
-        padding:21px 17px;
+        padding:22px 17px;
         margin-bottom:17px;
     }
 
@@ -488,11 +577,11 @@ footer p{
     }
 
     .intro-banner{
-        padding:23px 17px;
+        padding:27px 17px;
     }
 
     .intro-banner h2{
-        font-size:23px;
+        font-size:24px;
     }
 
     .topic-grid{
@@ -501,11 +590,21 @@ footer p{
     }
 
     .topic-card{
-        padding:18px;
+        padding:19px;
     }
 
     .contact-box{
-        padding:28px 17px;
+        padding:30px 17px;
+    }
+}
+
+@media(max-width:420px){
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .feature-grid{
+        grid-template-columns:1fr;
     }
 }
 
@@ -546,7 +645,7 @@ footer p{
         <h1>MD RIFAT AHMED</h1>
         <h2>Personal & Online Business</h2>
 
-        <p>একটি ব্যক্তিগত ও শিক্ষামূলক ডিজিটাল প্ল্যাটফর্ম</p>
+        <p>একটি ব্যক্তিগত, শিক্ষামূলক ও ডিজিটাল উদ্যোগের প্ল্যাটফর্ম</p>
 
         <p class="tagline">
             শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
@@ -574,10 +673,15 @@ footer p{
     <section class="intro-banner">
         <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
         <h2>আমার সম্পর্কে | About Me</h2>
+
         <p>
             আসসালামু আলাইকুম! আমার ওয়েবসাইটে আপনাকে স্বাগতম।
-            এখানে শেখা, প্রযুক্তি, ডিজিটাল দক্ষতা এবং
-            প্রয়োজনীয় অনলাইন রিসোর্স নিয়ে কাজ করা হয়।
+            এখানে শেখা, প্রযুক্তি, ডিজিটাল দক্ষতা, অনলাইন ব্যবসা
+            এবং প্রয়োজনীয় ডিজিটাল রিসোর্স নিয়ে কাজ করা হয়।
+        </p>
+
+        <p class="intro-tagline">
+            Learn • Create • Improve • Share
         </p>
     </section>
 
@@ -601,9 +705,25 @@ footer p{
             ভাগ করে নেওয়ার উদ্দেশ্যে তৈরি করেছি
             <strong>Md Rifat Ahmed – Personal & Online Business</strong>
             ওয়েবসাইটটি। এটি একটি ব্যক্তিগত ও শিক্ষামূলক
-            প্ল্যাটফর্ম, যেখানে প্রয়োজনীয় তথ্য, গাইড এবং
-            ব্যবহারিক নির্দেশনা সহজ ভাষায় উপস্থাপন করা হয়।
+            প্ল্যাটফর্ম, যেখানে প্রয়োজনীয় তথ্য, গাইড,
+            টিউটোরিয়াল এবং ব্যবহারিক নির্দেশনা সহজ ভাষায়
+            উপস্থাপন করার চেষ্টা করি।
         </p>
+
+        <p>
+            পাশাপাশি নিজস্ব ডিজিটাল টুলস ও অনলাইন রিসোর্স
+            তৈরি এবং উন্নয়নের মাধ্যমেও ব্যবহারকারীদের
+            দৈনন্দিন কাজ সহজ করার লক্ষ্য রয়েছে।
+        </p>
+
+        <div class="profile-highlight">
+            <p>
+                <strong>আমার মূল ভাবনা:</strong>
+                নিজে শিখব, নতুন কিছু তৈরি করব এবং
+                শেখা ও তৈরি করা প্রয়োজনীয় বিষয় অন্যদের
+                সঙ্গে ভাগ করে নেব।
+            </p>
+        </div>
 
         <h3>Welcome to My Website!</h3>
 
@@ -618,8 +738,8 @@ footer p{
             I created Md Rifat Ahmed – Personal & Online Business
             to share useful knowledge and learning experiences.
             This is a personal and educational platform where
-            I present helpful information and practical guidance
-            in a simple and accessible way.
+            I aim to present helpful information and practical
+            guidance in a simple and accessible way.
         </p>
     </section>
 
@@ -647,7 +767,8 @@ footer p{
 
         <p>
             পাশাপাশি ব্যবহারকারীদের জন্য কার্যকর ডিজিটাল
-            টুলস ও প্রয়োজনীয় রিসোর্স তৈরির উদ্যোগও রয়েছে।
+            টুলস, ব্যবহারিক নির্দেশনা এবং প্রয়োজনীয়
+            রিসোর্স তৈরির উদ্যোগও রয়েছে।
         </p>
 
         <p class="english">
@@ -671,9 +792,9 @@ footer p{
         </div>
 
         <p>
-            আমাদের ওয়েবসাইটে বিভিন্ন শিক্ষামূলক বিষয়
-            ধারাবাহিকভাবে সাজানো হয়েছে। আপনার আগ্রহ অনুযায়ী
-            যেকোনো বিষয় নির্বাচন করে পড়তে পারেন।
+            ওয়েবসাইটে আটটি প্রধান বিষয়ভিত্তিক বিভাগ রয়েছে।
+            আপনার আগ্রহ ও প্রয়োজন অনুযায়ী যেকোনো বিভাগ
+            নির্বাচন করে শেখা শুরু করতে পারেন।
         </p>
 
         <div class="topic-grid">
@@ -715,8 +836,8 @@ footer p{
                 <span class="card-number">04</span>
                 <h3>প্রযুক্তি | Technology</h3>
                 <p>
-                    মোবাইল, কম্পিউটার, ইন্টারনেট, সফটওয়্যার
-                    এবং দৈনন্দিন প্রযুক্তি ব্যবহারের
+                    মোবাইল, কম্পিউটার, ইন্টারনেট, সফটওয়্যার,
+                    AI এবং দৈনন্দিন প্রযুক্তি ব্যবহারের
                     প্রয়োজনীয় নির্দেশনা পাবেন।
                 </p>
                 <a class="topic-link" href="technology.html">বিস্তারিত জানুন →</a>
@@ -737,9 +858,9 @@ footer p{
                 <span class="card-number">06</span>
                 <h3>শিক্ষা ও দক্ষতা | Education & Skills</h3>
                 <p>
-                    কম্পিউটার শিক্ষা, Excel, ইংরেজি,
-                    ব্যক্তিগত দক্ষতা উন্নয়ন এবং
-                    প্রয়োজনীয় শিক্ষামূলক তথ্য পাবেন।
+                    বিভিন্ন শিক্ষামূলক বিষয়, শেখার কৌশল,
+                    অনুশীলন, ব্যক্তিগত দক্ষতা উন্নয়ন এবং
+                    প্রয়োজনীয় গাইড পাবেন।
                 </p>
                 <a class="topic-link" href="education.html">বিস্তারিত জানুন →</a>
             </article>
@@ -757,13 +878,14 @@ footer p{
 
             <article class="topic-card">
                 <span class="card-number">08</span>
-                <h3>ফটো এডিটিং | Photo Editing</h3>
+                <h3>অফিস অ্যাপ্লিকেশন ও ডিজিটাল দক্ষতা | Office & Digital Skills</h3>
                 <p>
-                    ছবি সম্পাদনা, ডিজাইন, ছবির বিভিন্ন
-                    পরিবর্তন এবং ফটো এডিটিংয়ের
-                    শিক্ষামূলক বিষয় জানতে পারবেন।
+                    Microsoft Word, Excel, PowerPoint,
+                    ডকুমেন্ট তৈরি, ডেটা এন্ট্রি এবং
+                    প্রয়োজনীয় অফিস সফটওয়্যার ব্যবহারের
+                    দক্ষতা অর্জন করতে পারবেন।
                 </p>
-                <a class="topic-link" href="photo-editing.html">বিস্তারিত জানুন →</a>
+                <a class="topic-link" href="office-digital-skills.html">বিস্তারিত জানুন →</a>
             </article>
 
         </div>
@@ -796,8 +918,8 @@ footer p{
             <article class="feature">
                 <h3>Rifora Studio</h3>
                 <p>
-                    নিজস্ব ডিজিটাল এডিটিং ও সৃজনশীল কাজের
-                    টুলস তৈরির একটি উদ্যোগ, যার লক্ষ্য
+                    নিজস্ব ডিজিটাল এডিটিং, QR ও সৃজনশীল
+                    কাজের টুলস তৈরির একটি উদ্যোগ, যার লক্ষ্য
                     ব্যবহারকারীদের কাজ সহজ করা।
                 </p>
                 <a class="topic-link"
@@ -808,6 +930,16 @@ footer p{
                 </a>
             </article>
 
+            <article class="feature">
+                <h3>ফটো এডিটিং ও ডিজাইন | Photo Editing</h3>
+                <p>
+                    ছবি সম্পাদনা, ব্যাকগ্রাউন্ড পরিবর্তন,
+                    ডিজাইন এবং প্রয়োজনীয় ভিজ্যুয়াল
+                    কাজের জন্য ডিজিটাল টুলস।
+                </p>
+                <a class="topic-link" href="tools/photo-editor.html">ফটো টুলস দেখুন →</a>
+            </article>
+
         </div>
 
         <div class="highlight">
@@ -815,8 +947,8 @@ footer p{
             <p>
                 ব্যবহারকারীরা যেন সহজে শিখতে পারেন,
                 প্রয়োজনীয় তথ্য খুঁজে পান এবং ডিজিটাল
-                কাজ সম্পন্ন করার জন্য কার্যকর রিসোর্স ব্যবহার
-                করতে পারেন—সেই লক্ষ্যেই এই উদ্যোগ।
+                কাজ সম্পন্ন করার জন্য কার্যকর রিসোর্স
+                ব্যবহার করতে পারেন—সেই লক্ষ্যেই এই উদ্যোগ।
             </p>
         </div>
     </section>
@@ -836,11 +968,14 @@ footer p{
             বিষয়গুলোকে গুরুত্ব দিই।
         </p>
 
-        <p>
-            আমার লক্ষ্য শুধু তথ্য প্রকাশ করা নয়; বরং
-            পাঠকদের এমন কিছু শেখার সুযোগ তৈরি করা,
-            যা তাদের জ্ঞান ও দক্ষতা উন্নয়নে সহায়ক হতে পারে।
-        </p>
+        <ul class="principle-list">
+            <li>সহজ ও বোধগম্য ভাষায় তথ্য উপস্থাপন।</li>
+            <li>যাচাইযোগ্য ও নির্ভরযোগ্য তথ্যকে গুরুত্ব দেওয়া।</li>
+            <li>নতুনদের জন্য ব্যবহারিক নির্দেশনা তৈরি করা।</li>
+            <li>ভুল বা পুরোনো তথ্য সংশোধনের চেষ্টা করা।</li>
+            <li>ব্যবহারকারীর নিরাপত্তা, গোপনীয়তা ও সচেতনতার প্রতি গুরুত্ব দেওয়া।</li>
+            <li>অবাস্তব আয় বা নিশ্চিত সাফল্যের প্রতিশ্রুতি না দেওয়া।</li>
+        </ul>
 
         <p>
             এই ওয়েবসাইটের কনটেন্ট মূলত শিক্ষা, তথ্য প্রদান
@@ -870,9 +1005,16 @@ footer p{
             <h2>আমাদের কাজের পদ্ধতি | How We Work</h2>
         </div>
 
-        <div class="feature-grid">
+        <p>
+            শেখা থেকে শুরু করে নতুন কিছু তৈরি এবং
+            ব্যবহারকারীদের সঙ্গে তা ভাগ করে নেওয়া—
+            এই ধারাবাহিক প্রক্রিয়াকে গুরুত্ব দেওয়া হয়।
+        </p>
 
-            <article class="feature">
+        <div class="process-grid">
+
+            <article class="process-card">
+                <span class="process-number">01</span>
                 <h3>শেখা | Learn</h3>
                 <p>
                     নতুন বিষয় সম্পর্কে জানা এবং
@@ -880,7 +1022,8 @@ footer p{
                 </p>
             </article>
 
-            <article class="feature">
+            <article class="process-card">
+                <span class="process-number">02</span>
                 <h3>তৈরি | Create</h3>
                 <p>
                     নিজস্ব ধারণা ও শেখার ভিত্তিতে
@@ -888,15 +1031,17 @@ footer p{
                 </p>
             </article>
 
-            <article class="feature">
+            <article class="process-card">
+                <span class="process-number">03</span>
                 <h3>উন্নয়ন | Improve</h3>
                 <p>
-                    ব্যবহারকারীদের মতামত ও প্রয়োজন অনুযায়ী
+                    প্রয়োজন ও মতামত অনুযায়ী
                     ওয়েবসাইট এবং টুলস উন্নত করা।
                 </p>
             </article>
 
-            <article class="feature">
+            <article class="process-card">
+                <span class="process-number">04</span>
                 <h3>ভাগ করে নেওয়া | Share</h3>
                 <p>
                     শেখা ও তৈরি করা প্রয়োজনীয় তথ্য
@@ -972,6 +1117,12 @@ footer p{
         </p>
 
         <p>
+            পাশাপাশি নিজস্ব ডিজিটাল প্রকল্পগুলোকে
+            আরও কার্যকর, ব্যবহারবান্ধব এবং নির্ভরযোগ্য
+            করে গড়ে তোলার চেষ্টা অব্যাহত থাকবে।
+        </p>
+
+        <p>
             পাঠকরা যেন প্রয়োজনীয় তথ্য সহজে খুঁজে পান,
             নিজেরা অনুশীলন করতে পারেন এবং নিজেদের
             দক্ষতা উন্নয়নে অনুপ্রাণিত হন—সেটিই আমার প্রত্যাশা।
@@ -1029,6 +1180,7 @@ footer p{
         <a href="services.html">Services</a>
         <a href="education.html">Education</a>
         <a href="technology.html">Technology</a>
+        <a href="office-digital-skills.html">Office Skills</a>
         <a href="contact.html">Contact</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-and-conditions.html">Terms & Conditions</a>
