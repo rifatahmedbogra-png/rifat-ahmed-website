@@ -6,8 +6,11 @@
 
 <title>অনলাইন আয় শেখার গাইড | Online Income - Md Rifat Ahmed</title>
 <meta name="description" content="নতুনদের জন্য অনলাইন আয়, ফ্রিল্যান্সিং, Data Entry, Blogging, YouTube, Affiliate Marketing, ডিজিটাল পণ্য ও অনলাইন ব্যবসা শেখার ব্যবহারিক বাংলা গাইড।">
+<meta name="keywords" content="অনলাইন আয়, Online Income Bangla, Freelancing, Data Entry, Blogging, YouTube, Affiliate Marketing, Online Business">
 <meta name="author" content="Md Rifat Ahmed">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#071d35">
+
 <link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/online-income.html">
 
 <meta property="og:title" content="অনলাইন আয় শেখার গাইড - Md Rifat Ahmed">
@@ -16,116 +19,363 @@
 <meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/online-income.html">
 
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+:root{
+--navy:#071d35;
+--blue:#1769aa;
+--light-blue:#eaf4fc;
+--gold:#f0c040;
+--text:#243447;
+--muted:#64748b;
+--white:#fff;
+--border:#dce6ef;
+--background:#f4f8fc;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:85px;
+}
+
 body{
-margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;
-background:#f3f7fb;color:#26384a;line-height:1.9
+font-family:Arial,"Noto Sans Bengali",sans-serif;
+background:var(--background);
+color:var(--text);
+line-height:1.85;
 }
+
+a{
+color:var(--blue);
+text-decoration:none;
+}
+
+a:hover{text-decoration:underline}
+
+.container{
+width:min(1100px,92%);
+margin:auto;
+}
+
 header{
-background:linear-gradient(135deg,#071d35,#1769aa,#2196c8);
-color:#fff;text-align:center;padding:52px 18px;
-border-bottom:5px solid #f0c040
+background:linear-gradient(125deg,#071d35,#123e67);
+color:white;
+padding:18px 0;
+border-bottom:3px solid var(--gold);
 }
-header h1{margin:0 0 10px;font-size:34px}
-header p{margin:5px 0;font-size:16px}
-.header-tag{
-display:inline-block;margin-top:15px;padding:6px 16px;
-border:1px solid rgba(255,255,255,.6);
-border-radius:25px;font-size:14px
+
+.header-inner{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:14px;
 }
-nav{background:#102a43;padding:12px 10px;text-align:center}
+
+.brand{
+font-size:21px;
+font-weight:bold;
+}
+
+.brand span{color:var(--gold)}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:16px;
+}
+
 nav a{
-display:inline-block;color:#fff;text-decoration:none;
-margin:5px 9px;font-size:14px;transition:.2s
+color:white;
+font-size:14px;
 }
-nav a:hover{color:#f0c040}
-.container{max-width:1080px;margin:30px auto;padding:0 18px}
+
+.hero{
+background:linear-gradient(135deg,#071d35,#1769aa);
+color:white;
+text-align:center;
+padding:65px 20px;
+border-bottom:5px solid var(--gold);
+}
+
+.hero .tag{
+display:inline-block;
+background:rgba(240,192,64,.15);
+border:1px solid var(--gold);
+color:var(--gold);
+padding:5px 15px;
+border-radius:30px;
+font-size:13px;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:clamp(27px,5vw,42px);
+line-height:1.4;
+margin-bottom:12px;
+}
+
+.hero p{
+max-width:780px;
+margin:auto;
+color:#e4edf7;
+}
+
+.hero-buttons{
+margin-top:24px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 21px;
+border-radius:7px;
+font-weight:bold;
+transition:.2s;
+}
+
+.btn-gold{
+background:var(--gold);
+color:var(--navy);
+}
+
+.btn-outline{
+border:1px solid white;
+color:white;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+text-decoration:none;
+}
+
+.breadcrumb{
+padding:14px 0;
+color:var(--muted);
+font-size:13px;
+}
+
+.layout{
+display:grid;
+grid-template-columns:280px 1fr;
+gap:24px;
+align-items:start;
+padding:10px 0 45px;
+}
+
+.sidebar{
+position:sticky;
+top:18px;
+background:white;
+padding:20px;
+border:1px solid var(--border);
+border-radius:12px;
+box-shadow:0 4px 15px rgba(7,29,53,.04);
+}
+
+.sidebar h3{
+color:var(--navy);
+margin-bottom:12px;
+font-size:18px;
+}
+
+.sidebar ul{list-style:none}
+
+.sidebar li{
+border-bottom:1px solid #edf1f5;
+}
+
+.sidebar a{
+display:block;
+padding:7px 0;
+font-size:13px;
+}
+
+.content{min-width:0}
+
 .section{
-background:#fff;margin-bottom:24px;padding:28px;
-border-radius:12px;box-shadow:0 3px 14px rgba(7,29,53,.06);
-scroll-margin-top:15px
+background:white;
+padding:25px;
+margin-bottom:20px;
+border:1px solid var(--border);
+border-radius:12px;
+box-shadow:0 4px 15px rgba(7,29,53,.035);
+scroll-margin-top:15px;
 }
-h2{
-color:#1769aa;border-left:5px solid #f0c040;
-padding-left:12px;margin:0 0 18px;font-size:24px
+
+.section h2{
+color:var(--navy);
+font-size:23px;
+margin-bottom:14px;
+padding-bottom:9px;
+border-bottom:2px solid var(--light-blue);
 }
-h3{color:#102a43;margin:20px 0 8px;font-size:19px}
-p{margin:10px 0}
-ul,ol{padding-left:25px}
-li{margin-bottom:8px}
-.topic-grid{
-display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px
+
+.section h3{
+color:var(--blue);
+font-size:17px;
+margin:16px 0 7px;
 }
-.topic-card{
-background:#f5f9fd;padding:20px;border-radius:10px;
-border:1px solid #e1eaf3
+
+.section p{margin-bottom:12px}
+
+.section ul,
+.section ol{
+padding-left:24px;
+margin:10px 0;
 }
-.topic-card h3{color:#1769aa;margin-top:0}
-.english{
-color:#536477;font-style:italic;border-left:3px solid #d5e5f5;
-padding-left:12px;margin-top:12px
+
+.section li{margin-bottom:7px}
+
+.highlight{
+background:var(--light-blue);
+border-left:4px solid var(--blue);
+padding:15px 18px;
+border-radius:7px;
+margin:15px 0;
 }
-.notice{
-background:#fff8e6;border-left:5px solid #e3ad28;
-padding:18px;border-radius:8px;margin:18px 0
+
+.warning{
+background:#fff8e7;
+border-left:4px solid var(--gold);
+padding:15px 18px;
+border-radius:7px;
+margin:15px 0;
 }
-.notice strong{color:#805d08}
+
 .example{
-background:#edf5fc;border-left:4px solid #1769aa;
-padding:18px;border-radius:8px;margin:18px 0
+background:#f2f7fb;
+border:1px dashed #a8bfd5;
+border-radius:9px;
+padding:18px;
+margin:15px 0;
 }
-.example h3{margin-top:0}
-.content-link{color:#1769aa;font-weight:bold;text-decoration:none}
-.content-link:hover{color:#b17b00;text-decoration:underline}
-.table-wrap{overflow-x:auto;margin:18px 0}
-table{width:100%;border-collapse:collapse;min-width:450px}
-th,td{border:1px solid #dce5ef;padding:12px;text-align:left}
-th{background:#eaf3fb;color:#102a43}
-.toc{background:#f5f9fd;border:1px solid #dce8f4;padding:22px}
-.toc h2{border:none;padding:0;margin-bottom:12px}
-.toc ol{columns:2;column-gap:35px}
-.toc li{break-inside:avoid;margin-bottom:7px}
-.toc a{color:#1769aa;text-decoration:none;font-weight:bold}
-.toc a:hover{color:#b17b00;text-decoration:underline}
-.faq-item{border-bottom:1px solid #e3eaf1;padding:15px 0}
+
+.example strong{color:var(--navy)}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:14px;
+margin-top:16px;
+}
+
+.card{
+background:#f7faff;
+border:1px solid var(--border);
+padding:17px;
+border-radius:9px;
+}
+
+.card h3{margin-top:0}
+
+.english{
+color:var(--muted);
+font-style:italic;
+border-left:3px solid #d5e5f5;
+padding-left:12px;
+margin-top:12px;
+}
+
+.table-wrap{
+overflow-x:auto;
+margin:15px 0;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+min-width:450px;
+}
+
+th,td{
+border:1px solid var(--border);
+padding:12px;
+text-align:left;
+}
+
+th{
+background:var(--light-blue);
+color:var(--navy);
+}
+
+.resource-list a{
+display:inline-block;
+margin:5px 8px 5px 0;
+padding:7px 12px;
+border:1px solid var(--border);
+border-radius:6px;
+background:#f8fbff;
+}
+
+.faq-item{
+padding:13px 0;
+border-bottom:1px solid var(--border);
+}
+
 .faq-item:last-child{border-bottom:none}
+
 .faq-item h3{margin-top:0}
-.resource-list a{display:inline-block;margin:4px 0}
-.author-box{
-background:#edf5fc;border-radius:10px;padding:20px;margin-top:20px
-}
+
 .cta{
-background:linear-gradient(135deg,#102a43,#1769aa);
-color:#fff;text-align:center;padding:32px 20px;border-radius:12px
+text-align:center;
+background:linear-gradient(125deg,#071d35,#1769aa);
+color:white;
+padding:30px 20px;
+border-radius:12px;
+margin-bottom:20px;
 }
-.cta h2{color:#fff;border:none;padding:0}
-.cta a{
-display:inline-block;background:#f0c040;color:#102a43;
-text-decoration:none;padding:10px 22px;border-radius:6px;
-font-weight:bold;margin:7px
+
+.cta h2{
+color:var(--gold);
+border:none;
 }
-.cta a:hover{background:#fff}
+
+.cta p{margin-bottom:15px}
+
+.author-box{
+background:var(--light-blue);
+padding:18px;
+border-radius:9px;
+margin-top:15px;
+}
+
 footer{
-background:#071d35;color:#fff;text-align:center;
-padding:28px 15px;margin-top:40px
+background:#071d35;
+color:#dce6ef;
+text-align:center;
+padding:28px 15px;
+border-top:3px solid var(--gold);
 }
-.footer-links{margin-bottom:15px}
-.footer-links a{
-display:inline-block;color:#fff;text-decoration:none;margin:5px 9px
+
+footer a{
+color:var(--gold);
+margin:0 7px;
 }
-.footer-links a:hover{color:#f0c040}
-footer p{margin:7px 0}
-footer a.email{color:#f0c040;text-decoration:none}
-@media(max-width:700px){
-header{padding:38px 15px}
-header h1{font-size:26px}
-nav a{margin:5px 6px;font-size:13px}
-.topic-grid{grid-template-columns:1fr}
-.section{padding:20px}
-h2{font-size:21px}
-.container{padding:0 12px}
-.toc ol{columns:1}
+
+footer p{
+margin:6px 0;
+font-size:13px;
+}
+
+@media(max-width:800px){
+.layout{grid-template-columns:1fr}
+.sidebar{position:static}
+.header-inner{
+justify-content:center;
+text-align:center;
+}
+nav{justify-content:center}
+}
+
+@media(max-width:520px){
+.hero{padding:45px 15px}
+.section{padding:19px}
+.section h2{font-size:20px}
+nav{gap:10px}
 }
 </style>
 </head>
@@ -133,214 +383,220 @@ h2{font-size:21px}
 <body>
 
 <header>
-<h1>অনলাইন আয় | Online Income</h1>
-<p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
-<p>Learn • Explore • Improve Your Skills • Get Things Done</p>
-<span class="header-tag">Beginner Friendly Learning Guide</span>
+<div class="container header-inner">
+<div class="brand">Md Rifat <span>Ahmed</span></div>
+<nav aria-label="প্রধান মেনু">
+<a href="index.html">হোম</a>
+<a href="about.html">আমাদের সম্পর্কে</a>
+<a href="services.html">সেবাসমূহ</a>
+<a href="contact.html">যোগাযোগ</a>
+</nav>
+</div>
 </header>
 
-<nav aria-label="প্রধান নেভিগেশন">
-<a href="index.html">হোম | Home</a>
-<a href="about.html">আমার সম্পর্কে | About</a>
-<a href="services.html">সেবাসমূহ | Services</a>
-<a href="education.html">শিক্ষা | Education</a>
-<a href="technology.html">প্রযুক্তি | Technology</a>
-<a href="online-income.html">অনলাইন আয়</a>
-<a href="freelancing.html">ফ্রিল্যান্সিং</a>
-<a href="contact.html">যোগাযোগ | Contact</a>
-</nav>
-
-<main class="container">
-
-<section class="section toc">
-<h2>এই গাইডে যা শিখবেন | Table of Contents</h2>
-<p>আপনার প্রয়োজনীয় বিষয়টি নির্বাচন করে সরাসরি পড়তে পারেন।</p>
-<ol>
-<li><a href="#income-intro">অনলাইন আয় কী?</a></li>
-<li><a href="#income-methods">আয়ের জনপ্রিয় পদ্ধতি</a></li>
-<li><a href="#website-income">নিজের ওয়েবসাইট থেকে আয়</a></li>
-<li><a href="#freelancing">ফ্রিল্যান্সিং ও Data Entry</a></li>
-<li><a href="#portfolio">Portfolio তৈরি</a></li>
-<li><a href="#skills">প্রয়োজনীয় দক্ষতা</a></li>
-<li><a href="#start">কীভাবে শুরু করবেন?</a></li>
-<li><a href="#platforms">অনলাইন প্ল্যাটফর্ম</a></li>
-<li><a href="#digital-products">ডিজিটাল পণ্য ও সেবা</a></li>
-<li><a href="#learning-plan">৩০ দিনের পরিকল্পনা</a></li>
-<li><a href="#security">অনলাইন নিরাপত্তা</a></li>
-<li><a href="#learning-habit">বিনামূল্যে শেখার অভ্যাস</a></li>
-<li><a href="#mistakes">নতুনদের সাধারণ ভুল</a></li>
-<li><a href="#faq">সাধারণ প্রশ্ন ও উত্তর</a></li>
-<li><a href="#more-learning">আরও শিখুন</a></li>
-<li><a href="#mission">আমাদের লক্ষ্য</a></li>
-</ol>
+<section class="hero">
+<div class="container">
+<span class="tag">LEARNING GUIDE • ONLINE OPPORTUNITIES</span>
+<h1>অনলাইন আয় শেখার সম্পূর্ণ গাইড</h1>
+<p>
+নতুনদের জন্য অনলাইনে কাজ, ডিজিটাল দক্ষতা, ফ্রিল্যান্সিং,
+ওয়েবসাইট, কনটেন্ট তৈরি ও বৈধ আয়ের সম্ভাবনা সম্পর্কে
+সহজ বাংলা নির্দেশনা এবং ব্যবহারিক উদাহরণ।
+</p>
+<div class="hero-buttons">
+<a class="btn btn-gold" href="#income-intro">শেখা শুরু করুন</a>
+<a class="btn btn-outline" href="index.html">মূল ওয়েবসাইট</a>
+</div>
+</div>
 </section>
+
+<div class="container">
+<div class="breadcrumb">
+<a href="index.html">হোম</a> / অনলাইন আয়
+</div>
+
+<div class="layout">
+
+<aside class="sidebar">
+<h3>📚 বিষয়বস্তু</h3>
+<ul>
+<li><a href="#income-intro">১. অনলাইন আয় কী?</a></li>
+<li><a href="#income-methods">২. আয়ের পদ্ধতি</a></li>
+<li><a href="#website-income">৩. ওয়েবসাইট থেকে আয়</a></li>
+<li><a href="#freelancing">৪. ফ্রিল্যান্সিং ও Data Entry</a></li>
+<li><a href="#portfolio">৫. Portfolio তৈরি</a></li>
+<li><a href="#skills">৬. প্রয়োজনীয় দক্ষতা</a></li>
+<li><a href="#start">৭. কীভাবে শুরু করবেন?</a></li>
+<li><a href="#platforms">৮. অনলাইন প্ল্যাটফর্ম</a></li>
+<li><a href="#digital-products">৯. ডিজিটাল পণ্য</a></li>
+<li><a href="#learning-plan">১০. ৩০ দিনের পরিকল্পনা</a></li>
+<li><a href="#security">১১. অনলাইন নিরাপত্তা</a></li>
+<li><a href="#learning-habit">১২. বিনামূল্যে শেখা</a></li>
+<li><a href="#mistakes">১৩. সাধারণ ভুল</a></li>
+<li><a href="#faq">১৪. প্রশ্নোত্তর</a></li>
+<li><a href="#more-learning">১৫. আরও শিখুন</a></li>
+<li><a href="#mission">১৬. আমাদের লক্ষ্য</a></li>
+</ul>
+</aside>
+
+<main class="content">
 
 <section class="section" id="income-intro">
 <h2>১. অনলাইন আয় কী? | What Is Online Income?</h2>
 <p>
-অনলাইন আয় হলো ইন্টারনেট ব্যবহার করে বৈধ কাজ, পেশাগত সেবা,
-ডিজিটাল কনটেন্ট অথবা অনলাইন ব্যবসার মাধ্যমে অর্থ উপার্জনের
-একটি পদ্ধতি। কম্পিউটার, ল্যাপটপ কিংবা স্মার্টফোন ব্যবহার করে
-বিভিন্ন ধরনের ডিজিটাল কাজ শেখা ও করার সুযোগ রয়েছে।
+অনলাইন আয় হলো ইন্টারনেট ব্যবহার করে বৈধ কাজ, পেশাগত
+সেবা, ডিজিটাল কনটেন্ট অথবা অনলাইন ব্যবসার মাধ্যমে
+অর্থ উপার্জনের একটি পদ্ধতি। কম্পিউটার, ল্যাপটপ কিংবা
+স্মার্টফোন ব্যবহার করে বিভিন্ন ধরনের ডিজিটাল কাজ
+শেখা ও করার সুযোগ রয়েছে।
 </p>
 <p>
-উদাহরণ হিসেবে Data Entry, Graphic Design, Content Writing,
-Video Editing, Website Development, Online Teaching এবং
-Digital Marketing-এর কথা বলা যায়।
+Data Entry, Graphic Design, Content Writing, Video Editing,
+Website Development, Online Teaching এবং Digital Marketing
+এর কয়েকটি উদাহরণ।
 </p>
 <p class="english">
 Online income means earning money through legitimate work,
 professional services, digital content, or online businesses.
 </p>
-<div class="notice">
-<strong>মনে রাখবেন:</strong>
-অনলাইন আয় রাতারাতি ধনী হওয়ার কোনো পদ্ধতি নয়।
-দক্ষতা, অভিজ্ঞতা, সময়, কাজের মান এবং বাজারের চাহিদার
-ওপর ফলাফল নির্ভর করে।
+<div class="highlight">
+<strong>সহজ ভাষায়:</strong> নিজের দক্ষতা ও পরিশ্রম ব্যবহার করে
+ইন্টারনেটের মাধ্যমে বৈধ কাজ বা সেবা প্রদান করে অর্থ
+উপার্জনের সুযোগ তৈরি করাই অনলাইন আয়ের একটি পথ।
+</div>
+<div class="warning">
+<strong>মনে রাখবেন:</strong> অনলাইন আয় রাতারাতি ধনী হওয়ার
+কোনো পদ্ধতি নয়। দক্ষতা, অভিজ্ঞতা, সময়, কাজের মান
+এবং বাজারের চাহিদার ওপর ফলাফল নির্ভর করে।
 </div>
 </section>
 
 <section class="section" id="income-methods">
 <h2>২. অনলাইনে আয়ের জনপ্রিয় পদ্ধতি</h2>
-<p>
-আপনার আগ্রহ, দক্ষতা, সময় এবং শেখার সুযোগ অনুযায়ী
-একটি ক্ষেত্র বেছে নেওয়া ভালো।
-</p>
-<div class="topic-grid">
+<p>আপনার আগ্রহ, দক্ষতা, সময় এবং শেখার সুযোগ অনুযায়ী একটি ক্ষেত্র বেছে নেওয়া ভালো।</p>
 
-<div class="topic-card">
-<h3>১. ফ্রিল্যান্সিং | Freelancing</h3>
-<p>নিজের দক্ষতা ব্যবহার করে ব্যক্তি বা প্রতিষ্ঠানের নির্দিষ্ট কাজ সম্পন্ন করে পারিশ্রমিক পাওয়ার পদ্ধতিকে ফ্রিল্যান্সিং বলে।</p>
+<div class="cards">
+<div class="card">
+<h3>ফ্রিল্যান্সিং</h3>
+<p>নিজের দক্ষতা ব্যবহার করে ব্যক্তি বা প্রতিষ্ঠানের নির্দিষ্ট কাজ সম্পন্ন করে পারিশ্রমিক পাওয়ার সুযোগ।</p>
 <ul>
 <li>Data Entry</li><li>Graphic Design</li><li>Content Writing</li>
 <li>Video Editing</li><li>Web Design</li><li>Virtual Assistance</li>
 </ul>
-<p class="english">Freelancing involves providing professional services to clients on a project or contract basis.</p>
 </div>
 
-<div class="topic-card">
-<h3>২. কনটেন্ট তৈরি | Content Creation</h3>
-<p>নিজের জ্ঞান, অভিজ্ঞতা বা সৃজনশীলতা দিয়ে ভিডিও, লেখা, ছবি অথবা শিক্ষামূলক কনটেন্ট তৈরি করে দর্শক ও পাঠক তৈরি করা যায়।</p>
+<div class="card">
+<h3>কনটেন্ট তৈরি</h3>
+<p>নিজের জ্ঞান, অভিজ্ঞতা বা সৃজনশীলতা দিয়ে লেখা, ছবি, ভিডিও ও শিক্ষামূলক কনটেন্ট তৈরি করা।</p>
 <ul>
 <li>YouTube ভিডিও</li><li>Facebook কনটেন্ট</li>
-<li>শিক্ষামূলক ভিডিও</li><li>প্রযুক্তি বিষয়ক কনটেন্ট</li>
-<li>ব্লগ আর্টিকেল</li>
+<li>শিক্ষামূলক ভিডিও</li><li>প্রযুক্তি বিষয়ক লেখা</li>
 </ul>
-<p class="english">Content creation involves producing useful, informative, or entertaining material for an audience.</p>
 </div>
 
-<div class="topic-card">
-<h3>৩. ব্লগিং | Blogging</h3>
-<p>নিজের ওয়েবসাইটে নির্দিষ্ট বিষয়ে নিয়মিত মৌলিক ও তথ্যবহুল লেখা প্রকাশ করে পাঠক তৈরি করার পদ্ধতিকে ব্লগিং বলে।</p>
+<div class="card">
+<h3>ব্লগিং</h3>
+<p>নিজের ওয়েবসাইটে নির্দিষ্ট বিষয়ে নিয়মিত মৌলিক ও তথ্যবহুল লেখা প্রকাশ করে পাঠক তৈরি করা।</p>
 <ul>
 <li>শিক্ষামূলক আর্টিকেল</li><li>প্রযুক্তি বিষয়ক লেখা</li>
 <li>ব্যবসায়িক তথ্য</li><li>অনলাইন আয়ের গাইড</li>
 </ul>
-<p class="english">Blogging means publishing original and informative articles on a website.</p>
 </div>
 
-<div class="topic-card">
-<h3>৪. অ্যাফিলিয়েট মার্কেটিং | Affiliate Marketing</h3>
-<p>কোনো প্রতিষ্ঠানের পণ্য বা সেবা সম্পর্কে তথ্য প্রকাশ করে বিশেষ রেফারেল লিংকের মাধ্যমে বিক্রয় হলে কমিশন পাওয়ার সুযোগকে Affiliate Marketing বলে।</p>
+<div class="card">
+<h3>Affiliate Marketing</h3>
+<p>কোনো প্রতিষ্ঠানের অনুমোদিত পণ্য বা সেবার রেফারেল লিংকের মাধ্যমে যোগ্য বিক্রয় হলে কমিশন পাওয়ার সুযোগ।</p>
 <ul>
-<li>পণ্যের পরিচিতি প্রকাশ</li><li>সৎ রিভিউ লেখা</li>
-<li>পণ্যের তুলনা করা</li><li>রেফারেল লিংক ব্যবহার</li>
+<li>পণ্যের পরিচিতি</li><li>সৎ রিভিউ</li>
+<li>পণ্যের তুলনা</li><li>রেফারেল লিংক</li>
 </ul>
-<p class="english">Affiliate marketing may provide commissions when a qualifying purchase is made through your referral link.</p>
 </div>
 
-<div class="topic-card">
-<h3>৫. অনলাইন ব্যবসা | Online Business</h3>
-<p>ইন্টারনেটের মাধ্যমে পণ্য বা সেবা বিক্রি করে ব্যবসা পরিচালনা করা যায়। ব্যবসার আগে পণ্যের মান, গ্রাহকের চাহিদা ও খরচ সম্পর্কে ধারণা থাকা জরুরি।</p>
+<div class="card">
+<h3>অনলাইন ব্যবসা</h3>
+<p>ইন্টারনেটের মাধ্যমে পণ্য বা সেবা বিক্রি করে ব্যবসা পরিচালনা করা।</p>
 <ul>
-<li>অনলাইন শপ</li><li>পোশাক ও ফ্যাশন পণ্য</li>
-<li>ডিজিটাল পণ্য</li><li>হস্তশিল্প</li><li>নিজস্ব সেবা</li>
+<li>অনলাইন শপ</li><li>পোশাক ও ফ্যাশন</li>
+<li>ডিজিটাল পণ্য</li><li>হস্তশিল্প</li>
 </ul>
-<p class="english">Online business involves selling products or services through digital platforms.</p>
 </div>
 
-<div class="topic-card">
-<h3>৬. অনলাইন শিক্ষা | Online Teaching</h3>
-<p>কোনো বিষয়ে ভালো জ্ঞান বা দক্ষতা থাকলে অনলাইনে ক্লাস, টিউটোরিয়াল অথবা প্রশিক্ষণ দিয়ে অন্যদের শেখানো যায়।</p>
+<div class="card">
+<h3>অনলাইন শিক্ষা</h3>
+<p>কোনো বিষয়ে ভালো জ্ঞান বা দক্ষতা থাকলে অনলাইনে ক্লাস, টিউটোরিয়াল অথবা প্রশিক্ষণ দেওয়া।</p>
 <ul>
 <li>অনলাইন ক্লাস</li><li>ভিডিও টিউটোরিয়াল</li>
-<li>দক্ষতা বিষয়ক প্রশিক্ষণ</li><li>শিক্ষামূলক নোট</li>
+<li>শিক্ষামূলক নোট</li><li>দক্ষতা প্রশিক্ষণ</li>
 </ul>
-<p class="english">Online teaching allows knowledgeable people to share expertise through lessons and tutorials.</p>
 </div>
-
 </div>
 </section>
 
 <section class="section" id="website-income">
 <h2>৩. নিজের ওয়েবসাইট থেকে কীভাবে আয় করা যায়?</h2>
 <p>
-নিজের ওয়েবসাইট তৈরি করে সেখানে মৌলিক, উপকারী ও তথ্যবহুল
-কনটেন্ট প্রকাশের মাধ্যমে দীর্ঘমেয়াদে অনলাইন আয়ের বিভিন্ন
-সম্ভাবনা তৈরি করা যায়। তবে ওয়েবসাইট তৈরি করলেই আয় শুরু হয় না।
-নিয়মিত মানসম্মত কনটেন্ট, পাঠকের আস্থা এবং প্রয়োজনীয় যোগ্যতা
-তৈরি করতে হয়।
+নিজের ওয়েবসাইট তৈরি করে সেখানে মৌলিক, উপকারী ও
+তথ্যবহুল কনটেন্ট প্রকাশের মাধ্যমে দীর্ঘমেয়াদে
+অনলাইন আয়ের বিভিন্ন সম্ভাবনা তৈরি করা যায়।
+তবে ওয়েবসাইট তৈরি করলেই আয় শুরু হয় না।
 </p>
 
-<div class="topic-grid">
-<div class="topic-card">
-<h3>১. Google AdSense</h3>
+<div class="cards">
+<div class="card">
+<h3>Google AdSense</h3>
 <p>
-ওয়েবসাইটে বিজ্ঞাপন প্রদর্শনের মাধ্যমে আয় করার একটি
-সম্ভাব্য পদ্ধতি হলো Google AdSense। এর জন্য Google-এর
-নীতিমালা ও যোগ্যতার শর্ত পূরণ করতে হয়।
+ওয়েবসাইটে বিজ্ঞাপন প্রদর্শনের মাধ্যমে আয় করার
+একটি সম্ভাব্য পদ্ধতি হলো Google AdSense।
+এর জন্য Google-এর নীতিমালা ও যোগ্যতার শর্ত পূরণ
+করতে হয়।
 </p>
-<p>মৌলিক কনটেন্ট, ভালো ব্যবহারকারীর অভিজ্ঞতা এবং প্রয়োজনীয় নীতিমালা গুরুত্বপূর্ণ।</p>
-<a class="content-link" href="https://adsense.google.com/start/" target="_blank" rel="noopener noreferrer">Google AdSense-এর অফিসিয়াল ওয়েবসাইট</a>
+<a href="https://adsense.google.com/start/" target="_blank" rel="noopener noreferrer">AdSense অফিসিয়াল ওয়েবসাইট →</a>
 </div>
 
-<div class="topic-card">
-<h3>২. Affiliate Marketing</h3>
+<div class="card">
+<h3>Affiliate Marketing</h3>
 <p>
-কোনো প্রতিষ্ঠানের অনুমোদিত Affiliate Program-এ অংশ নিয়ে
-পণ্য বা সেবার উপকারী রিভিউ ও পরিচিতি প্রকাশ করা যায়।
-যোগ্য বিক্রয় হলে কমিশন পাওয়ার সুযোগ থাকতে পারে।
+কোনো প্রতিষ্ঠানের অনুমোদিত Affiliate Program-এ অংশ
+নিয়ে পণ্য বা সেবার উপকারী রিভিউ প্রকাশ করা যায়।
+যোগ্য বিক্রয় হলে কমিশনের সুযোগ থাকতে পারে।
 </p>
-<p>পাঠকের কাছে কমিশন পাওয়ার সম্ভাবনা থাকলে তা স্পষ্টভাবে জানাতে হবে।</p>
+<p>কমিশনের সম্পর্ক থাকলে পাঠককে তা জানাতে হবে।</p>
 </div>
 
-<div class="topic-card">
-<h3>৩. নিজের ডিজিটাল পণ্য</h3>
+<div class="card">
+<h3>নিজের ডিজিটাল পণ্য</h3>
 <p>
 নিজের তৈরি শিক্ষামূলক PDF, ই-বুক, Excel Template,
 ডিজাইন টেমপ্লেট বা অন্যান্য ডিজিটাল পণ্য বিক্রির
 ব্যবস্থা তৈরি করা যায়।
 </p>
-<p>পণ্য নিজের তৈরি অথবা ব্যবহারের যথাযথ অনুমতিসহ হতে হবে।</p>
 </div>
 
-<div class="topic-card">
-<h3>৪. নিজের সেবা প্রদান</h3>
+<div class="card">
+<h3>নিজের সেবা প্রদান</h3>
 <p>ওয়েবসাইটের মাধ্যমে নিজের দক্ষতা ও সেবার পরিচিতি তুলে ধরে সম্ভাব্য গ্রাহকের সঙ্গে যোগাযোগ তৈরি করা যায়।</p>
 <ul>
 <li>ওয়েবসাইট তৈরি</li><li>গ্রাফিক ডিজাইন</li>
-<li>ভিডিও এডিটিং</li><li>ডকুমেন্ট ও Excel কাজ</li>
+<li>ভিডিও এডিটিং</li><li>Excel কাজ</li>
 </ul>
 </div>
 </div>
 
 <div class="example">
-<h3>বাস্তব উদাহরণ: একটি শিক্ষামূলক ওয়েবসাইট</h3>
-<p>ধরুন, আপনি একটি ওয়েবসাইটে কম্পিউটার, Excel, ফ্রিল্যান্সিং ও প্রযুক্তি বিষয়ে নিজের লেখা গাইড প্রকাশ করছেন।</p>
+<strong>বাস্তব উদাহরণ: একটি শিক্ষামূলক ওয়েবসাইট</strong>
 <ol>
-<li>পাঠকের প্রয়োজন অনুযায়ী মৌলিক আর্টিকেল লিখবেন।</li>
-<li>প্রতিটি বিষয়ে সহজ উদাহরণ ও অনুশীলন দেবেন।</li>
-<li>ওয়েবসাইটের নেভিগেশন ও পড়ার সুবিধা উন্নত করবেন।</li>
-<li>সার্চ ইঞ্জিনে সাইটের উপস্থিতি উন্নত করবেন।</li>
-<li>প্রয়োজনীয় যোগ্যতা পূরণ হলে আয়ের উপায় বিবেচনা করবেন।</li>
+<li>পাঠকের প্রয়োজন অনুযায়ী মৌলিক আর্টিকেল লিখুন।</li>
+<li>প্রতিটি বিষয়ে সহজ উদাহরণ ও অনুশীলন দিন।</li>
+<li>ওয়েবসাইটের নেভিগেশন ও পড়ার সুবিধা উন্নত করুন।</li>
+<li>সার্চ ইঞ্জিনে সাইটের উপস্থিতি পর্যবেক্ষণ করুন।</li>
+<li>প্রয়োজনীয় যোগ্যতা পূরণ হলে আয়ের উপায় বিবেচনা করুন।</li>
 </ol>
 </div>
 
-<div class="notice">
-<strong>গুরুত্বপূর্ণ:</strong>
-AdSense অনুমোদন, ওয়েবসাইটের ট্রাফিক, বিজ্ঞাপন আয় বা
-Affiliate কমিশন নিশ্চিত নয়। Google ও সংশ্লিষ্ট প্রতিষ্ঠানের
-নিয়ম মেনে কাজ করতে হবে।
+<div class="warning">
+<strong>গুরুত্বপূর্ণ:</strong> AdSense অনুমোদন, ওয়েবসাইটের
+ট্রাফিক, বিজ্ঞাপন আয় বা Affiliate কমিশন নিশ্চিত নয়।
+সংশ্লিষ্ট প্রতিষ্ঠানের নিয়ম মেনে কাজ করতে হবে।
 </div>
 </section>
 
@@ -352,6 +608,7 @@ Data Entry হলো বিভিন্ন তথ্য নির্দিষ্
 ও সাজানোর কাজ। এই কাজে নির্ভুলতা, মনোযোগ এবং
 টাইপিং দক্ষতা গুরুত্বপূর্ণ।
 </p>
+
 <h3>Data Entry কাজের উদাহরণ</h3>
 <ul>
 <li>তথ্য Microsoft Excel-এ সাজানো।</li>
@@ -363,10 +620,12 @@ Data Entry হলো বিভিন্ন তথ্য নির্দিষ্
 
 <div class="example">
 <h3>বাস্তব অনুশীলন: Excel-এ পণ্যের হিসাব</h3>
-<p>একটি দোকানের পণ্যের তালিকা তৈরি করতে Excel-এ নিচের মতো কলাম ব্যবহার করা যায়:</p>
+<p>একটি দোকানের পণ্যের তালিকা তৈরি করতে নিচের মতো কলাম ব্যবহার করা যায়:</p>
 <div class="table-wrap">
 <table>
-<thead><tr><th>পণ্যের নাম</th><th>পরিমাণ</th><th>একক মূল্য</th><th>মোট মূল্য</th></tr></thead>
+<thead>
+<tr><th>পণ্যের নাম</th><th>পরিমাণ</th><th>একক মূল্য</th><th>মোট মূল্য</th></tr>
+</thead>
 <tbody>
 <tr><td>খাতা</td><td>৫</td><td>১০০ টাকা</td><td>৫০০ টাকা</td></tr>
 <tr><td>কলম</td><td>১০</td><td>১০ টাকা</td><td>১০০ টাকা</td></tr>
@@ -381,13 +640,14 @@ Data Entry হলো বিভিন্ন তথ্য নির্দিষ্
 
 <h3>নতুনদের শেখার বিষয়</h3>
 <ol>
-<li>কম্পিউটারে বাংলা ও ইংরেজি টাইপিং অনুশীলন করুন।</li>
+<li>বাংলা ও ইংরেজি টাইপিং অনুশীলন করুন।</li>
 <li>Microsoft Excel-এর Row, Column ও Cell বুঝুন।</li>
 <li>তথ্য লেখা, সাজানো ও সংশোধন শিখুন।</li>
 <li>সহজ Formula ব্যবহার অনুশীলন করুন।</li>
 <li>নিজে কয়েকটি নমুনা কাজ তৈরি করুন।</li>
 </ol>
-<p>আরও জানতে আমাদের <a class="content-link" href="freelancing.html">Freelancing গাইড</a> পড়ুন।</p>
+
+<p>আরও জানতে আমাদের <a href="freelancing.html">Freelancing গাইড</a> পড়ুন।</p>
 </section>
 
 <section class="section" id="portfolio">
@@ -397,6 +657,7 @@ Portfolio হলো নিজের দক্ষতা ও কাজের ন�
 একটি সংগ্রহ। কোনো সম্ভাব্য ক্লায়েন্ট আপনার কাজের মান
 বুঝতে চাইলে Portfolio সহায়ক হতে পারে।
 </p>
+
 <h3>Data Entry Portfolio তৈরির অনুশীলন</h3>
 <ol>
 <li>একটি কাল্পনিক দোকানের পণ্যের তালিকা তৈরি করুন।</li>
@@ -405,6 +666,7 @@ Portfolio হলো নিজের দক্ষতা ও কাজের ন�
 <li>একটি নমুনা Contact List তৈরি করুন।</li>
 <li>কাজগুলো পরিষ্কারভাবে সংরক্ষণ করুন।</li>
 </ol>
+
 <h3>অন্যান্য কাজের Portfolio</h3>
 <ul>
 <li>Graphic Design: নিজের তৈরি পোস্টার ও ব্যানার।</li>
@@ -412,8 +674,8 @@ Portfolio হলো নিজের দক্ষতা ও কাজের ন�
 <li>Web Design: নিজের তৈরি ওয়েবসাইটের নমুনা।</li>
 <li>Writing: নিজের লেখা মৌলিক আর্টিকেল।</li>
 </ul>
-<div class="notice">
-<strong>গুরুত্বপূর্ণ:</strong>
+
+<div class="warning">
 Portfolio তৈরির সময় নিজের তৈরি নমুনা ব্যবহার করুন।
 অন্যের ব্যক্তিগত তথ্য বা অনুমতি ছাড়া কোনো প্রতিষ্ঠানের
 গোপন তথ্য প্রকাশ করবেন না।
@@ -433,8 +695,7 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 <li>সময় ব্যবস্থাপনা ও দায়িত্বশীলতা।</li>
 <li>অনলাইন নিরাপত্তা সম্পর্কে ধারণা।</li>
 </ul>
-<div class="notice">
-<strong>পরামর্শ:</strong>
+<div class="highlight">
 একসঙ্গে অনেক দক্ষতা শেখার চেষ্টা না করে প্রথমে
 একটি বিষয় নির্বাচন করুন। সেটি ভালোভাবে শিখে
 তারপর পরবর্তী দক্ষতা শিখুন।
@@ -462,31 +723,31 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 কনটেন্ট তৈরি এবং ডিজিটাল সেবা প্রদানের সঙ্গে সম্পর্কিত।
 অ্যাকাউন্ট তৈরির আগে তাদের নিয়ম ও যোগ্যতা ভালোভাবে পড়ুন।
 </p>
-<div class="resource-list">
+
 <h3>ফ্রিল্যান্সিং মার্কেটপ্লেস</h3>
-<ul>
-<li><a class="content-link" href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">Fiverr — অফিসিয়াল ওয়েবসাইট</a></li>
-<li><a class="content-link" href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork — অফিসিয়াল ওয়েবসাইট</a></li>
-<li><a class="content-link" href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer">Freelancer — অফিসিয়াল ওয়েবসাইট</a></li>
-</ul>
-<h3>কনটেন্ট ও ব্লগিং</h3>
-<ul>
-<li><a class="content-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube — ভিডিও প্রকাশ</a></li>
-<li><a class="content-link" href="https://www.blogger.com/" target="_blank" rel="noopener noreferrer">Blogger — ব্লগ তৈরি</a></li>
-</ul>
-<h3>বিজ্ঞাপন ও ওয়েবসাইট</h3>
-<ul>
-<li><a class="content-link" href="https://adsense.google.com/start/" target="_blank" rel="noopener noreferrer">Google AdSense — অফিসিয়াল ওয়েবসাইট</a></li>
-<li><a class="content-link" href="https://search.google.com/search-console/" target="_blank" rel="noopener noreferrer">Google Search Console</a></li>
-</ul>
+<div class="resource-list">
+<a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">Fiverr</a>
+<a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork</a>
+<a href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer">Freelancer</a>
 </div>
-<div class="notice">
-<strong>মনে রাখবেন:</strong>
+
+<h3>কনটেন্ট ও ব্লগিং</h3>
+<div class="resource-list">
+<a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+<a href="https://www.blogger.com/" target="_blank" rel="noopener noreferrer">Blogger</a>
+</div>
+
+<h3>বিজ্ঞাপন ও ওয়েবসাইট</h3>
+<div class="resource-list">
+<a href="https://adsense.google.com/start/" target="_blank" rel="noopener noreferrer">Google AdSense</a>
+<a href="https://search.google.com/search-console/" target="_blank" rel="noopener noreferrer">Google Search Console</a>
+</div>
+
+<div class="warning">
 কোনো প্ল্যাটফর্মে অ্যাকাউন্ট তৈরি করলেই কাজ বা আয়
 নিশ্চিত হয় না। প্রতিটি প্ল্যাটফর্মের নিয়ম, ফি,
-যোগ্যতা ও পেমেন্ট পদ্ধতি আগে ভালোভাবে বুঝে নিন।
-প্ল্যাটফর্মের দেশভিত্তিক যোগ্যতা ও সেবা-প্রাপ্যতাও
-যাচাই করুন।
+যোগ্যতা ও পেমেন্ট পদ্ধতি আগে বুঝে নিন।
+দেশভিত্তিক যোগ্যতা ও সেবা-প্রাপ্যতাও যাচাই করুন।
 </div>
 </section>
 
@@ -497,24 +758,28 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 পণ্য তৈরি করা যায়। আবার কোনো নির্দিষ্ট কাজে দক্ষ
 হলে সেই সেবা অন্যদের প্রদান করা যায়।
 </p>
-<h3>নিজের তৈরি ডিজিটাল পণ্যের উদাহরণ</h3>
-<ul>
-<li>শিক্ষামূলক PDF ও ই-বুক।</li>
-<li>Excel হিসাবের Template।</li>
-<li>নিজের তৈরি ডিজাইন Template।</li>
-<li>শিক্ষামূলক নোট ও অনুশীলনপত্র।</li>
-<li>নিজের তৈরি ব্যবহারিক গাইড।</li>
-</ul>
-<h3>নিজের সেবার উদাহরণ</h3>
-<ul>
-<li>ছোট ব্যবসার জন্য ওয়েবসাইট তৈরি।</li>
-<li>ছবি সম্পাদনা ও ডিজাইন।</li>
-<li>ভিডিও সম্পাদনা।</li>
-<li>ডকুমেন্ট ও স্প্রেডশিট সাজানো।</li>
-<li>প্রাথমিক প্রযুক্তিগত সহায়তা।</li>
-</ul>
+
+<div class="cards">
+<div class="card">
+<h3>শিক্ষামূলক PDF ও ই-বুক</h3>
+<p>নিজের তৈরি মৌলিক গাইড, নোট ও অনুশীলনপত্র।</p>
+</div>
+<div class="card">
+<h3>Excel Template</h3>
+<p>হিসাব, বাজেট ও তথ্য ব্যবস্থাপনার নমুনা ফাইল।</p>
+</div>
+<div class="card">
+<h3>ডিজাইন Template</h3>
+<p>নিজের তৈরি পোস্টার, ব্যানার ও ডিজাইন টেমপ্লেট।</p>
+</div>
+<div class="card">
+<h3>নিজস্ব ডিজিটাল সেবা</h3>
+<p>ওয়েবসাইট, ছবি সম্পাদনা, ভিডিও ও ডকুমেন্টের কাজ।</p>
+</div>
+</div>
+
 <div class="example">
-<h3>নিজের ডিজিটাল পণ্য তৈরির ধাপ</h3>
+<strong>নিজের ডিজিটাল পণ্য তৈরির ধাপ</strong>
 <ol>
 <li>মানুষের কোন সমস্যার সমাধান করবেন তা নির্বাচন করুন।</li>
 <li>সেই বিষয়ে নিজের মৌলিক তথ্য সংগ্রহ ও যাচাই করুন।</li>
@@ -523,7 +788,8 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 <li>পণ্যের বিবরণ, মূল্য ও ব্যবহারের শর্ত পরিষ্কার করুন।</li>
 </ol>
 </div>
-<div class="notice">
+
+<div class="warning">
 অন্যের বই, ছবি, ডিজাইন বা সফটওয়্যার অনুমতি ছাড়া
 কপি করে নিজের পণ্য হিসেবে বিক্রি করবেন না।
 কপিরাইট ও লাইসেন্সের নিয়ম মেনে চলুন।
@@ -537,32 +803,27 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 ধীরে ধীরে একটি দক্ষতা শেখার অভ্যাস গড়ে তুলতে পারেন।
 এখানে Data Entry ও Excel-কে উদাহরণ হিসেবে নেওয়া হয়েছে।
 </p>
-<h3>প্রথম সপ্তাহ: পরিচিতি ও প্রস্তুতি</h3>
-<ul>
-<li>কম্পিউটার ও ফাইল পরিচালনা শিখুন।</li>
-<li>বাংলা ও ইংরেজি টাইপিং অনুশীলন করুন।</li>
-<li>ইমেইল ও ইন্টারনেট ব্যবহার শিখুন।</li>
-</ul>
-<h3>দ্বিতীয় সপ্তাহ: Excel শেখা</h3>
-<ul>
-<li>Microsoft Excel-এর Row, Column ও Cell বুঝুন।</li>
-<li>তথ্য সাজানো ও সাধারণ Formula অনুশীলন করুন।</li>
-<li>নিজের ভুলগুলো চিহ্নিত করে সংশোধন করুন।</li>
-</ul>
-<h3>তৃতীয় সপ্তাহ: বাস্তব অনুশীলন</h3>
-<ul>
-<li>একটি নমুনা পণ্যের তালিকা তৈরি করুন।</li>
-<li>একটি খরচের হিসাব তৈরি করুন।</li>
-<li>নিজের কাজ যাচাই করুন।</li>
-</ul>
-<h3>চতুর্থ সপ্তাহ: Portfolio প্রস্তুতি</h3>
-<ul>
-<li>নিজের কাজের নমুনা সংরক্ষণ করুন।</li>
-<li>Portfolio সাজান।</li>
-<li>ফ্রিল্যান্সিং মার্কেটপ্লেসের নিয়ম জানুন।</li>
-<li>ক্লায়েন্টের সঙ্গে যোগাযোগের পদ্ধতি শিখুন।</li>
-</ul>
-<div class="notice">
+
+<div class="cards">
+<div class="card">
+<h3>প্রথম সপ্তাহ</h3>
+<p>কম্পিউটার, ফাইল পরিচালনা, বাংলা ও ইংরেজি টাইপিং এবং ইমেইল ব্যবহার শিখুন।</p>
+</div>
+<div class="card">
+<h3>দ্বিতীয় সপ্তাহ</h3>
+<p>Excel-এর Row, Column, Cell, তথ্য সাজানো ও সাধারণ Formula অনুশীলন করুন।</p>
+</div>
+<div class="card">
+<h3>তৃতীয় সপ্তাহ</h3>
+<p>পণ্যের তালিকা, খরচের হিসাব ও কয়েকটি বাস্তব অনুশীলন তৈরি করুন।</p>
+</div>
+<div class="card">
+<h3>চতুর্থ সপ্তাহ</h3>
+<p>নিজের কাজের নমুনা সংরক্ষণ করুন, Portfolio সাজান ও মার্কেটপ্লেসের নিয়ম জানুন।</p>
+</div>
+</div>
+
+<div class="highlight">
 এই ৩০ দিনের পরিকল্পনা একটি প্রাথমিক শেখার রুটিন।
 ৩০ দিনে কাজ পাওয়া বা আয় করার নিশ্চয়তা নয়।
 প্রয়োজন অনুযায়ী সময় বাড়াতে পারেন।
@@ -582,12 +843,13 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 <li>নিজের ব্যক্তিগত ও আর্থিক তথ্য সুরক্ষিত রাখুন।</li>
 <li>অন্যের কপিরাইটযুক্ত কাজ অনুমতি ছাড়া ব্যবহার করবেন না।</li>
 </ul>
-<div class="notice">
-<strong>বিশেষ সতর্কতা:</strong>
-কোনো ব্যক্তি যদি কাজ দেওয়ার আগে ব্যক্তিগত অ্যাকাউন্টে
-টাকা পাঠাতে বলে, তাহলে আগে তার পরিচয় ও কাজের সত্যতা
-যাচাই করুন। কোনো প্ল্যাটফর্মের নিরাপদ পেমেন্ট ব্যবস্থা
-থাকলে সেটি অনুসরণ করুন।
+
+<div class="warning">
+<strong>বিশেষ সতর্কতা:</strong> কোনো ব্যক্তি যদি কাজ দেওয়ার
+আগে ব্যক্তিগত অ্যাকাউন্টে টাকা পাঠাতে বলে, তাহলে
+আগে তার পরিচয় ও কাজের সত্যতা যাচাই করুন।
+কোনো প্ল্যাটফর্মের নিরাপদ পেমেন্ট ব্যবস্থা থাকলে
+সেটি অনুসরণ করুন।
 </div>
 </section>
 
@@ -598,7 +860,6 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 প্রথমে বিনামূল্যের শিক্ষামূলক ভিডিও, সফটওয়্যারের নির্দেশিকা,
 অনুশীলন এবং নির্ভরযোগ্য ওয়েবসাইট থেকে শেখা শুরু করতে পারেন।
 </p>
-<h3>যেভাবে শেখার অভ্যাস তৈরি করবেন</h3>
 <ul>
 <li>প্রতিদিন শেখার জন্য নির্দিষ্ট সময় রাখুন।</li>
 <li>একটি বিষয় শেখার পর নিজে হাতে অনুশীলন করুন।</li>
@@ -606,7 +867,10 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 <li>নিজের অগ্রগতি নিয়মিত যাচাই করুন।</li>
 <li>শেখা বিষয় দিয়ে ছোট ছোট প্রকল্প তৈরি করুন।</li>
 </ul>
-<p>কম্পিউটার ও প্রযুক্তি বিষয়ে আরও জানতে <a class="content-link" href="technology.html">Technology পেজটি</a> পড়ুন।</p>
+<p>
+কম্পিউটার ও প্রযুক্তি বিষয়ে আরও জানতে
+<a href="technology.html">Technology পেজটি</a> পড়ুন।
+</p>
 </section>
 
 <section class="section" id="mistakes">
@@ -621,7 +885,10 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 <li>নিয়মিত অনুশীলন না করা।</li>
 <li>কাজের আগে প্রয়োজনীয় তথ্য যাচাই না করা।</li>
 </ul>
-<p>এসব ভুল এড়িয়ে চললে শেখার প্রক্রিয়া আরও গোছানো ও কার্যকর হতে পারে।</p>
+<div class="highlight">
+সফলভাবে শেখার জন্য ধৈর্য, ধারাবাহিকতা এবং
+নিজের কাজের মান উন্নত করার মানসিকতা প্রয়োজন।
+</div>
 </section>
 
 <section class="section" id="faq">
@@ -629,57 +896,81 @@ Portfolio তৈরির সময় নিজের তৈরি নমুনা
 
 <div class="faq-item">
 <h3>প্রশ্ন ১: অনলাইন আয় শুরু করতে কি অনেক টাকা লাগে?</h3>
-<p>উত্তর: সব কাজের জন্য অনেক টাকা প্রয়োজন হয় না। কিছু দক্ষতা বিনামূল্যের রিসোর্স দিয়ে শেখা যায়। তবে কম্পিউটার, ইন্টারনেট, সফটওয়্যার বা অন্যান্য প্রয়োজনীয় উপকরণের খরচ থাকতে পারে।</p>
+<p>সব কাজের জন্য অনেক টাকা প্রয়োজন হয় না। কিছু দক্ষতা বিনামূল্যের রিসোর্স দিয়ে শেখা যায়। তবে কম্পিউটার, ইন্টারনেট, সফটওয়্যার বা অন্যান্য উপকরণের খরচ থাকতে পারে।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ২: নতুনরা কি Data Entry শিখতে পারেন?</h3>
-<p>উত্তর: হ্যাঁ। টাইপিং, Excel এবং তথ্য সাজানোর মৌলিক দক্ষতা অনুশীলনের মাধ্যমে শেখা সম্ভব।</p>
+<p>হ্যাঁ। টাইপিং, Excel এবং তথ্য সাজানোর মৌলিক দক্ষতা অনুশীলনের মাধ্যমে শেখা সম্ভব।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ৩: ৩০ দিনে কি অনলাইন আয় করা সম্ভব?</h3>
-<p>উত্তর: এটি ব্যক্তির দক্ষতা, অভিজ্ঞতা, কাজের সুযোগ ও বাজারের চাহিদার ওপর নির্ভর করে। ৩০ দিনের শেখার পরিকল্পনা আয়ের নিশ্চয়তা নয়।</p>
+<p>এটি ব্যক্তির দক্ষতা, অভিজ্ঞতা, কাজের সুযোগ ও বাজারের চাহিদার ওপর নির্ভর করে। ৩০ দিনের শেখার পরিকল্পনা আয়ের নিশ্চয়তা নয়।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ৪: শুধু মোবাইল দিয়ে কি কাজ করা যায়?</h3>
-<p>উত্তর: কিছু কাজ মোবাইল দিয়ে করা সম্ভব। তবে Data Entry, Excel এবং অনেক পেশাগত কাজের জন্য কম্পিউটার বেশি সুবিধাজনক।</p>
+<p>কিছু কাজ মোবাইল দিয়ে করা সম্ভব। তবে Data Entry, Excel এবং অনেক পেশাগত কাজের জন্য কম্পিউটার বেশি সুবিধাজনক।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ৫: Portfolio কেন তৈরি করতে হয়?</h3>
-<p>উত্তর: Portfolio-তে নিজের কাজের নমুনা দেখানো যায়। এতে সম্ভাব্য ক্লায়েন্ট আপনার দক্ষতা সম্পর্কে ধারণা পেতে পারেন।</p>
+<p>Portfolio-তে নিজের কাজের নমুনা দেখানো যায়। এতে সম্ভাব্য ক্লায়েন্ট আপনার দক্ষতা সম্পর্কে ধারণা পেতে পারেন।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ৬: অনলাইন আয়ের নিশ্চয়তা আছে কি?</h3>
-<p>উত্তর: না। কোনো নির্দিষ্ট আয় নিশ্চিত নয়। দক্ষতা, অভিজ্ঞতা, কাজের মান ও সুযোগের ওপর ফলাফল নির্ভর করে।</p>
+<p>না। কোনো নির্দিষ্ট আয় নিশ্চিত নয়। দক্ষতা, অভিজ্ঞতা, কাজের মান ও সুযোগের ওপর ফলাফল নির্ভর করে।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ৭: নিজের ওয়েবসাইট থেকে কি আয় করা যায়?</h3>
-<p>উত্তর: ওয়েবসাইটে মৌলিক ও উপকারী কনটেন্ট প্রকাশ করে AdSense, Affiliate Marketing, ডিজিটাল পণ্য অথবা নিজের সেবার মাধ্যমে আয়ের সম্ভাবনা তৈরি করা যায়। তবে আয় নিশ্চিত নয়।</p>
+<p>ওয়েবসাইটে মৌলিক ও উপকারী কনটেন্ট প্রকাশ করে AdSense, Affiliate Marketing, ডিজিটাল পণ্য অথবা নিজের সেবার মাধ্যমে আয়ের সম্ভাবনা তৈরি করা যায়। তবে আয় নিশ্চিত নয়।</p>
 </div>
 
 <div class="faq-item">
 <h3>প্রশ্ন ৮: AdSense পেতে কি ওয়েবসাইটের নিয়ম মানতে হয়?</h3>
-<p>উত্তর: হ্যাঁ। Google-এর প্রযোজ্য নীতিমালা, যোগ্যতা ও ওয়েবসাইটের প্রয়োজনীয় শর্ত পূরণ করতে হয়। অনুমোদন নিশ্চিত নয়।</p>
+<p>হ্যাঁ। Google-এর প্রযোজ্য নীতিমালা, যোগ্যতা ও ওয়েবসাইটের প্রয়োজনীয় শর্ত পূরণ করতে হয়। অনুমোদন নিশ্চিত নয়।</p>
 </div>
 </section>
 
 <section class="section" id="more-learning">
 <h2>১৫. আরও শিখুন | Explore More Topics</h2>
 <p>আমাদের অন্যান্য শিক্ষামূলক পেজ থেকে সংশ্লিষ্ট বিষয়গুলো শিখতে পারেন।</p>
-<ul>
-<li><a class="content-link" href="freelancing.html">ফ্রিল্যান্সিং | Freelancing</a></li>
-<li><a class="content-link" href="digital-marketing.html">ডিজিটাল মার্কেটিং | Digital Marketing</a></li>
-<li><a class="content-link" href="technology.html">প্রযুক্তি বিষয়ক তথ্য | Technology</a></li>
-<li><a class="content-link" href="online-business.html">অনলাইন ব্যবসা | Online Business</a></li>
-<li><a class="content-link" href="education.html">শিক্ষামূলক কনটেন্ট | Education</a></li>
-<li><a class="content-link" href="website-creation.html">ওয়েবসাইট তৈরি | Website Creation</a></li>
-<li><a class="content-link" href="services.html">আমাদের সেবাসমূহ | Our Services</a></li>
-</ul>
+
+<div class="cards">
+<div class="card">
+<h3>ফ্রিল্যান্সিং</h3>
+<p>ফ্রিল্যান্সিংয়ের প্রাথমিক ধারণা ও প্রস্তুতি জানুন।</p>
+<a href="freelancing.html">বিস্তারিত পড়ুন →</a>
+</div>
+<div class="card">
+<h3>ডিজিটাল মার্কেটিং</h3>
+<p>SEO, কনটেন্ট ও অনলাইন প্রচার সম্পর্কে জানুন।</p>
+<a href="digital-marketing.html">বিস্তারিত পড়ুন →</a>
+</div>
+<div class="card">
+<h3>প্রযুক্তি</h3>
+<p>প্রযুক্তি ও ডিজিটাল দক্ষতা সম্পর্কে জানুন।</p>
+<a href="technology.html">বিস্তারিত পড়ুন →</a>
+</div>
+<div class="card">
+<h3>অনলাইন ব্যবসা</h3>
+<p>নিজস্ব অনলাইন উদ্যোগের ধারণা ও পরিকল্পনা শিখুন।</p>
+<a href="online-business.html">বিস্তারিত পড়ুন →</a>
+</div>
+<div class="card">
+<h3>শিক্ষা</h3>
+<p>নতুন দক্ষতা শেখার জন্য শিক্ষামূলক গাইড দেখুন।</p>
+<a href="education.html">বিস্তারিত পড়ুন →</a>
+</div>
+<div class="card">
+<h3>ওয়েবসাইট তৈরি</h3>
+<p>নিজের ওয়েবসাইট তৈরি ও পরিচালনা সম্পর্কে জানুন।</p>
+<a href="website-creation.html">বিস্তারিত পড়ুন →</a>
+</div>
+</div>
 </section>
 
 <section class="section" id="mission">
@@ -699,18 +990,21 @@ educational information for Bengali-speaking learners,
 helping them develop skills and explore legitimate
 career opportunities.
 </p>
+
 <div class="author-box">
 <h3>লেখক ও ওয়েবসাইট পরিচালনা</h3>
 <p><strong>Md Rifat Ahmed</strong></p>
 <p>Personal & Online Business</p>
-<p>Email: <a class="content-link" href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
-<p><a class="content-link" href="about.html">লেখক সম্পর্কে আরও জানুন</a></p>
+<p>Email:
+<a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a>
+</p>
+<a href="about.html">লেখক সম্পর্কে আরও জানুন →</a>
 </div>
 </section>
 
 <section class="section">
 <h2>গুরুত্বপূর্ণ ঘোষণা | Important Disclaimer</h2>
-<div class="notice">
+<div class="warning">
 <p>
 এই ওয়েবসাইটের তথ্য শুধুমাত্র শিক্ষামূলক ও সাধারণ
 নির্দেশনার উদ্দেশ্যে প্রকাশ করা হয়। কোনো নির্দিষ্ট
@@ -725,7 +1019,7 @@ career opportunities.
 </p>
 <p>
 Affiliate লিংক ব্যবহার করা হলে পাঠককে যথাযথভাবে
-জানানো উচিত যে সেই লিংক থেকে যোগ্য বিক্রয় হলে
+জানাতে হবে যে সেই লিংক থেকে যোগ্য বিক্রয় হলে
 কমিশন পাওয়া যেতে পারে।
 </p>
 <p class="english">
@@ -740,28 +1034,33 @@ income is guaranteed.
 <h2>শেখার পথে আমাদের সঙ্গে থাকুন</h2>
 <p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
 <p>Learn • Explore • Improve Your Skills • Get Things Done</p>
-<a href="services.html">আরও জানুন | Explore More</a>
-<a href="education.html">শিক্ষা | Education</a>
-<a href="contact.html">যোগাযোগ | Contact</a>
+<a class="btn btn-gold" href="services.html">আমাদের সেবাসমূহ</a>
+<a class="btn btn-outline" href="education.html">শিক্ষা</a>
+<a class="btn btn-outline" href="contact.html">যোগাযোগ</a>
 </section>
 
 </main>
+</div>
+</div>
 
 <footer>
-<div class="footer-links">
-<a href="index.html">Home</a>
-<a href="about.html">About Me</a>
-<a href="services.html">Services</a>
-<a href="education.html">Education</a>
-<a href="freelancing.html">Freelancing</a>
-<a href="digital-marketing.html">Digital Marketing</a>
+<p><strong>Md Rifat Ahmed – Personal & Online Business</strong></p>
+<p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+<p>
+<a href="index.html">হোম</a> |
+<a href="about.html">About</a> |
+<a href="services.html">Services</a> |
+<a href="education.html">Education</a> |
+<a href="freelancing.html">Freelancing</a> |
+<a href="digital-marketing.html">Digital Marketing</a> |
 <a href="contact.html">Contact</a>
-<a href="privacy-policy.html">Privacy Policy</a>
+</p>
+<p>
+<a href="privacy-policy.html">Privacy Policy</a> |
 <a href="terms-and-conditions.html">Terms & Conditions</a>
-</div>
-<p>Email: <a class="email" href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
+</p>
+<p>Email: <a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a></p>
 <p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
-<p>Personal & Online Business</p>
 </footer>
 
 </body>
