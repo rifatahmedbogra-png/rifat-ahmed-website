@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>কম্পিউটার প্রযুক্তি শেখার সম্পূর্ণ গাইড | Computer Technology - Md Rifat Ahmed</title>
+
+<meta name="description" content="নতুনদের জন্য বাংলায় কম্পিউটার প্রযুক্তি শেখার সহজ গাইড। কম্পিউটারের পরিচিতি, হার্ডওয়্যার, সফটওয়্যার, অপারেটিং সিস্টেম, ফাইল ব্যবস্থাপনা ও ব্যবহারিক অনুশীলন শিখুন।">
+
+<meta name="keywords" content="কম্পিউটার প্রযুক্তি, Computer Technology, Computer Learning Bangla, Hardware, Software, Windows, Computer Basics">
+
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/computer-technology.html">
+
+<style>
+:root {
+    --navy: #071d35;
+    --blue: #1769aa;
+    --light-blue: #eaf4fc;
+    --gold: #f0c040;
+    --text: #263747;
+    --muted: #657789;
+    --white: #ffffff;
+    --border: #dce6ef;
+    --bg: #f4f7fb;
+    --green: #16865b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Noto Sans Bengali", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.85;
+}
+
+a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 17px 0;
+    border-bottom: 3px solid var(--gold);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #e7eef6;
+    font-size: 14px;
+    transition: .2s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(125deg, #071d35, #123f69, #1769aa);
+    color: white;
+    padding: 75px 0 70px;
+    text-align: center;
+}
+
+.hero-label {
+    display: inline-block;
+    background: rgba(240,192,64,.15);
+    color: var(--gold);
+    border: 1px solid rgba(240,192,64,.5);
+    padding: 6px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(29px, 5vw, 46px);
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 780px;
+    margin: auto;
+    color: #e4edf7;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    margin-top: 27px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Main */
+
+main {
+    padding: 45px 0 65px;
+}
+
+.section {
+    margin-bottom: 38px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.intro-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--gold);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(7,29,53,.04);
+}
+
+.intro-box h2 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+/* Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(7,29,53,.04);
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #9bc4e6;
+}
+
+.card-icon {
+    font-size: 31px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Learning content */
+
+.lesson {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 18px;
+}
+
+.lesson h3 {
+    color: var(--blue);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.lesson p {
+    margin-bottom: 10px;
+}
+
+.lesson ul,
+.lesson ol {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+.lesson li {
+    margin-bottom: 7px;
+}
+
+.example {
+    background: var(--light-blue);
+    border-left: 4px solid var(--blue);
+    padding: 14px 17px;
+    border-radius: 7px;
+    margin-top: 13px;
+    color: #25445e;
+}
+
+/* Steps */
+
+.steps {
+    counter-reset: step;
+}
+
+.step {
+    position: relative;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px 18px 65px;
+    margin-bottom: 13px;
+}
+
+.step::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute;
+    left: 18px;
+    top: 18px;
+    width: 32px;
+    height: 32px;
+    background: var(--blue);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Notice */
+
+.notice {
+    background: #fff8e4;
+    border: 1px solid #f1d88c;
+    border-radius: 10px;
+    padding: 18px 21px;
+    margin: 18px 0;
+}
+
+.notice strong {
+    color: #805d08;
+}
+
+/* Table */
+
+.table-wrap {
+    overflow-x: auto;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: var(--navy);
+    color: white;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* FAQ */
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 17px 20px;
+    margin-bottom: 12px;
+}
+
+.faq-item h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+/* Related */
+
+.related-link {
+    display: block;
+    background: white;
+    border: 1px solid var(--border);
+    padding: 15px 18px;
+    border-radius: 9px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.related-link:hover {
+    border-color: var(--blue);
+    background: var(--light-blue);
+}
+
+/* Footer */
+
+footer {
+    background: var(--navy);
+    color: #dce7f2;
+    padding: 35px 0 20px;
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 17px;
+    margin: 17px 0;
+}
+
+.copyright {
+    border-top: 1px solid #29445e;
+    padding-top: 17px;
+    margin-top: 17px;
+    color: #aebdcb;
+    font-size: 13px;
+}
+
+@media(max-width:650px) {
+    .header-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .intro-box,
+    .lesson {
+        padding: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container header-content">
+        <a href="index.html" class="logo">Md Rifat <span>Ahmed</span></a>
+
+        <nav>
+            <a href="index.html">হোম</a>
+            <a href="about.html">আমাদের সম্পর্কে</a>
+            <a href="services.html">সেবাসমূহ</a>
+            <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+            <a href="contact.html">যোগাযোগ</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <span class="hero-label">Technology Learning Academy</span>
+
+        <h1>কম্পিউটার প্রযুক্তি শিখুন</h1>
+
+        <p>
+            Computer Technology for Beginners
+
+            <br><br>
+
+            কম্পিউটার কীভাবে কাজ করে, এর বিভিন্ন অংশের ব্যবহার,
+            সফটওয়্যার পরিচালনা এবং দৈনন্দিন কম্পিউটার ব্যবহারের
+            প্রয়োজনীয় দক্ষতা সহজ বাংলায় শিখুন।
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#start-learning" class="btn btn-gold">শেখা শুরু করুন</a>
+            <a href="#practice" class="btn btn-outline">অনুশীলন দেখুন</a>
+        </div>
+    </div>
+</section>
+
+<main class="container">
+
+    <section class="section">
+        <div class="intro-box">
+            <h2>কম্পিউটার প্রযুক্তি কী?</h2>
+
+            <p>
+                কম্পিউটার প্রযুক্তি হলো এমন একটি প্রযুক্তি যার মাধ্যমে
+                কম্পিউটার ব্যবহার করে তথ্য গ্রহণ, সংরক্ষণ, হিসাব-নিকাশ,
+                যোগাযোগ, লেখালেখি, ছবি তৈরি এবং বিভিন্ন ধরনের কাজ
+                সম্পন্ন করা যায়।
+            </p>
+
+            <p>
+                বর্তমানে শিক্ষা, ব্যবসা, অফিস, ব্যাংকিং, চিকিৎসা,
+                গবেষণা এবং ব্যক্তিগত কাজসহ প্রায় সব ক্ষেত্রেই
+                কম্পিউটার প্রযুক্তির ব্যবহার রয়েছে।
+            </p>
+
+            <div class="example">
+                <strong>সহজ উদাহরণ:</strong>
+                আপনি Microsoft Word দিয়ে একটি চিঠি লিখলেন,
+                Excel দিয়ে হিসাব করলেন এবং ইন্টারনেট ব্যবহার করে
+                সেটি ইমেইলে পাঠালেন। এই পুরো কাজের পেছনেই
+                কম্পিউটার প্রযুক্তি কাজ করছে।
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="start-learning">
+        <div class="section-heading">
+            <h2>এই অধ্যায়ে যা যা শিখবেন</h2>
+            <p>কম্পিউটার শেখার জন্য প্রয়োজনীয় মৌলিক বিষয়গুলো।</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-icon">🖥️</div>
+                <h3>কম্পিউটারের পরিচিতি</h3>
+                <p>কম্পিউটার কী, কীভাবে কাজ করে এবং কোথায় ব্যবহার হয় তা জানুন।</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⚙️</div>
+                <h3>হার্ডওয়্যার</h3>
+                <p>মনিটর, কিবোর্ড, মাউস, প্রসেসর ও অন্যান্য যন্ত্রাংশ সম্পর্কে জানুন।</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💿</div>
+                <h3>সফটওয়্যার</h3>
+                <p>কম্পিউটারের বিভিন্ন সফটওয়্যার এবং সেগুলোর ব্যবহার শিখুন।</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🪟</div>
+                <h3>অপারেটিং সিস্টেম</h3>
+                <p>Windows এবং অন্যান্য অপারেটিং সিস্টেমের কাজ বুঝুন।</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📁</div>
+                <h3>ফাইল ও ফোল্ডার</h3>
+                <p>ফাইল তৈরি, সংরক্ষণ, কপি, সরানো ও সাজানো শিখুন।</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3>কম্পিউটার নিরাপত্তা</h3>
+                <p>ভাইরাস, পাসওয়ার্ড, নিরাপদ ব্যবহার এবং তথ্য সুরক্ষা জানুন।</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>১. কম্পিউটারের প্রধান অংশগুলো</h2>
+            <p>কম্পিউটারের প্রতিটি অংশের আলাদা কাজ রয়েছে।</p>
+        </div>
+
+        <div class="lesson">
+            <h3>হার্ডওয়্যার (Hardware)</h3>
+
+            <p>
+                কম্পিউটারের যেসব অংশ আপনি চোখে দেখতে এবং হাতে
+                স্পর্শ করতে পারেন, সেগুলোকে হার্ডওয়্যার বলা হয়।
+            </p>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>যন্ত্রাংশ</th>
+                        <th>ইংরেজি নাম</th>
+                        <th>কাজ</th>
+                    </tr>
+                    <tr>
+                        <td>মনিটর</td>
+                        <td>Monitor</td>
+                        <td>লেখা, ছবি ও ফলাফল দেখায়।</td>
+                    </tr>
+                    <tr>
+                        <td>কিবোর্ড</td>
+                        <td>Keyboard</td>
+                        <td>লেখা ও নির্দেশ দেওয়ার কাজে ব্যবহৃত হয়।</td>
+                    </tr>
+                    <tr>
+                        <td>মাউস</td>
+                        <td>Mouse</td>
+                        <td>পয়েন্ট করা, ক্লিক ও নির্বাচন করা যায়।</td>
+                    </tr>
+                    <tr>
+                        <td>প্রসেসর</td>
+                        <td>Processor</td>
+                        <td>নির্দেশনা প্রক্রিয়াকরণ করে।</td>
+                    </tr>
+                    <tr>
+                        <td>র‍্যাম</td>
+                        <td>RAM</td>
+                        <td>চলমান কাজের অস্থায়ী তথ্য ধরে রাখে।</td>
+                    </tr>
+                    <tr>
+                        <td>হার্ডডিস্ক / SSD</td>
+                        <td>Storage</td>
+                        <td>ফাইল ও তথ্য সংরক্ষণ করে।</td>
+                    </tr>
+                    <tr>
+                        <td>প্রিন্টার</td>
+                        <td>Printer</td>
+                        <td>কাগজে লেখা বা ছবি ছাপায়।</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="example">
+                <strong>মনে রাখুন:</strong>
+                কিবোর্ড দিয়ে আপনি তথ্য প্রবেশ করান,
+                প্রসেসর তা প্রক্রিয়া করে এবং মনিটরে ফলাফল দেখতে পান।
+            </div>
+        </div>
+
+        <div class="lesson">
+            <h3>ইনপুট, প্রসেসিং ও আউটপুট</h3>
+
+            <p>কম্পিউটারের কাজকে সহজভাবে তিনটি ধাপে বোঝা যায়:</p>
+
+            <ol>
+                <li><strong>Input:</strong> কম্পিউটারে তথ্য বা নির্দেশ দেওয়া।</li>
+                <li><strong>Processing:</strong> দেওয়া তথ্য প্রক্রিয়াকরণ করা।</li>
+                <li><strong>Output:</strong> প্রক্রিয়াকরণের ফলাফল দেখানো বা পাওয়া।</li>
+            </ol>
+
+            <div class="example">
+                <strong>উদাহরণ:</strong>
+                ক্যালকুলেটরে ১০ + ২০ লিখলেন (Input),
+                কম্পিউটার হিসাব করল (Processing),
+                ফলাফল ৩০ দেখাল (Output)।
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>২. কম্পিউটার সফটওয়্যার কী?</h2>
+            <p>হার্ডওয়্যারকে কাজ করানোর জন্য সফটওয়্যার প্রয়োজন।</p>
+        </div>
+
+        <div class="lesson">
+            <h3>সফটওয়্যার (Software)</h3>
+
+            <p>
+                সফটওয়্যার হলো কম্পিউটারে ব্যবহৃত প্রোগ্রাম বা
+                নির্দেশনার সমষ্টি। সফটওয়্যারের মাধ্যমে আমরা
+                কম্পিউটারে বিভিন্ন কাজ করতে পারি।
+            </p>
+
+            <p>সফটওয়্যারকে সাধারণভাবে দুই ভাগে বোঝা যায়:</p>
+
+            <ul>
+                <li><strong>System Software:</strong> কম্পিউটার পরিচালনা ও নিয়ন্ত্রণে সাহায্য করে। যেমন Windows, Linux।</li>
+                <li><strong>Application Software:</strong> নির্দিষ্ট কাজ করতে সাহায্য করে। যেমন Word, Excel, ছবি সম্পাদনার সফটওয়্যার।</li>
+            </ul>
+
+            <div class="example">
+                <strong>সহজ উদাহরণ:</strong>
+                Microsoft Word দিয়ে চিঠি লেখা যায়,
+                Excel দিয়ে হিসাব করা যায় এবং ব্রাউজার দিয়ে
+                ইন্টারনেট ব্যবহার করা যায়।
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>৩. অপারেটিং সিস্টেম (Operating System)</h2>
+            <p>কম্পিউটার পরিচালনার গুরুত্বপূর্ণ ভিত্তি।</p>
+        </div>
+
+        <div class="lesson">
+            <p>
+                অপারেটিং সিস্টেম হলো এমন একটি System Software
+                যা কম্পিউটারের হার্ডওয়্যার ও সফটওয়্যারের মধ্যে
+                সমন্বয় করে এবং ব্যবহারকারীকে কম্পিউটার পরিচালনা
+                করতে সাহায্য করে।
+            </p>
+
+            <h3>কিছু পরিচিত অপারেটিং সিস্টেম</h3>
+
+            <ul>
+                <li>Microsoft Windows</li>
+                <li>Linux</li>
+                <li>macOS</li>
+                <li>ChromeOS</li>
+            </ul>
+
+            <p>
+                আপনি যখন কম্পিউটার চালু করেন, তখন অপারেটিং সিস্টেম
+                লোড হয়। এরপর আপনি বিভিন্ন সফটওয়্যার চালাতে,
+                ফাইল খুলতে এবং অন্যান্য কাজ করতে পারেন।
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>৪. ফাইল ও ফোল্ডার ব্যবস্থাপনা</h2>
+            <p>কম্পিউটারে নিজের কাজ গুছিয়ে রাখার গুরুত্বপূর্ণ দক্ষতা।</p>
+        </div>
+
+        <div class="lesson">
+            <h3>ফাইল (File) কী?</h3>
+
+            <p>
+                কম্পিউটারে সংরক্ষিত কোনো ডকুমেন্ট, ছবি, ভিডিও,
+                অডিও বা অন্যান্য তথ্যকে ফাইল বলা হয়।
+            </p>
+
+            <h3>ফোল্ডার (Folder) কী?</h3>
+
+            <p>
+                একাধিক ফাইল সুন্দরভাবে সাজিয়ে রাখার জন্য
+                ফোল্ডার ব্যবহার করা হয়।
+            </p>
+
+            <h3>প্রয়োজনীয় কাজগুলো</h3>
+
+            <ul>
+                <li>নতুন ফোল্ডার তৈরি করা।</li>
+                <li>ফাইলের নাম পরিবর্তন করা।</li>
+                <li>ফাইল কপি ও পেস্ট করা।</li>
+                <li>ফাইল এক স্থান থেকে অন্য স্থানে সরানো।</li>
+                <li>অপ্রয়োজনীয় ফাইল মুছে ফেলা।</li>
+                <li>প্রয়োজনীয় ফাইল ব্যাকআপ রাখা।</li>
+            </ul>
+
+            <div class="example">
+                <strong>ব্যবহারিক উদাহরণ:</strong>
+                আপনার কম্পিউটারে Documents নামে একটি ফোল্ডার
+                তৈরি করুন। তার ভেতরে Personal, Study এবং Work
+                নামে তিনটি ফোল্ডার বানিয়ে প্রয়োজনীয় ফাইলগুলো
+                আলাদা করে রাখুন।
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>৫. কম্পিউটার ব্যবহারের প্রয়োজনীয় দক্ষতা</h2>
+            <p>নতুনদের ধীরে ধীরে যেসব দক্ষতা শেখা উচিত।</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3>⌨️ টাইপিং</h3>
+                <p>বাংলা ও ইংরেজিতে সঠিকভাবে টাইপ করার অভ্যাস তৈরি করুন।</p>
+            </div>
+
+            <div class="card">
+                <h3>📝 ডকুমেন্ট তৈরি</h3>
+                <p>Word বা সমজাতীয় সফটওয়্যার দিয়ে চিঠি ও প্রতিবেদন তৈরি শিখুন।</p>
+            </div>
+
+            <div class="card">
+                <h3>📊 হিসাব করা</h3>
+                <p>Excel দিয়ে তালিকা, যোগ-বিয়োগ ও সাধারণ হিসাব শিখুন।</p>
+            </div>
+
+            <div class="card">
+                <h3>🌐 ইন্টারনেট ব্যবহার</h3>
+                <p>ব্রাউজার, সার্চ ইঞ্জিন ও ইমেইল ব্যবহার শিখুন।</p>
+            </div>
+
+            <div class="card">
+                <h3>📂 তথ্য সংরক্ষণ</h3>
+                <p>ফাইল গুছিয়ে রাখা এবং প্রয়োজনীয় ব্যাকআপ নেওয়া শিখুন।</p>
+            </div>
+
+            <div class="card">
+                <h3>🛠️ সমস্যা সমাধান</h3>
+                <p>সাধারণ কম্পিউটার সমস্যা শনাক্ত ও সমাধানের প্রাথমিক ধারণা নিন।</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="practice">
+        <div class="section-heading">
+            <h2>৬. হাতে-কলমে অনুশীলন</h2>
+            <p>শুধু পড়লেই হবে না, নিজে কম্পিউটারে কাজ করে দেখতে হবে।</p>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <strong>কম্পিউটার চালু ও বন্ধ করুন</strong>
+                <p>সঠিক নিয়মে কম্পিউটার চালু করুন এবং Start Menu থেকে Shut down ব্যবহার করে বন্ধ করুন।</p>
+            </div>
+
+            <div class="step">
+                <strong>একটি নতুন ফোল্ডার তৈরি করুন</strong>
+                <p>Desktop-এ মাউসের Right Click করে New থেকে Folder নির্বাচন করুন। নাম দিন Computer Practice।</p>
+            </div>
+
+            <div class="step">
+                <strong>একটি ডকুমেন্ট তৈরি করুন</strong>
+                <p>Word বা অন্য কোনো টেক্সট এডিটর খুলে নিজের নাম, তারিখ এবং পাঁচটি বাক্য লিখুন।</p>
+            </div>
+
+            <div class="step">
+                <strong>ডকুমেন্ট সংরক্ষণ করুন</strong>
+                <p>Save As ব্যবহার করে ফাইলটি Computer Practice ফোল্ডারে সংরক্ষণ করুন।</p>
+            </div>
+
+            <div class="step">
+                <strong>ফাইলটি আবার খুলুন</strong>
+                <p>ফোল্ডারে গিয়ে সংরক্ষিত ফাইলটি খুলুন এবং প্রয়োজন হলে একটি বাক্য পরিবর্তন করে আবার Save করুন।</p>
+            </div>
+        </div>
+
+        <div class="notice">
+            <strong>অনুশীলনের পরামর্শ:</strong>
+            প্রতিদিন ২০–৩০ মিনিট কম্পিউটারে হাতে-কলমে কাজ করুন।
+            নিয়মিত অনুশীলন করলে ধীরে ধীরে আত্মবিশ্বাস বাড়বে।
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>৭. কম্পিউটার নিরাপদ রাখার নিয়ম</h2>
+            <p>নিজের ডিভাইস ও তথ্য সুরক্ষিত রাখা খুবই গুরুত্বপূর্ণ।</p>
+        </div>
+
+        <div class="lesson">
+            <ul>
+                <li>বিশ্বস্ত উৎস ছাড়া সফটওয়্যার ডাউনলোড করবেন না।</li>
+                <li>অপরিচিত ইমেইল বা সন্দেহজনক লিংকে ক্লিক করবেন না।</li>
+                <li>শক্তিশালী পাসওয়ার্ড ব্যবহার করুন।</li>
+                <li>গুরুত্বপূর্ণ ফাইলের আলাদা ব্যাকআপ রাখুন।</li>
+                <li>অপারেটিং সিস্টেম ও সফটওয়্যার আপডেট রাখুন।</li>
+                <li>অন্যের সঙ্গে ব্যক্তিগত ফাইল বা পাসওয়ার্ড শেয়ার করবেন না।</li>
+                <li>কম্পিউটার পরিষ্কার ও বাতাস চলাচলের উপযোগী স্থানে রাখুন।</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>৮. কম্পিউটার শেখার জন্য গুরুত্বপূর্ণ শব্দ</h2>
+            <p>প্রযুক্তির ইংরেজি শব্দগুলোর সহজ বাংলা অর্থ।</p>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>English Term</th>
+                    <th>সহজ বাংলা অর্থ</th>
+                </tr>
+                <tr>
+                    <td>Hardware</td>
+                    <td>কম্পিউটারের স্পর্শযোগ্য যন্ত্রাংশ</td>
+                </tr>
+                <tr>
+                    <td>Software</td>
+                    <td>কম্পিউটারের প্রোগ্রাম বা নির্দেশনা</td>
+                </tr>
+                <tr>
+                    <td>Processor</td>
+                    <td>তথ্য প্রক্রিয়াকরণকারী অংশ</td>
+                </tr>
+                <tr>
+                    <td>Memory</td>
+                    <td>তথ্য ধরে রাখার ব্যবস্থা</td>
+                </tr>
+                <tr>
+                    <td>Storage</td>
+                    <td>তথ্য সংরক্ষণের জায়গা</td>
+                </tr>
+                <tr>
+                    <td>Operating System</td>
+                    <td>কম্পিউটার পরিচালনার মূল সফটওয়্যার</td>
+                </tr>
+                <tr>
+                    <td>Folder</td>
+                    <td>ফাইল সাজিয়ে রাখার জায়গা</td>
+                </tr>
+                <tr>
+                    <td>Backup</td>
+                    <td>তথ্যের অতিরিক্ত নিরাপদ কপি</td>
+                </tr>
+                <tr>
+                    <td>Update</td>
+                    <td>সফটওয়্যারের নতুন সংস্করণ বা উন্নয়ন</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>৯. সাধারণ প্রশ্ন ও উত্তর</h2>
+            <p>নতুনদের মনে তৈরি হওয়া কিছু সাধারণ প্রশ্নের উত্তর।</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>১. কম্পিউটার শিখতে কি আগে থেকে অভিজ্ঞতা প্রয়োজন?</h3>
+            <p>না। একদম নতুন হলেও কম্পিউটারের পরিচিতি, মাউস, কিবোর্ড এবং সাধারণ কাজ দিয়ে শেখা শুরু করতে পারেন।</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>২. কম্পিউটার শেখার জন্য কত সময় প্রয়োজন?</h3>
+            <p>এটি আপনার অনুশীলন ও শেখার গতির ওপর নির্ভর করে। প্রতিদিন নিয়মিত সময় দিলে ধীরে ধীরে মৌলিক দক্ষতা অর্জন করতে পারবেন।</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>৩. কম্পিউটার ছাড়া কি কম্পিউটার শেখা সম্ভব?</h3>
+            <p>বই, ভিডিও ও অনলাইন গাইড থেকে ধারণা পাওয়া সম্ভব। তবে বাস্তব দক্ষতার জন্য কম্পিউটারে হাতে-কলমে অনুশীলন করা প্রয়োজন।</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>৪. কম্পিউটার শিখে কী কী কাজ করা যায়?</h3>
+            <p>ডকুমেন্ট তৈরি, হিসাব-নিকাশ, তথ্য ব্যবস্থাপনা, ইন্টারনেট ব্যবহার, গ্রাফিক ডিজাইন, ওয়েব ডিজাইনসহ বিভিন্ন কাজের ভিত্তি তৈরি হয়।</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>৫. কম্পিউটার শেখার পর কি আয় করা সম্ভব?</h3>
+            <p>কম্পিউটার দক্ষতা বিভিন্ন পেশা ও কাজের ভিত্তি তৈরি করতে পারে। তবে শুধু কম্পিউটার শেখা মানেই আয় নিশ্চিত নয়। নির্দিষ্ট দক্ষতা, অনুশীলন, অভিজ্ঞতা ও কাজের সুযোগ প্রয়োজন।</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>১০. আরও প্রযুক্তি শিখুন</h2>
+            <p>কম্পিউটারের পাশাপাশি প্রযুক্তির অন্যান্য বিষয়ও শিখে নিন।</p>
+        </div>
+
+        <a class="related-link" href="technology.html">← প্রযুক্তি শিক্ষার মূল পেজে ফিরে যান</a>
+
+        <a class="related-link" href="internet-technology.html">🌐 ইন্টারনেট প্রযুক্তি (Internet Technology) →</a>
+
+        <a class="related-link" href="smartphone-technology.html">📱 স্মার্টফোন প্রযুক্তি (Smartphone Technology) →</a>
+
+        <a class="related-link" href="software-technology.html">💿 সফটওয়্যার প্রযুক্তি (Software Technology) →</a>
+
+        <a class="related-link" href="artificial-intelligence.html">🤖 কৃত্রিম বুদ্ধিমত্তা (Artificial Intelligence) →</a>
+
+        <a class="related-link" href="cloud-technology.html">☁️ ক্লাউড প্রযুক্তি (Cloud Technology) →</a>
+    </section>
+
+    <section class="section">
+        <div class="intro-box">
+            <h2>আপনার শেখার যাত্রা শুরু হোক আজ থেকেই</h2>
+
+            <p>
+                প্রযুক্তি শেখার সবচেয়ে ভালো উপায় হলো নিয়মিত
+                অনুশীলন করা, নতুন বিষয় সম্পর্কে জানা এবং নিজের
+                দক্ষতা ধীরে ধীরে বাড়ানো।
+            </p>
+
+            <p>
+                <strong>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</strong>
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <h3>Md Rifat Ahmed</h3>
+
+        <p>Personal & Online Business</p>
+
+        <p>Learning • Technology • Digital Skills</p>
+
+        <div class="footer-links">
+            <a href="index.html">হোম</a>
+            <a href="about.html">আমাদের সম্পর্কে</a>
+            <a href="services.html">সেবাসমূহ</a>
+            <a href="technology.html">প্রযুক্তি শিক্ষা</a>
+            <a href="contact.html">যোগাযোগ</a>
+            <a href="privacy-policy.html">গোপনীয়তা নীতি</a>
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
