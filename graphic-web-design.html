@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -36,25 +36,18 @@
  box-sizing:border-box;
 }
 
-html{
- scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth;}
 
 body{
- font-family:Arial,"Noto Sans Bengali",sans-serif;
+ font-family:Arial,"Segoe UI",sans-serif;
  background:#f5f7fb;
  color:var(--text);
  line-height:1.75;
 }
 
-a{
- text-decoration:none;
- color:inherit;
-}
+a{text-decoration:none;color:inherit;}
 
-button,input,textarea{
- font:inherit;
-}
+button,input,textarea,select{font:inherit;}
 
 /* HEADER */
 
@@ -104,9 +97,7 @@ nav a{
  transition:.3s;
 }
 
-nav a:hover{
- color:var(--gold2);
-}
+nav a:hover{color:var(--gold2);}
 
 .nav-contact{
  background:var(--gold);
@@ -119,8 +110,7 @@ nav a:hover{
 /* HERO */
 
 .hero{
- background:
- linear-gradient(115deg,rgba(7,26,48,.97),rgba(13,41,72,.93));
+ background:linear-gradient(115deg,rgba(7,26,48,.97),rgba(13,41,72,.93));
  color:white;
  padding:85px 20px 90px;
  position:relative;
@@ -164,9 +154,7 @@ nav a:hover{
  margin-bottom:20px;
 }
 
-.hero h1 span{
- color:var(--gold2);
-}
+.hero h1 span{color:var(--gold2);}
 
 .hero p{
  color:#d6e0ed;
@@ -236,9 +224,7 @@ nav a:hover{
  border-right:1px solid var(--border);
 }
 
-.trust-item:last-child{
- border:0;
-}
+.trust-item:last-child{border:0;}
 
 .trust-item strong{
  display:block;
@@ -265,7 +251,7 @@ nav a:hover{
  margin:0 auto 38px;
 }
 
-.section-heading .eyebrow{
+.eyebrow{
  color:#9a762e;
  font-weight:bold;
  font-size:13px;
@@ -288,7 +274,7 @@ nav a:hover{
 
 .search-box{
  max-width:600px;
- margin:0 auto 30px;
+ margin:0 auto 15px;
  display:flex;
  gap:10px;
 }
@@ -379,9 +365,7 @@ nav a:hover{
  margin-bottom:17px;
 }
 
-.service-card li{
- margin:4px 0;
-}
+.service-card li{margin:4px 0;}
 
 .service-tag{
  display:inline-block;
@@ -414,9 +398,7 @@ nav a:hover{
 
 /* ABOUT */
 
-.about-section{
- background:white;
-}
+.about-section{background:white;}
 
 .about-grid{
  max-width:1100px;
@@ -525,9 +507,7 @@ nav a:hover{
 
 /* WHY US */
 
-.why-section{
- background:#eaf0f6;
-}
+.why-section{background:#eaf0f6;}
 
 .why-grid{
  display:grid;
@@ -576,9 +556,7 @@ nav a:hover{
 
 /* WORK REQUEST */
 
-.request-section{
- background:white;
-}
+.request-section{background:white;}
 
 .request-box{
  max-width:760px;
@@ -609,9 +587,7 @@ nav a:hover{
  gap:15px;
 }
 
-.form-group{
- margin-bottom:15px;
-}
+.form-group{margin-bottom:15px;}
 
 .form-group label{
  display:block;
@@ -643,9 +619,7 @@ nav a:hover{
  resize:vertical;
 }
 
-.full-width{
- grid-column:1/-1;
-}
+.full-width{grid-column:1/-1;}
 
 .submit-btn{
  width:100%;
@@ -656,12 +630,9 @@ nav a:hover{
  color:white;
  font-weight:bold;
  cursor:pointer;
- transition:.3s;
 }
 
-.submit-btn:hover{
- background:var(--blue);
-}
+.submit-btn:hover{background:var(--blue);}
 
 /* FREELANCE */
 
@@ -750,9 +721,7 @@ footer{
  margin:8px 0;
 }
 
-.footer-col a:hover{
- color:var(--gold2);
-}
+.footer-col a:hover{color:var(--gold2);}
 
 .footer-bottom{
  max-width:1150px;
@@ -764,35 +733,20 @@ footer{
  font-size:12px;
 }
 
+/* RESPONSIVE */
+
 @media(max-width:900px){
- .services-grid{
-  grid-template-columns:repeat(2,1fr);
- }
- .process-grid{
-  grid-template-columns:repeat(2,1fr);
- }
- .about-grid{
-  grid-template-columns:1fr;
- }
+ .services-grid{grid-template-columns:repeat(2,1fr);}
+ .process-grid{grid-template-columns:repeat(2,1fr);}
+ .about-grid{grid-template-columns:1fr;}
 }
 
 @media(max-width:650px){
- .header-inner{
-  flex-direction:column;
- }
- nav{
-  justify-content:center;
-  gap:12px;
- }
- nav a{
-  font-size:12px;
- }
- .hero{
-  padding:65px 20px 75px;
- }
- .trust-grid{
-  grid-template-columns:1fr;
- }
+ .header-inner{flex-direction:column;}
+ nav{justify-content:center;gap:12px;}
+ nav a{font-size:12px;}
+ .hero{padding:65px 20px 75px;}
+ .trust-grid{grid-template-columns:1fr;}
  .trust-item{
   border-right:0;
   border-bottom:1px solid var(--border);
@@ -800,33 +754,17 @@ footer{
  .services-grid,
  .why-grid,
  .freelance-grid,
- .footer-inner{
-  grid-template-columns:1fr;
- }
- .process-grid{
-  grid-template-columns:1fr 1fr;
- }
- .form-grid{
-  grid-template-columns:1fr;
- }
- .full-width{
-  grid-column:auto;
- }
- .request-box{
-  padding:20px;
- }
- .about-list{
-  grid-template-columns:1fr;
- }
- .section{
-  padding:55px 17px;
- }
+ .footer-inner{grid-template-columns:1fr;}
+ .process-grid{grid-template-columns:1fr 1fr;}
+ .form-grid{grid-template-columns:1fr;}
+ .full-width{grid-column:auto;}
+ .request-box{padding:20px;}
+ .about-list{grid-template-columns:1fr;}
+ .section{padding:55px 17px;}
 }
 
 @media(max-width:380px){
- .process-grid{
-  grid-template-columns:1fr;
- }
+ .process-grid{grid-template-columns:1fr;}
 }
 </style>
 </head>
@@ -911,8 +849,8 @@ footer{
   <span class="eyebrow">OUR SERVICES</span>
   <h2>Explore Our Digital Services</h2>
   <p>
-   বিভিন্ন ডিজিটাল প্রয়োজনের জন্য আমাদের সার্ভিসগুলো
-   দেখুন। আপনার প্রয়োজন অনুযায়ী কাজের ধরন নির্বাচন করুন।
+   Discover our service categories for different digital needs.
+   Choose the type of work that best matches your requirements.
   </p>
  </div>
 
@@ -920,14 +858,14 @@ footer{
   <input
    type="search"
    id="serviceSearch"
-   placeholder="Search services... সার্ভিস খুঁজুন"
+   placeholder="Search services..."
    oninput="searchServices()"
   >
   <button onclick="searchServices()">Search</button>
  </div>
 
  <div id="searchMessage">
-  মোট ১২টি সার্ভিস বিভাগ
+  12 service categories
  </div>
 
  <div class="services-grid" id="servicesGrid">
@@ -936,7 +874,7 @@ footer{
    <div class="service-icon">🎨</div>
    <span class="service-tag">CREATIVE DESIGN</span>
    <h3>01. Graphic Design</h3>
-   <p>আকর্ষণীয় ও পরিচ্ছন্ন ভিজ্যুয়াল ডিজাইনের মাধ্যমে আপনার ব্র্যান্ড বা আইডিয়াকে উপস্থাপন।</p>
+   <p>Present your brand, business or ideas through clean, attractive and purposeful visual designs.</p>
    <ul>
     <li>Logo Design</li>
     <li>Business Card Design</li>
@@ -950,7 +888,7 @@ footer{
    <div class="service-icon">💻</div>
    <span class="service-tag">WEB SOLUTIONS</span>
    <h3>02. Web Design</h3>
-   <p>ব্যক্তিগত ও ব্যবসায়িক পরিচিতির জন্য আধুনিক এবং Responsive Website Design।</p>
+   <p>Modern and responsive website design for personal profiles, businesses and online projects.</p>
    <ul>
     <li>Personal Website</li>
     <li>Business Website</li>
@@ -964,11 +902,11 @@ footer{
    <div class="service-icon">📱</div>
    <span class="service-tag">SOCIAL MEDIA</span>
    <h3>03. Social Media Design</h3>
-   <p>সোশ্যাল মিডিয়ায় আপনার কনটেন্টকে সুন্দর ও আকর্ষণীয়ভাবে উপস্থাপনের ডিজাইন।</p>
+   <p>Visual content to help present your social media posts and promotions in an engaging way.</p>
    <ul>
     <li>Facebook Cover</li>
-    <li>Social Media Post</li>
-    <li>YouTube Thumbnail</li>
+    <li>Social Media Posts</li>
+    <li>YouTube Thumbnails</li>
     <li>Promotional Graphics</li>
    </ul>
    <a class="service-link" href="portfolio.html">View Samples →</a>
@@ -978,7 +916,7 @@ footer{
    <div class="service-icon">🖼️</div>
    <span class="service-tag">PHOTO SOLUTIONS</span>
    <h3>04. Photo Editing</h3>
-   <p>ছবির প্রয়োজন অনুযায়ী এডিটিং, পরিচ্ছন্নতা ও ভিজ্যুয়াল উন্নয়নের কাজ।</p>
+   <p>Image editing, cleanup and visual improvements according to project requirements.</p>
    <ul>
     <li>Photo Retouching</li>
     <li>Image Cropping</li>
@@ -992,11 +930,11 @@ footer{
    <div class="service-icon">📊</div>
    <span class="service-tag">OFFICE PRODUCTIVITY</span>
    <h3>05. Data Entry & Excel</h3>
-   <p>তথ্য সাজানো, স্প্রেডশিট প্রস্তুত ও সাধারণ অফিস ডেটা ব্যবস্থাপনা।</p>
+   <p>Organizing information, preparing spreadsheets and supporting basic office data tasks.</p>
    <ul>
     <li>Data Entry</li>
     <li>Excel Formatting</li>
-    <li>Basic Spreadsheet</li>
+    <li>Basic Spreadsheets</li>
     <li>Data Organization</li>
    </ul>
    <a class="service-link" href="#request">Discuss Your Project →</a>
@@ -1006,7 +944,7 @@ footer{
    <div class="service-icon">📄</div>
    <span class="service-tag">DOCUMENT SOLUTIONS</span>
    <h3>06. Document Design</h3>
-   <p>ডিজিটাল ডকুমেন্টকে পরিচ্ছন্ন, পাঠযোগ্য ও সুন্দরভাবে সাজানোর কাজ।</p>
+   <p>Clean, readable and well-organized digital documents for personal and business use.</p>
    <ul>
     <li>MS Word Formatting</li>
     <li>CV & Resume Layout</li>
@@ -1020,21 +958,21 @@ footer{
    <div class="service-icon">🔳</div>
    <span class="service-tag">QR & BARCODE</span>
    <h3>07. QR Code & Barcode</h3>
-   <p>বৈধ তথ্য ও ফাইল শেয়ারিংয়ের জন্য QR Code এবং Barcode তৈরি ও ডিজাইন।</p>
+   <p>Create and design QR codes and barcodes for legitimate information and file-sharing purposes.</p>
    <ul>
     <li>Text QR Code</li>
     <li>PDF QR Code</li>
     <li>Website QR Code</li>
     <li>Barcode Design</li>
    </ul>
-   <a class="service-link" href="https://rifatahmedbogra-png.github.io/rifora-studio/qr-studio/">Explore QR Studio →</a>
+   <a class="service-link" href="https://rifatahmedbogra-png.github.io/rifora-studio/qr-studio/" target="_blank" rel="noopener noreferrer">Explore QR Studio →</a>
   </article>
 
   <article class="service-card" data-search="digital marketing social media promotion content planning marketing">
    <div class="service-icon">📣</div>
    <span class="service-tag">DIGITAL GROWTH</span>
    <h3>08. Digital Marketing</h3>
-   <p>ডিজিটাল প্ল্যাটফর্মে কনটেন্ট ও প্রচারণার পরিকল্পনায় সহায়তা।</p>
+   <p>Support with content planning and promotional ideas for digital platforms.</p>
    <ul>
     <li>Content Planning</li>
     <li>Social Media Promotion</li>
@@ -1048,10 +986,10 @@ footer{
    <div class="service-icon">🔎</div>
    <span class="service-tag">WEBSITE VISIBILITY</span>
    <h3>09. SEO & Optimization</h3>
-   <p>ওয়েবসাইটের মৌলিক SEO এবং সার্চ ইঞ্জিনে সঠিকভাবে উপস্থাপনের প্রস্তুতি।</p>
+   <p>Basic search optimization and setup to help present websites clearly to search engines.</p>
    <ul>
     <li>Basic On-Page SEO</li>
-    <li>Meta Description</li>
+    <li>Meta Descriptions</li>
     <li>Sitemap & Robots</li>
     <li>Basic Performance Review</li>
    </ul>
@@ -1062,7 +1000,7 @@ footer{
    <div class="service-icon">🤖</div>
    <span class="service-tag">AI CREATIVE</span>
    <h3>10. AI-Based Creative Services</h3>
-   <p>AI প্রযুক্তির সহায়তায় সৃজনশীল ছবি ও ডিজাইন তৈরির কাজে সহযোগিতা।</p>
+   <p>Creative image and design support using suitable AI-assisted tools and workflows.</p>
    <ul>
     <li>AI Image Editing</li>
     <li>Background Design</li>
@@ -1076,11 +1014,11 @@ footer{
    <div class="service-icon">🛒</div>
    <span class="service-tag">ONLINE BUSINESS</span>
    <h3>11. E-commerce Design</h3>
-   <p>অনলাইন দোকানের পণ্য ও প্রচারণার জন্য প্রয়োজনীয় ডিজাইন প্রস্তুত।</p>
+   <p>Visual design support for products and promotional materials used by online shops.</p>
    <ul>
     <li>Product Image Design</li>
-    <li>Product Banner</li>
-    <li>Product Catalog</li>
+    <li>Product Banners</li>
+    <li>Product Catalogs</li>
     <li>Basic Online Shop Layout</li>
    </ul>
    <a class="service-link" href="#request">Discuss Your Project →</a>
@@ -1090,7 +1028,7 @@ footer{
    <div class="service-icon">🛠️</div>
    <span class="service-tag">WEB SUPPORT</span>
    <h3>12. Website Maintenance</h3>
-   <p>ওয়েবসাইটের সাধারণ আপডেট ও প্রয়োজনীয় কনটেন্ট পরিবর্তনে সহায়তা।</p>
+   <p>Basic website updates and content changes to keep pages organized and current.</p>
    <ul>
     <li>Basic Website Updates</li>
     <li>Content Changes</li>
@@ -1112,15 +1050,15 @@ footer{
 
    <p>
     Md Rifat Ahmed – Personal & Online Business
-    একটি ব্যক্তিগত ডিজিটাল উদ্যোগ। এখানে সৃজনশীল
-    ডিজাইন, ওয়েবসাইট, অফিস ডিজিটাল কাজ এবং
-    প্রযুক্তিনির্ভর সমাধানের ওপর গুরুত্ব দেওয়া হয়।
+    is an independent digital initiative focused on
+    creative design, websites, office productivity
+    and technology-based solutions.
    </p>
 
    <p>
-    আমাদের লক্ষ্য হলো নিয়মিত শেখা, দক্ষতা উন্নয়ন,
-    বাস্তব অনুশীলন এবং কাজের মান উন্নত করার মাধ্যমে
-    একটি নির্ভরযোগ্য ডিজিটাল সেবা প্ল্যাটফর্ম গড়ে তোলা।
+    The goal is to build practical skills, improve
+    work quality and develop useful digital services
+    through continuous learning and hands-on practice.
    </p>
 
    <div class="about-list">
@@ -1133,13 +1071,13 @@ footer{
 
   <div class="about-panel">
    <h3>Our Working Principles</h3>
-   <p>প্রতিটি কাজের ক্ষেত্রে আমরা গুরুত্ব দিই:</p>
+   <p>We give importance to the following principles in every project:</p>
    <ul>
-    <li>কাজের প্রয়োজন বুঝে নেওয়া</li>
-    <li>বাস্তবসম্মত পরিকল্পনা করা</li>
-    <li>পরিচ্ছন্ন ডিজাইন ও উপস্থাপনা</li>
-    <li>কাজের অগ্রগতি সম্পর্কে যোগাযোগ</li>
-    <li>সক্ষমতা অনুযায়ী কাজ গ্রহণ</li>
+    <li>Understanding project requirements</li>
+    <li>Preparing a realistic work plan</li>
+    <li>Clean design and presentation</li>
+    <li>Clear communication about progress</li>
+    <li>Accepting work within our capabilities</li>
    </ul>
   </div>
 
@@ -1150,7 +1088,7 @@ footer{
  <div class="section-heading">
   <span class="eyebrow">OUR PROCESS</span>
   <h2>How We Work</h2>
-  <p>একটি কাজ সম্পন্ন করার জন্য আমাদের সাধারণ কর্মপদ্ধতি।</p>
+  <p>A simple and transparent process for handling project inquiries and agreed work.</p>
  </div>
 
  <div class="process-grid">
@@ -1158,25 +1096,25 @@ footer{
   <div class="process-card">
    <div class="process-number">01</div>
    <h3>Requirement</h3>
-   <p>আপনার কাজের প্রয়োজন ও লক্ষ্য সম্পর্কে জানা।</p>
+   <p>Understand your project needs, goals and expectations.</p>
   </div>
 
   <div class="process-card">
    <div class="process-number">02</div>
    <h3>Planning</h3>
-   <p>কাজের ধরন, সময় ও সম্ভাব্য সমাধান নির্ধারণ।</p>
+   <p>Discuss the scope, timeline and a suitable approach.</p>
   </div>
 
   <div class="process-card">
    <div class="process-number">03</div>
    <h3>Development</h3>
-   <p>সম্মত পরিকল্পনা অনুযায়ী কাজ প্রস্তুত করা।</p>
+   <p>Work on the project according to the agreed plan.</p>
   </div>
 
   <div class="process-card">
    <div class="process-number">04</div>
    <h3>Delivery</h3>
-   <p>পর্যালোচনা শেষে সম্মত কাজ হস্তান্তর।</p>
+   <p>Review the completed work and deliver the agreed output.</p>
   </div>
 
  </div>
@@ -1184,44 +1122,51 @@ footer{
 
 <section class="why-section">
  <div class="section">
+
   <div class="section-heading">
    <span class="eyebrow">WHY THIS INITIATIVE</span>
    <h2>A Practical & Responsible Approach</h2>
-   <p>বিশ্বাস, স্বচ্ছতা এবং বাস্তবসম্মত কাজের ওপর আমাদের গুরুত্ব।</p>
+   <p>Our focus is on trust, transparency and realistic project commitments.</p>
   </div>
 
   <div class="why-grid">
 
    <div class="why-card">
     <h3>🎯 Clear Requirements</h3>
-    <p>কাজ শুরু করার আগে প্রয়োজন ও প্রত্যাশা পরিষ্কারভাবে বোঝার চেষ্টা।</p>
+    <p>We aim to understand the project scope and expectations before starting work.</p>
    </div>
 
    <div class="why-card">
     <h3>💡 Creative Thinking</h3>
-    <p>প্রতিটি প্রকল্পে উপযুক্ত ও ব্যবহারিক ডিজাইন ধারণার প্রয়োগ।</p>
+    <p>We look for suitable and practical design ideas for each project.</p>
    </div>
 
    <div class="why-card">
     <h3>🤝 Honest Communication</h3>
-    <p>কাজের সক্ষমতা, সীমাবদ্ধতা ও সময় সম্পর্কে পরিষ্কার যোগাযোগ।</p>
+    <p>We communicate clearly about skills, limitations, timelines and project scope.</p>
    </div>
 
   </div>
+
  </div>
 </section>
 
 <section class="section">
  <div class="portfolio-box">
+
   <span class="hero-label">OUR WORK SHOWCASE</span>
+
   <h2>Explore Our Portfolio</h2>
+
   <p>
-   আমাদের ডিজাইন, ওয়েবসাইট এবং অনুশীলনমূলক
-   প্রকল্পের নমুনা দেখতে Portfolio পেজে ভিজিট করুন।
+   Visit the Portfolio page to explore selected design,
+   website and practice-project samples.
   </p>
+
   <a class="btn btn-gold" href="portfolio.html">
    View My Portfolio →
   </a>
+
  </div>
 </section>
 
@@ -1230,33 +1175,32 @@ footer{
  <div class="section-heading">
   <span class="eyebrow">START A PROJECT</span>
   <h2>Discuss Your Work Request</h2>
-  <p>
-   আপনার প্রয়োজনের কথা লিখে ইমেইলের মাধ্যমে
-   কাজের অনুরোধ পাঠাতে পারেন।
-  </p>
+  <p>Share a few details about your project to prepare an inquiry email.</p>
  </div>
 
  <div class="request-box">
 
   <h3>Project Inquiry Form</h3>
-  <p>Fill in the details below to prepare an email request.</p>
+
+  <p>Complete the fields below. Your email application will open with a prepared message.</p>
 
   <form id="requestForm">
 
    <div class="form-grid">
 
     <div class="form-group">
-     <label for="clientName">Your Name / আপনার নাম *</label>
+     <label for="clientName">Your Name *</label>
      <input type="text" id="clientName" required placeholder="Enter your name">
     </div>
 
     <div class="form-group">
-     <label for="clientEmail">Your Email / ইমেইল *</label>
+     <label for="clientEmail">Your Email *</label>
      <input type="email" id="clientEmail" required placeholder="Enter your email">
     </div>
 
     <div class="form-group full-width">
-     <label for="serviceType">Select Service / সার্ভিস নির্বাচন *</label>
+     <label for="serviceType">Select a Service *</label>
+
      <select id="serviceType" required>
       <option value="">Choose a service</option>
       <option>Graphic Design</option>
@@ -1271,12 +1215,12 @@ footer{
       <option>AI-Based Creative Services</option>
       <option>E-commerce Design</option>
       <option>Website Maintenance</option>
-      <option>Other / অন্য কাজ</option>
+      <option>Other / General Inquiry</option>
      </select>
     </div>
 
     <div class="form-group full-width">
-     <label for="projectDetails">Project Details / কাজের বিবরণ *</label>
+     <label for="projectDetails">Project Details *</label>
      <textarea id="projectDetails" required placeholder="Describe your project and requirements..."></textarea>
     </div>
 
@@ -1290,8 +1234,8 @@ footer{
 
   <p style="margin-top:15px">
    <small>
-    এই ফর্মটি আপনার ইমেইল অ্যাপে একটি বার্তা তৈরি করবে।
-    এটি নিজে থেকে কোনো তথ্য সার্ভারে সংরক্ষণ বা পাঠায় না।
+    This form prepares an email in your email application.
+    It does not store or automatically send your information to a server.
    </small>
   </p>
 
@@ -1299,20 +1243,18 @@ footer{
 </section>
 
 <section class="section">
+
  <div class="section-heading">
   <span class="eyebrow">FREELANCE PLATFORMS</span>
-  <h2>Connect Through Freelance Platforms</h2>
-  <p>
-   অনলাইন ফ্রিল্যান্সিং সম্পর্কে জানতে এবং
-   কাজের সুযোগ খুঁজতে পরিচিত প্ল্যাটফর্মগুলো দেখুন।
-  </p>
+  <h2>Explore Freelance Platforms</h2>
+  <p>Visit these established platforms to learn about freelance work and explore opportunities.</p>
  </div>
 
  <div class="freelance-grid">
 
   <div class="freelance-card">
    <h3>Fiverr</h3>
-   <p>Creative services and freelance marketplace.</p>
+   <p>A marketplace for freelance services and creative work.</p>
    <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">
     Visit Fiverr →
    </a>
@@ -1320,7 +1262,7 @@ footer{
 
   <div class="freelance-card">
    <h3>Upwork</h3>
-   <p>Professional freelance projects and opportunities.</p>
+   <p>A platform for professional freelance projects and opportunities.</p>
    <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">
     Visit Upwork →
    </a>
@@ -1338,13 +1280,11 @@ footer{
 </section>
 
 <div class="notice">
- <strong>স্বচ্ছতা ও দায়িত্বশীলতার নোট:</strong>
- এখানে প্রদর্শিত সার্ভিস বিভাগগুলো আমাদের কাজের ক্ষেত্র ও
- পরিকল্পনা তুলে ধরে। প্রতিটি কাজ গ্রহণের আগে প্রয়োজন,
- দক্ষতা, সময় ও কাজের পরিধি যাচাই করা হবে।
- Portfolio-তে থাকা নমুনা ডিজাইন অনুশীলনমূলক বা
- ধারণাভিত্তিক হতে পারে; সেগুলোকে বাস্তব ক্লায়েন্টের কাজ
- হিসেবে দাবি করা হচ্ছে না।
+ <strong>Transparency Notice:</strong>
+ The service categories describe areas of interest and planned capabilities.
+ Every project will be reviewed before acceptance based on requirements,
+ skills, timeline and scope. Portfolio samples may include practice or
+ concept work and are not represented as client projects.
 </div>
 
 <footer>
@@ -1359,7 +1299,7 @@ footer{
     digital solutions through practical skills.
    </p>
    <p style="margin-top:12px">
-    শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
+    Learn • Discover • Improve Skills • Get Things Done
    </p>
   </div>
 
@@ -1383,8 +1323,7 @@ footer{
  </div>
 
  <div class="footer-bottom">
-  © <span id="year"></span> Md Rifat Ahmed.
-  All Rights Reserved.
+  © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
   <br>
   Professional Digital Services & Creative Solutions.
  </div>
@@ -1420,21 +1359,19 @@ function searchServices(){
 
  });
 
- if(query===""){
-  message.textContent="মোট ১২টি সার্ভিস বিভাগ";
- }else{
-  message.textContent="Found "+count+" matching service(s)";
- }
+ message.textContent=query
+  ? "Found "+count+" matching service(s)"
+  : "12 service categories";
 
  const old=document.querySelector(".no-results");
 
- if(old) old.remove();
+ if(old)old.remove();
 
  if(count===0){
 
   const empty=document.createElement("div");
   empty.className="no-results";
-  empty.textContent="দুঃখিত! কোনো সার্ভিস পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।";
+  empty.textContent="No matching services found. Try a different keyword.";
 
   document.getElementById("servicesGrid").appendChild(empty);
 
@@ -1453,8 +1390,8 @@ document.getElementById("requestForm").addEventListener("submit",function(e){
  const service=document.getElementById("serviceType").value;
  const details=document.getElementById("projectDetails").value.trim();
 
- if(!name || !email || !service || !details){
-  alert("অনুগ্রহ করে সব প্রয়োজনীয় তথ্য পূরণ করুন।");
+ if(!name||!email||!service||!details){
+  alert("Please complete all required fields.");
   return;
  }
 
