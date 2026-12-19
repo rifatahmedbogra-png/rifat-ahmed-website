@@ -3,705 +3,594 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Professional Portfolio Academy | পোর্টফোলিও তৈরি শিখুন - Md Rifat Ahmed</title>
-<meta name="description" content="শূন্য থেকে প্রফেশনাল পোর্টফোলিও তৈরি শিখুন। Personal Branding, Skills, Project Showcase, Portfolio Website, GitHub, Behance এবং Freelancing Portfolio নিয়ে সম্পূর্ণ বাংলা গাইড।">
-<meta name="keywords" content="Professional Portfolio, Portfolio Website, Freelancing Portfolio, Personal Branding, Portfolio Design, পোর্টফোলিও তৈরি">
+<meta name="theme-color" content="#071a30">
+<title>Md Rifat Ahmed | Professional Portfolio</title>
+<meta name="description" content="Md Rifat Ahmed এর Graphic Design, Web Design, Excel, Data Entry ও Digital Services Portfolio.">
 <meta name="author" content="Md Rifat Ahmed">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/portfolio.html">
-
-<meta property="og:title" content="Professional Portfolio Academy - Md Rifat Ahmed">
-<meta property="og:description" content="নিজের দক্ষতা ও কাজের নমুনা দিয়ে প্রফেশনাল পোর্টফোলিও তৈরি শিখুন।">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/portfolio.html">
 
 <style>
-:root{
---navy:#071a30;
---navy2:#102b49;
---blue:#1266a5;
---blue2:#2089ce;
---gold:#f1bd45;
---bg:#f3f7fc;
---white:#fff;
---text:#26384c;
---muted:#6b7d91;
---border:#dfe8f1;
---green:#13845c;
+:root {
+  --navy:#071a30;
+  --blue:#124779;
+  --gold:#f5bd32;
+  --white:#fff;
+  --light:#f3f6fb;
+  --text:#26364a;
+  --muted:#68788d;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-font-family:Arial,"Noto Sans Bengali",sans-serif;
-background:var(--bg);
-color:var(--text);
-line-height:1.85;
+  font-family:Arial,"Noto Sans Bengali",sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.7;
 }
-a{text-decoration:none;color:var(--blue)}
-a:hover{text-decoration:underline}
-.topbar{
-background:#041324;
-color:#dce8f5;
-text-align:center;
-padding:7px 12px;
-font-size:13px;
-}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+
 header{
-background:var(--navy);
-color:white;
-border-bottom:3px solid var(--gold);
-position:relative;
+  background:var(--navy);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 4px 15px #0002;
 }
-.nav{
-max-width:1180px;
-margin:auto;
-padding:17px 20px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
-flex-wrap:wrap;
+.navbar{
+  min-height:70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
 }
-.logo{
-font-size:21px;
-font-weight:800;
-letter-spacing:.3px;
-}
-.logo span{color:var(--gold)}
-.navlinks{
-display:flex;
-gap:18px;
-flex-wrap:wrap;
-}
-.navlinks a{color:#e5eef8;font-size:14px}
-.navlinks a:hover{color:var(--gold)}
+.logo{font-size:21px;font-weight:bold;color:var(--gold)}
+.logo span{color:white}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:14px;color:#e5edf7}
+nav a:hover{color:var(--gold)}
+
 .hero{
-background:
-radial-gradient(circle at 85% 20%,#2474ad55,transparent 30%),
-linear-gradient(125deg,#06182b,#103b66 65%,#0d588b);
-color:white;
-padding:76px 20px 90px;
-overflow:hidden;
+  background:linear-gradient(125deg,#06172b,#124779 65%,#071a30);
+  color:white;
+  padding:75px 0;
 }
-.hero-inner{
-max-width:1150px;
-margin:auto;
-display:grid;
-grid-template-columns:1.5fr .8fr;
-gap:35px;
-align-items:center;
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 330px;
+  gap:35px;
+  align-items:center;
 }
 .eyebrow{
-display:inline-block;
-border:1px solid #e8bb54;
-color:var(--gold);
-padding:5px 15px;
-border-radius:30px;
-font-size:12px;
-letter-spacing:1px;
-font-weight:bold;
+  display:inline-block;
+  color:var(--gold);
+  border:1px solid #f5bd3277;
+  border-radius:30px;
+  padding:5px 14px;
+  font-size:13px;
+  margin-bottom:16px;
 }
-.hero h1{
-font-size:39px;
-line-height:1.45;
-margin:20px 0 15px;
-}
+.hero h1{font-size:clamp(35px,5vw,55px);line-height:1.2}
 .hero h1 span{color:var(--gold)}
-.hero p{
-color:#dce9f5;
-max-width:700px;
-font-size:16px;
-}
-.actions{
-display:flex;
-gap:13px;
-flex-wrap:wrap;
-margin-top:27px;
+.hero h2{font-size:21px;font-weight:500;margin:14px 0}
+.hero p{color:#dce7f5;max-width:650px;margin-bottom:24px}
+.hero-image{
+  width:100%;
+  border:4px solid var(--gold);
+  border-radius:18px;
+  box-shadow:0 12px 35px #0005;
+  display:block;
 }
 .btn{
-display:inline-block;
-background:var(--gold);
-color:#10243a;
-font-weight:bold;
-padding:12px 23px;
-border-radius:7px;
-transition:.2s;
+  display:inline-block;
+  padding:11px 20px;
+  border-radius:8px;
+  font-weight:bold;
+  margin:5px 7px 5px 0;
 }
-.btn:hover{
-background:#ffdb7c;
-text-decoration:none;
-transform:translateY(-2px);
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-outline{border:1px solid white;color:white}
+
+.section{padding:65px 0}
+.white{background:white}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:29px;color:var(--navy)}
+.heading p{color:var(--muted);margin-top:7px}
+.line{width:65px;height:4px;background:var(--gold);margin:12px auto;border-radius:5px}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:22px;
 }
-.btn.secondary{
-background:transparent;
-border:1px solid #dce9f5;
-color:white;
+.panel{
+  background:white;
+  border:1px solid #dce5ef;
+  border-radius:14px;
+  padding:25px;
+  box-shadow:0 7px 20px #102b480c;
 }
-.hero-panel{
-background:#ffffff12;
-border:1px solid #ffffff35;
-border-radius:17px;
-padding:27px;
-backdrop-filter:blur(5px);
+.panel h3{color:var(--navy);margin-bottom:12px}
+.info{list-style:none}
+.info li{padding:8px 0;border-bottom:1px solid #e5eaf0;font-size:14px}
+.info li:last-child{border:0}
+.info strong{color:var(--blue)}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
 }
-.hero-panel h3{color:var(--gold);margin-bottom:13px}
-.hero-panel li{
-list-style:none;
-padding:8px 0;
-border-bottom:1px solid #ffffff20;
-color:#edf5ff;
+.service{
+  background:white;
+  padding:23px 15px;
+  text-align:center;
+  border:1px solid #dce5ef;
+  border-radius:13px;
 }
-.hero-panel li:last-child{border:0}
-.hero-panel li:before{
-content:"✓";
-color:var(--gold);
-font-weight:bold;
-margin-right:10px;
+.service .symbol{font-size:32px;margin-bottom:8px}
+.service h3{font-size:17px;color:var(--navy)}
+.service p{font-size:13px;color:var(--muted);margin-top:7px}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
 }
-.container{
-max-width:1120px;
-margin:35px auto;
-padding:0 18px;
+.project{
+  background:white;
+  border:1px solid #dce5ef;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 20px #102b4810;
+  transition:.2s;
 }
-.dashboard{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:14px;
-margin-top:-45px;
-position:relative;
+.project:hover{transform:translateY(-5px);box-shadow:0 12px 26px #102b4820}
+.project img{
+  display:block;
+  width:100%;
+  height:240px;
+  object-fit:contain;
+  background:#e9eef5;
+  padding:7px;
 }
-.metric{
-background:white;
-padding:20px;
-border-radius:12px;
-box-shadow:0 8px 24px #0c274315;
-border-bottom:3px solid var(--gold);
+.project-info{padding:17px}
+.project-info h3{font-size:18px;color:var(--navy);margin-bottom:6px}
+.project-info p{font-size:13px;color:var(--muted)}
+.tag{
+  display:inline-block;
+  margin-top:11px;
+  padding:4px 10px;
+  border-radius:20px;
+  background:#edf3fa;
+  color:#174a7e;
+  font-size:11px;
+  font-weight:bold;
 }
-.metric strong{
-display:block;
-font-size:23px;
-color:var(--blue);
+.note{
+  margin-top:25px;
+  padding:15px;
+  border-radius:10px;
+  background:#fff8e5;
+  border:1px solid #f4d98d;
+  color:#76530c;
+  font-size:13px;
 }
-.metric span{font-size:13px;color:var(--muted)}
-.section{
-background:white;
-padding:29px;
-border:1px solid var(--border);
-border-radius:14px;
-margin:24px 0;
-box-shadow:0 5px 20px #0d2b4708;
+
+.values{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
 }
-.section-head{
-margin-bottom:20px;
+.value{
+  background:white;
+  padding:22px;
+  border:1px solid #dce5ef;
+  border-radius:13px;
 }
-.section-head .small{
-color:var(--blue2);
-font-size:12px;
-font-weight:bold;
-letter-spacing:1px;
+.value h3{color:var(--navy);margin-bottom:7px}
+.value p{font-size:13px;color:var(--muted)}
+
+.contact{
+  background:linear-gradient(125deg,#071a30,#124779);
+  color:white;
 }
-.section h2{
-color:var(--navy);
-font-size:24px;
-line-height:1.5;
-margin:5px 0 10px;
+.contact .heading h2{color:white}
+.contact .heading p{color:#dce7f5}
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:17px;
 }
-.section h3{
-color:var(--blue);
-font-size:18px;
-margin:15px 0 7px;
+.contact-card{
+  padding:20px;
+  background:#ffffff12;
+  border:1px solid #ffffff35;
+  border-radius:12px;
+  overflow-wrap:anywhere;
 }
-.section p{margin:9px 0}
-.section ul,.section ol{padding-left:24px;margin:12px 0}
-.section li{margin:7px 0}
-.grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:15px;
-}
-.grid.two{grid-template-columns:repeat(2,1fr)}
-.card{
-background:#f7faff;
-border:1px solid var(--border);
-padding:19px;
-border-radius:11px;
-transition:.2s;
-}
-.card:hover{
-border-color:#8ebbe0;
-transform:translateY(-3px);
-}
-.card .symbol{
-width:40px;height:40px;
-background:#e5f2ff;
-border-radius:10px;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:20px;
-margin-bottom:10px;
-}
-.card h3{margin:4px 0 7px}
-.card p{font-size:14px;color:var(--muted)}
-.roadmap{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:16px;
-}
-.roadmap-item{
-display:flex;
-gap:14px;
-background:#f8fbff;
-border:1px solid var(--border);
-padding:16px;
-border-radius:10px;
-}
-.roadmap-num{
-min-width:36px;height:36px;
-background:var(--blue);
-color:white;
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-font-weight:bold;
-}
-.roadmap-item h3{margin:0 0 5px}
-.roadmap-item p{font-size:14px;color:var(--muted)}
-.callout{
-padding:17px 20px;
-background:#fff8e8;
-border-left:4px solid var(--gold);
-border-radius:7px;
-margin:18px 0;
-}
-.greenbox{
-background:#eaf8f1;
-border-left:4px solid var(--green);
-padding:17px 20px;
-border-radius:7px;
-margin:18px 0;
-}
-.example{
-background:#10253d;
-color:#e7f2ff;
-border-radius:10px;
-padding:18px;
-overflow-x:auto;
-margin:14px 0;
-font-size:13px;
-line-height:1.8;
-}
-.example code{font-family:Consolas,monospace}
-table{
-width:100%;
-border-collapse:collapse;
-margin:15px 0;
-font-size:14px;
-}
-th,td{
-border:1px solid var(--border);
-padding:11px;
-text-align:left;
-}
-th{background:#eaf3fc;color:var(--navy)}
-.resource-list{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:10px;
-}
-.resource{
-background:#f5f9fe;
-padding:13px;
-border-radius:8px;
-border:1px solid var(--border);
-}
-.resource a{font-weight:bold}
-.faq details{
-background:#f8fbff;
-border:1px solid var(--border);
-padding:14px 17px;
-border-radius:9px;
-margin:10px 0;
-}
-.faq summary{
-cursor:pointer;
-font-weight:bold;
-color:var(--navy);
-}
-.faq details p{font-size:14px;padding-top:9px}
-.final-cta{
-background:linear-gradient(120deg,#0a2745,#1266a5);
-color:white;
-padding:32px;
-border-radius:13px;
-text-align:center;
-}
-.final-cta h2{color:white}
-.final-cta p{color:#dceafa}
+.contact-card h3{color:var(--gold);margin-bottom:7px}
+.contact-card a{color:white;text-decoration:underline;text-decoration-color:var(--gold)}
+.center{text-align:center;margin-top:25px}
+
 footer{
-background:#041324;
-color:#dce8f5;
-text-align:center;
-padding:30px 15px;
-margin-top:45px;
+  background:#041020;
+  color:#bac8d8;
+  text-align:center;
+  padding:24px 12px;
+  font-size:13px;
 }
-footer strong{color:white}
-footer a{color:var(--gold)}
-footer p{margin:5px}
+footer strong{color:var(--gold)}
+
 @media(max-width:850px){
-.hero-inner{grid-template-columns:1fr}
-.dashboard{grid-template-columns:repeat(2,1fr)}
-.grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr 260px}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
-.hero{padding:55px 18px 75px}
-.hero h1{font-size:29px}
-.dashboard{grid-template-columns:1fr 1fr}
-.grid,.grid.two,.roadmap,.resource-list{grid-template-columns:1fr}
-.section{padding:19px}
-.section h2{font-size:21px}
-.nav{justify-content:center}
-.navlinks{justify-content:center;gap:12px}
-.metric{padding:14px}
-.metric strong{font-size:20px}
+  .navbar{flex-direction:column;padding:13px 0}
+  nav{justify-content:center;gap:12px}
+  nav a{font-size:12px}
+  .hero{padding:45px 0}
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero-image{max-width:300px;margin:auto}
+  .about-grid,.gallery,.values,.contact-grid{grid-template-columns:1fr}
+  .section{padding:45px 0}
+  .heading h2{font-size:24px}
+  .project img{height:220px}
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
-শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
-</div>
-
 <header>
-<div class="nav">
-<div class="logo">Md Rifat <span>Ahmed</span></div>
-<nav class="navlinks">
-<a href="index.html">হোম</a>
-<a href="about.html">আমাদের সম্পর্কে</a>
-<a href="services.html">সেবাসমূহ</a>
-<a href="freelancing.html">ফ্রিল্যান্সিং</a>
-<a href="contact.html">যোগাযোগ</a>
-</nav>
-</div>
+  <div class="container navbar">
+    <a href="#home" class="logo">Rifat <span>Portfolio</span></a>
+    <nav>
+      <a href="#home">হোম</a>
+      <a href="#about">পরিচিতি</a>
+      <a href="#services">সার্ভিস</a>
+      <a href="#portfolio">কাজের নমুনা</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+  </div>
 </header>
 
-<section class="hero">
-<div class="hero-inner">
-<div>
-<span class="eyebrow">PROFESSIONAL LEARNING ACADEMY</span>
-<h1>আপনার দক্ষতাকে তুলে ধরুন একটি <span>Professional Portfolio</span>-তে</h1>
-<p>
-আপনি কী জানেন, কী কাজ করতে পারেন এবং কী তৈরি করেছেন—
-সবকিছু সুন্দরভাবে উপস্থাপন করার কৌশল শিখুন।
-নিজের পেশাগত পরিচিতি তৈরি করুন ধাপে ধাপে।
-</p>
-<div class="actions">
-<a class="btn" href="#roadmap">শেখা শুরু করুন →</a>
-<a class="btn secondary" href="#practice">প্র্যাকটিক্যাল অনুশীলন</a>
-</div>
-</div>
-<div class="hero-panel">
-<h3>এই কোর্সে যা শিখবেন</h3>
-<ul>
-<li>Personal Branding</li>
-<li>Skills Presentation</li>
-<li>Project Showcase</li>
-<li>Portfolio Website</li>
-<li>Online Portfolio Publishing</li>
-<li>Freelancing Portfolio</li>
-</ul>
-</div>
-</div>
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">WELCOME TO MY PORTFOLIO</span>
+      <h1>Md <span>Rifat Ahmed</span></h1>
+      <h2>Digital Services & Creative Work</h2>
+      <p>
+        স্বাগতম আমার পেশাদার পোর্টফোলিওতে।
+        এখানে আমার ডিজিটাল কাজের নমুনা, ডিজাইন ধারণা,
+        ওয়েব ডিজাইন এবং অফিস-সম্পর্কিত কাজের পরিচিতি
+        দেখতে পারবেন। আমি নিয়মিত নতুন দক্ষতা শিখছি
+        এবং অনুশীলনের মাধ্যমে কাজের মান উন্নত করছি।
+      </p>
+      <a href="#portfolio" class="btn btn-gold">কাজের নমুনা দেখুন</a>
+      <a href="#contact" class="btn btn-outline">যোগাযোগ করুন</a>
+    </div>
+
+    <div>
+      <img class="hero-image"
+        src="images/profile-design.jpg"
+        alt="Md Rifat Ahmed Portfolio Profile">
+    </div>
+  </div>
 </section>
 
-<main class="container">
+<section class="section white" id="about">
+  <div class="container">
+    <div class="heading">
+      <h2>About Me | আমার পরিচিতি</h2>
+      <div class="line"></div>
+      <p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+    </div>
 
-<div class="dashboard">
-<div class="metric"><strong>০১</strong><span>প্রাথমিক ধারণা</span></div>
-<div class="metric"><strong>০২</strong><span>ধাপে ধাপে শেখা</span></div>
-<div class="metric"><strong>০৩</strong><span>বাস্তব অনুশীলন</span></div>
-<div class="metric"><strong>০৪</strong><span>নিজের Portfolio</span></div>
-</div>
+    <div class="about-grid">
+      <div class="panel">
+        <h3>আমি Md Rifat Ahmed</h3>
+        <p>
+          আমি একজন আগ্রহী শিক্ষার্থী ও নতুন ডিজিটাল সার্ভিস
+          প্রদানকারী। Graphic Design, Web Design, Excel,
+          Data Entry এবং বাংলা ও ইংরেজি টাইপিং বিষয়ে
+          নিজের দক্ষতা উন্নয়নে কাজ করছি।
+        </p>
+        <br>
+        <p>
+          প্রতিটি কাজের নির্দেশনা ভালোভাবে বোঝা, কাজ যাচাই করা,
+          দায়িত্বশীল থাকা এবং নতুন কিছু শেখাকে গুরুত্ব দিই।
+          আমার লক্ষ্য হলো ধীরে ধীরে বাস্তব কাজের অভিজ্ঞতা অর্জন করা।
+        </p>
+      </div>
 
-<section class="section">
-<div class="section-head">
-<span class="small">WELCOME TO PORTFOLIO ACADEMY</span>
-<h2>পোর্টফোলিও কী এবং কেন প্রয়োজন?</h2>
-</div>
-<p>
-পোর্টফোলিও হলো আপনার দক্ষতা, কাজের নমুনা, সম্পন্ন করা প্রজেক্ট এবং পেশাগত পরিচিতির একটি সুসংগঠিত উপস্থাপনা। এটি দেখে একজন সম্ভাব্য ক্লায়েন্ট, নিয়োগকর্তা বা সহযোগী আপনার কাজ সম্পর্কে ধারণা পেতে পারেন।
-</p>
-<p>
-উদাহরণ হিসেবে, আপনি যদি Graphic Design জানেন, তাহলে নিজের তৈরি লোগো, ব্যানার, পোস্টার ও সোশ্যাল মিডিয়া ডিজাইনের নমুনা পোর্টফোলিওতে রাখতে পারেন।
-</p>
-<div class="callout">
-<strong>Professional Tip:</strong> পোর্টফোলিও শুধু সুন্দর ডিজাইন নয়। এটি আপনার বাস্তব দক্ষতা, কাজের মান এবং পেশাগত বিশ্বাসযোগ্যতা তুলে ধরার একটি মাধ্যম।
-</div>
+      <div class="panel">
+        <h3>Portfolio Information</h3>
+        <ul class="info">
+          <li><strong>Name:</strong> Md Rifat Ahmed</li>
+          <li><strong>Brand:</strong> Rifat Tools & Documents</li>
+          <li><strong>Location:</strong> Bangladesh</li>
+          <li><strong>Language:</strong> বাংলা ও English</li>
+          <li><strong>Work:</strong> Digital Services</li>
+          <li><strong>Portfolio:</strong> Sample Projects</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section">
-<div class="section-head">
-<span class="small">WHY PORTFOLIO MATTERS</span>
-<h2>একটি ভালো পোর্টফোলিওর গুরুত্ব</h2>
-</div>
-<div class="grid">
-<div class="card"><div class="symbol">🎯</div><h3>দক্ষতার পরিচয়</h3><p>নিজের কাজের নমুনা দিয়ে আপনি কী করতে পারেন তা দেখাতে পারবেন।</p></div>
-<div class="card"><div class="symbol">🤝</div><h3>বিশ্বাসযোগ্যতা</h3><p>প্রাসঙ্গিক কাজের উদাহরণ সম্ভাব্য ক্লায়েন্টের আস্থা অর্জনে সাহায্য করে।</p></div>
-<div class="card"><div class="symbol">💼</div><h3>ক্যারিয়ার উন্নয়ন</h3><p>চাকরি, ইন্টার্নশিপ ও ফ্রিল্যান্সিংয়ের আবেদনে কাজের নমুনা দেখাতে পারবেন।</p></div>
-<div class="card"><div class="symbol">🌐</div><h3>অনলাইন পরিচিতি</h3><p>নিজের কাজ একটি ওয়েবসাইট বা উপযুক্ত প্ল্যাটফর্মে উপস্থাপন করতে পারবেন।</p></div>
-<div class="card"><div class="symbol">📈</div><h3>দক্ষতার অগ্রগতি</h3><p>পুরোনো ও নতুন কাজ তুলনা করে নিজের উন্নতি বুঝতে পারবেন।</p></div>
-<div class="card"><div class="symbol">⭐</div><h3>নিজস্ব ব্র্যান্ড</h3><p>একটি সুসংগঠিত পরিচিতি আপনার পেশাগত অবস্থান তুলে ধরতে সাহায্য করে।</p></div>
-</div>
+<section class="section" id="services">
+  <div class="container">
+    <div class="heading">
+      <h2>My Services | আমার কাজের বিভাগ</h2>
+      <div class="line"></div>
+      <p>আমার আগ্রহ ও অনুশীলনের ক্ষেত্রসমূহ</p>
+    </div>
+
+    <div class="services">
+      <div class="service">
+        <div class="symbol">🎨</div>
+        <h3>Graphic Design</h3>
+        <p>Social Media Post, Banner, Poster ও Logo Design ধারণা।</p>
+      </div>
+
+      <div class="service">
+        <div class="symbol">💻</div>
+        <h3>Web Design</h3>
+        <p>HTML, CSS ও Responsive Webpage Design।</p>
+      </div>
+
+      <div class="service">
+        <div class="symbol">📊</div>
+        <h3>Excel & Data Entry</h3>
+        <p>Spreadsheet, Data Organization ও সাধারণ রিপোর্ট।</p>
+      </div>
+
+      <div class="service">
+        <div class="symbol">📝</div>
+        <h3>Typing & Documents</h3>
+        <p>বাংলা ও ইংরেজি টাইপিং এবং Document Formatting।</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section" id="roadmap">
-<div class="section-head">
-<span class="small">YOUR LEARNING ROADMAP</span>
-<h2>শূন্য থেকে প্রফেশনাল পোর্টফোলিও তৈরির ধাপ</h2>
-<p>প্রতিটি ধাপ মনোযোগ দিয়ে সম্পন্ন করুন।</p>
-</div>
-<div class="roadmap">
-<div class="roadmap-item"><div class="roadmap-num">১</div><div><h3>নিজের কাজের ক্ষেত্র নির্বাচন</h3><p>Data Entry, Excel, Graphic Design, Web Design বা অন্য দক্ষতার ক্ষেত্র নির্ধারণ করুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">২</div><div><h3>Personal Branding</h3><p>নিজের নাম, কাজের পরিচয় ও পেশাগত লক্ষ্য সংক্ষেপে উপস্থাপন করুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">৩</div><div><h3>Skills Presentation</h3><p>যেসব দক্ষতা বাস্তবে অর্জন করেছেন সেগুলো সঠিকভাবে লিখুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">৪</div><div><h3>Project Development</h3><p>নিজের দক্ষতা অনুযায়ী কিছু বাস্তব বা অনুশীলনমূলক প্রজেক্ট তৈরি করুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">৫</div><div><h3>Project Showcase</h3><p>প্রতিটি কাজের ছবি, বিবরণ, ব্যবহৃত টুল ও ফলাফল সাজিয়ে উপস্থাপন করুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">৬</div><div><h3>Portfolio Design</h3><p>সহজ নেভিগেশন, পরিষ্কার লেখা এবং মোবাইল উপযোগী ডিজাইন ব্যবহার করুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">৭</div><div><h3>Online Publishing</h3><p>GitHub Pages বা উপযুক্ত প্ল্যাটফর্মে পোর্টফোলিও প্রকাশ করুন।</p></div></div>
-<div class="roadmap-item"><div class="roadmap-num">৮</div><div><h3>Review & Improvement</h3><p>লিংক, বানান, ডিজাইন ও কাজের নমুনা নিয়মিত পরীক্ষা ও উন্নত করুন।</p></div></div>
-</div>
-</section>
+<section class="section white" id="portfolio">
+  <div class="container">
+    <div class="heading">
+      <h2>My Portfolio | কাজের নমুনা</h2>
+      <div class="line"></div>
+      <p>আমার তৈরি ও অনুশীলন করা ডিজাইনের নমুনা</p>
+    </div>
 
-<section class="section">
-<div class="section-head">
-<span class="small">PORTFOLIO STRUCTURE</span>
-<h2>একটি প্রফেশনাল পোর্টফোলিওতে যা যা থাকবে</h2>
-</div>
-<table>
-<tr><th>বিভাগ</th><th>বিষয়বস্তু</th><th>উদ্দেশ্য</th></tr>
-<tr><td>Home</td><td>নাম ও সংক্ষিপ্ত পরিচিতি</td><td>প্রথম পরিচয়</td></tr>
-<tr><td>About Me</td><td>নিজের সম্পর্কে ও লক্ষ্য</td><td>ব্যক্তিগত পরিচিতি</td></tr>
-<tr><td>Skills</td><td>দক্ষতা ও টুলস</td><td>সক্ষমতা তুলে ধরা</td></tr>
-<tr><td>Projects</td><td>কাজের নমুনা</td><td>বাস্তব কাজ দেখানো</td></tr>
-<tr><td>Experience</td><td>প্রাসঙ্গিক অভিজ্ঞতা</td><td>কাজের ইতিহাস</td></tr>
-<tr><td>Education</td><td>শিক্ষা ও প্রশিক্ষণ</td><td>শিক্ষাগত পরিচয়</td></tr>
-<tr><td>Contact</td><td>যোগাযোগের মাধ্যম</td><td>যোগাযোগের সুযোগ</td></tr>
-</table>
-</section>
+    <div class="gallery">
 
-<section class="section">
-<div class="section-head">
-<span class="small">PORTFOLIO IDEAS</span>
-<h2>বিভিন্ন দক্ষতার জন্য কী ধরনের কাজ দেখাবেন?</h2>
-</div>
-<div class="grid two">
-<div class="card">
-<h3>📊 Data Entry & Excel</h3>
-<ul>
-<li>পরিষ্কারভাবে সাজানো Spreadsheet</li>
-<li>Data Cleaning নমুনা</li>
-<li>Excel Formula ও Report</li>
-<li>PDF থেকে Excel অনুশীলন</li>
-</ul>
-</div>
-<div class="card">
-<h3>🎨 Graphic Design</h3>
-<ul>
-<li>Logo Design</li>
-<li>Social Media Post</li>
-<li>Poster ও Banner</li>
-<li>Business Card</li>
-</ul>
-</div>
-<div class="card">
-<h3>💻 Web Design</h3>
-<ul>
-<li>Personal Website</li>
-<li>HTML ও CSS Project</li>
-<li>Responsive Web Page</li>
-<li>GitHub Project Link</li>
-</ul>
-</div>
-<div class="card">
-<h3>✍️ Content Writing</h3>
-<ul>
-<li>নিজের লেখা Article</li>
-<li>Blog Post</li>
-<li>Product Description</li>
-<li>SEO Content Sample</li>
-</ul>
-</div>
-</div>
-</section>
+      <article class="project">
+        <img src="images/profile-design.jpg" alt="Personal Branding Design">
+        <div class="project-info">
+          <h3>Personal Branding</h3>
+          <p>Md Rifat Ahmed-এর ব্যক্তিগত পরিচিতি ও ব্র্যান্ডিং ডিজাইন।</p>
+          <span class="tag">Branding Sample</span>
+        </div>
+      </article>
 
-<section class="section">
-<div class="section-head">
-<span class="small">PRACTICAL WEB DESIGN</span>
-<h2>নিজের Portfolio Website তৈরির HTML নমুনা</h2>
-<p>নিচের কোডটি একটি সাধারণ Portfolio Page-এর প্রাথমিক কাঠামো।</p>
-</div>
-<div class="example"><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="en"&gt;
-&lt;head&gt;
-&lt;meta charset="UTF-8"&gt;
-&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-&lt;title&gt;My Professional Portfolio&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
+      <article class="project">
+        <img src="images/graphic-design.jpg" alt="Graphic Design Sample">
+        <div class="project-info">
+          <h3>Graphic Design</h3>
+          <p>ব্যবসায়িক প্রচারণা ও সোশ্যাল মিডিয়া ডিজাইনের নমুনা।</p>
+          <span class="tag">Graphic Design Sample</span>
+        </div>
+      </article>
 
-&lt;h1&gt;Hello, I am Your Name&lt;/h1&gt;
-&lt;p&gt;I am a Beginner Web Designer.&lt;/p&gt;
+      <article class="project">
+        <img src="images/web-design.jpg" alt="Web Design Sample">
+        <div class="project-info">
+          <h3>Website Design</h3>
+          <p>আধুনিক ওয়েবসাইট লেআউট ও ডিজাইন ধারণা।</p>
+          <span class="tag">Web Design Sample</span>
+        </div>
+      </article>
 
-&lt;h2&gt;About Me&lt;/h2&gt;
-&lt;p&gt;Write your professional introduction here.&lt;/p&gt;
+      <article class="project">
+        <img src="images/excel-design.jpg" alt="Excel Data Entry Sample">
+        <div class="project-info">
+          <h3>Excel & Data Entry</h3>
+          <p>তথ্য সাজানো ও সাধারণ রিপোর্টের নমুনা।</p>
+          <span class="tag">Excel Sample</span>
+        </div>
+      </article>
 
-&lt;h2&gt;My Skills&lt;/h2&gt;
-&lt;p&gt;HTML, CSS, Excel&lt;/p&gt;
+      <article class="project">
+        <img src="images/logo-design.png" alt="Logo Design Sample">
+        <div class="project-info">
+          <h3>Logo Design</h3>
+          <p>ব্র্যান্ড পরিচিতির জন্য লোগো ডিজাইনের ধারণা।</p>
+          <span class="tag">Logo Sample</span>
+        </div>
+      </article>
 
-&lt;h2&gt;My Projects&lt;/h2&gt;
-&lt;p&gt;Project One - My First Website&lt;/p&gt;
+      <article class="project">
+        <img src="images/business-card.png" alt="Business Card Sample">
+        <div class="project-info">
+          <h3>Business Card</h3>
+          <p>ব্যক্তিগত ও ব্যবসায়িক পরিচিতির কার্ড ডিজাইন।</p>
+          <span class="tag">Business Card Sample</span>
+        </div>
+      </article>
 
-&lt;h2&gt;Contact&lt;/h2&gt;
-&lt;p&gt;your-email@example.com&lt;/p&gt;
+      <article class="project">
+        <img src="images/facebook-cover.png" alt="Facebook Cover Design">
+        <div class="project-info">
+          <h3>Facebook Cover</h3>
+          <p>সোশ্যাল মিডিয়া পেজের কভার ডিজাইনের নমুনা।</p>
+          <span class="tag">Social Media Sample</span>
+        </div>
+      </article>
 
-&lt;/body&gt;
-&lt;/html&gt;</code></div>
-<div class="callout">
-এই কোডটি শেখার নমুনা। নিজের পরিচিতি, দক্ষতা ও প্রজেক্টের তথ্য দিয়ে পরিবর্তন করে ব্যবহার করবেন।
-</div>
-</section>
+      <article class="project">
+        <img src="images/youtube-thumbnail.png" alt="YouTube Thumbnail Sample">
+        <div class="project-info">
+          <h3>YouTube Thumbnail</h3>
+          <p>ভিডিও প্রচারণার জন্য থাম্বনেইল ডিজাইন।</p>
+          <span class="tag">Thumbnail Sample</span>
+        </div>
+      </article>
 
-<section class="section">
-<div class="section-head">
-<span class="small">TOOLS & PLATFORMS</span>
-<h2>পোর্টফোলিও তৈরির প্রয়োজনীয় অনলাইন রিসোর্স</h2>
-</div>
-<div class="resource-list">
-<div class="resource"><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a><p>কোড ও প্রজেক্ট সংরক্ষণ</p></div>
-<div class="resource"><a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages ↗</a><p>স্ট্যাটিক ওয়েবসাইট প্রকাশ</p></div>
-<div class="resource"><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance ↗</a><p>ডিজাইন কাজ উপস্থাপন</p></div>
-<div class="resource"><a href="https://www.canva.com/" target="_blank" rel="noopener">Canva ↗</a><p>ডিজাইন ও প্রেজেন্টেশন</p></div>
-<div class="resource"><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a><p>পেশাগত পরিচিতি</p></div>
-<div class="resource"><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs ↗</a><p>ওয়েব ডেভেলপমেন্ট শেখা</p></div>
-</div>
-</section>
+      <article class="project">
+        <img src="images/restaurant-design.png" alt="Restaurant Promotion Design">
+        <div class="project-info">
+          <h3>Restaurant Promotion</h3>
+          <p>রেস্টুরেন্ট ও খাবারের বিজ্ঞাপনের ডিজাইন ধারণা।</p>
+          <span class="tag">Advertisement Sample</span>
+        </div>
+      </article>
 
-<section class="section">
-<div class="section-head">
-<span class="small">FREELANCING APPLICATION</span>
-<h2>ফ্রিল্যান্সিংয়ে পোর্টফোলিও কীভাবে ব্যবহার করবেন?</h2>
-</div>
-<ol>
-<li>নিজের কাজের ক্ষেত্রের সঙ্গে সম্পর্কিত নমুনা তৈরি করুন।</li>
-<li>প্রতিটি প্রজেক্টের কাজ ও উদ্দেশ্য ব্যাখ্যা করুন।</li>
-<li>পোর্টফোলিওর লিংক প্রোফাইলে যুক্ত করুন, যদি প্ল্যাটফর্ম অনুমতি দেয়।</li>
-<li>ক্লায়েন্টের কাজের সঙ্গে সম্পর্কিত নমুনা দেখান।</li>
-<li>প্রতিটি আবেদনে একই সাধারণ লেখা ব্যবহার না করে কাজ অনুযায়ী উপস্থাপন করুন।</li>
-</ol>
-<div class="callout">
-<strong>সতর্কতা:</strong> পোর্টফোলিওতে ভুয়া অভিজ্ঞতা, বানানো ক্লায়েন্টের নাম বা অন্যের কাজ নিজের বলে দেখাবেন না। অনুশীলনের কাজ হলে সেটিকে Practice Project হিসেবে উল্লেখ করবেন।
-</div>
-</section>
+      <article class="project">
+        <img src="images/ecommerce-design.png" alt="E-commerce Design Sample">
+        <div class="project-info">
+          <h3>E-commerce Promotion</h3>
+          <p>অনলাইন শপ ও পণ্য প্রচারণার ডিজাইন নমুনা।</p>
+          <span class="tag">E-commerce Sample</span>
+        </div>
+      </article>
 
-<section class="section" id="practice">
-<div class="section-head">
-<span class="small">YOUR PRACTICAL CHALLENGE</span>
-<h2>৭ দিনের Portfolio Development Plan</h2>
-</div>
-<table>
-<tr><th>দিন</th><th>শেখার বিষয়</th><th>কাজ</th></tr>
-<tr><td>দিন ১</td><td>Portfolio পরিচিতি</td><td>কাজের ক্ষেত্র নির্বাচন</td></tr>
-<tr><td>দিন ২</td><td>Personal Branding</td><td>নিজের পরিচিতি লেখা</td></tr>
-<tr><td>দিন ৩</td><td>Skills Presentation</td><td>দক্ষতার তালিকা তৈরি</td></tr>
-<tr><td>দিন ৪</td><td>Project Development</td><td>দুটি কাজের নমুনা তৈরি</td></tr>
-<tr><td>দিন ৫</td><td>Portfolio Design</td><td>পোর্টফোলিও সাজানো</td></tr>
-<tr><td>দিন ৬</td><td>Publishing</td><td>অনলাইনে প্রকাশের অনুশীলন</td></tr>
-<tr><td>দিন ৭</td><td>Review</td><td>ভুল সংশোধন ও উন্নয়ন</td></tr>
-</table>
-<div class="greenbox">
-<strong>সপ্তাহের লক্ষ্য:</strong> নিজের দক্ষতার সঙ্গে সম্পর্কিত একটি প্রাথমিক Portfolio তৈরি ও পরীক্ষা করা।
-</div>
+      <article class="project">
+        <img src="images/qr-barcode-design.png" alt="QR and Barcode Design">
+        <div class="project-info">
+          <h3>QR & Barcode Design</h3>
+          <p>QR Code ও Barcode সম্পর্কিত ডিজাইন নমুনা।</p>
+          <span class="tag">Digital Tool Sample</span>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="note">
+      <strong>Portfolio Note:</strong>
+      এখানে প্রদর্শিত ছবিগুলো পরিচিতি, অনুশীলন ও ধারণাভিত্তিক
+      নমুনা হিসেবে দেখানো হয়েছে। এগুলো বাস্তব ক্লায়েন্টের
+      সম্পন্ন কাজ হিসেবে দাবি করা হচ্ছে না।
+    </div>
+  </div>
 </section>
 
 <section class="section">
-<div class="section-head">
-<span class="small">PROFESSIONAL CHECKLIST</span>
-<h2>প্রকাশের আগে যাচাই করুন</h2>
-</div>
-<ul>
-<li>নাম ও পরিচিতি সঠিক আছে কি না।</li>
-<li>দক্ষতার তথ্য বাস্তবসম্মত কি না।</li>
-<li>প্রজেক্টের নমুনা নিজের তৈরি কি না।</li>
-<li>সব লিংক ঠিকভাবে কাজ করছে কি না।</li>
-<li>মোবাইল ও কম্পিউটারে পেজ সুন্দর দেখাচ্ছে কি না।</li>
-<li>বানান ও লেখার ভুল সংশোধন করা হয়েছে কি না।</li>
-<li>ব্যক্তিগত বা গোপন তথ্য প্রকাশ করা হয়নি কি না।</li>
-<li>যোগাযোগের তথ্য নিরাপদ ও সঠিক কি না।</li>
-</ul>
+  <div class="container">
+    <div class="heading">
+      <h2>My Work Principles | আমার কাজের নীতি</h2>
+      <div class="line"></div>
+      <p>প্রতিটি কাজের ক্ষেত্রে আমার লক্ষ্য</p>
+    </div>
+
+    <div class="values">
+      <div class="value">
+        <h3>✓ দায়িত্বশীলতা</h3>
+        <p>কাজের নির্দেশনা বুঝে সতর্কতার সঙ্গে কাজ করার চেষ্টা।</p>
+      </div>
+      <div class="value">
+        <h3>✓ যোগাযোগ</h3>
+        <p>কাজের প্রয়োজন ও অগ্রগতি সম্পর্কে পরিষ্কার যোগাযোগ।</p>
+      </div>
+      <div class="value">
+        <h3>✓ শেখার মানসিকতা</h3>
+        <p>নতুন দক্ষতা শেখা ও কাজের মান উন্নত করার চেষ্টা।</p>
+      </div>
+      <div class="value">
+        <h3>✓ কাজ যাচাই</h3>
+        <p>জমা দেওয়ার আগে কাজ পরীক্ষা ও প্রয়োজনীয় সংশোধন।</p>
+      </div>
+      <div class="value">
+        <h3>✓ সময়ের গুরুত্ব</h3>
+        <p>সম্মত সময়সীমা মেনে কাজ শেষ করার চেষ্টা।</p>
+      </div>
+      <div class="value">
+        <h3>✓ সততা</h3>
+        <p>নিজের দক্ষতা ও অভিজ্ঞতা সম্পর্কে সঠিক তথ্য দেওয়া।</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section faq">
-<div class="section-head">
-<span class="small">HELP CENTER</span>
-<h2>সাধারণ প্রশ্ন ও উত্তর</h2>
-</div>
-<details>
-<summary>পোর্টফোলিও তৈরি করতে কি অভিজ্ঞতা প্রয়োজন?</summary>
-<p>না। নতুনরা নিজের অনুশীলনমূলক প্রজেক্ট দিয়ে শুরু করতে পারেন।</p>
-</details>
-<details>
-<summary>শুরুতে কতগুলো প্রজেক্ট রাখা ভালো?</summary>
-<p>৩–৫টি ভালো মানের প্রাসঙ্গিক প্রজেক্ট দিয়ে শুরু করা যায়।</p>
-</details>
-<details>
-<summary>বিনামূল্যে Portfolio Website তৈরি করা সম্ভব?</summary>
-<p>হ্যাঁ। GitHub Pages-এর মতো প্ল্যাটফর্মে সাধারণ স্ট্যাটিক ওয়েবসাইট বিনামূল্যে প্রকাশ করা যায়।</p>
-</details>
-<details>
-<summary>পোর্টফোলিও থাকলেই কি ফ্রিল্যান্সিং কাজ পাওয়া যাবে?</summary>
-<p>না। পোর্টফোলিও সহায়ক, তবে দক্ষতা, যোগাযোগ, ভালো প্রস্তাব এবং ধারাবাহিক প্রচেষ্টাও প্রয়োজন।</p>
-</details>
-<details>
-<summary>কাজের অভিজ্ঞতা না থাকলে কী দেখাব?</summary>
-<p>নিজের তৈরি অনুশীলনমূলক কাজ দেখান এবং সেটিকে Practice Project হিসেবে স্পষ্টভাবে পরিচয় দিন।</p>
-</details>
-</section>
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="heading">
+      <h2>Contact Me | যোগাযোগ করুন</h2>
+      <div class="line"></div>
+      <p>আপনার কাজের বিষয়ে আলোচনা করতে যোগাযোগ করতে পারেন।</p>
+    </div>
 
-<section class="section">
-<div class="section-head">
-<span class="small">CONTINUE YOUR LEARNING</span>
-<h2>আপনার পরবর্তী শেখার বিষয়</h2>
-</div>
-<div class="grid two">
-<div class="card"><h3>Data Entry</h3><p>ডাটা এন্ট্রি কাজের প্রাথমিক দক্ষতা শিখুন।</p><a href="data-entry.html">শেখার পেজ দেখুন →</a></div>
-<div class="card"><h3>Microsoft Excel</h3><p>Excel-এর প্রয়োজনীয় কাজ ও ফর্মুলা শিখুন।</p><a href="microsoft-excel.html">শেখার পেজ দেখুন →</a></div>
-<div class="card"><h3>Graphic Design</h3><p>ডিজাইন ও সৃজনশীল কাজ শিখুন।</p><a href="graphic-design.html">শেখার পেজ দেখুন →</a></div>
-<div class="card"><h3>Web Design</h3><p>নিজের ওয়েবসাইট তৈরি করা শিখুন।</p><a href="web-design.html">শেখার পেজ দেখুন →</a></div>
-</div>
-</section>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>🌐 My Website</h3>
+        <p>
+          <a href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/"
+             target="_blank" rel="noopener">
+            Rifat Tools & Documents
+          </a>
+        </p>
+      </div>
 
-<section class="final-cta">
-<h2>আজই শুরু করুন নিজের Professional Portfolio</h2>
-<p>শিখুন, অনুশীলন করুন এবং নিজের দক্ষতাকে সুন্দরভাবে উপস্থাপন করুন।</p>
-<div class="actions" style="justify-content:center">
-<a href="freelancing.html" class="btn">ফ্রিল্যান্সিং মূল পেজ</a>
-<a href="contact.html" class="btn secondary">যোগাযোগ করুন</a>
-</div>
+      <div class="contact-card">
+        <h3>📘 Facebook Page</h3>
+        <p>
+          <a href="https://www.facebook.com/share/1JpBw9t5b5/"
+             target="_blank" rel="noopener">
+            Visit My Facebook Page
+          </a>
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <h3>✉ Email</h3>
+        <p>
+          <a href="mailto:rifatahmedbogra@gmail.com">
+            rifatahmedbogra@gmail.com
+          </a>
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <h3>💼 Freelancing Platforms</h3>
+        <p>
+          <a href="https://www.fiverr.com/" target="_blank" rel="noopener">Fiverr</a> |
+          <a href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork</a> |
+          <a href="https://www.freelancer.com/" target="_blank" rel="noopener">Freelancer</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="center">
+      <a class="btn btn-gold"
+         href="mailto:rifatahmedbogra@gmail.com?subject=Work%20Inquiry">
+        Email Me
+      </a>
+      <a class="btn btn-outline"
+         href="https://www.facebook.com/share/1JpBw9t5b5/"
+         target="_blank" rel="noopener">
+        Facebook Page
+      </a>
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<p><strong>Md Rifat Ahmed – Personal & Online Business</strong></p>
-<p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
-<p>Learn • Explore • Improve Your Skills • Get Things Done</p>
-<p><a href="index.html">হোম</a> | <a href="about.html">আমাদের সম্পর্কে</a> | <a href="services.html">সেবাসমূহ</a> | <a href="contact.html">যোগাযোগ</a></p>
-<p>© 2026 Md Rifat Ahmed. All Rights Reserved.</p>
+  <p>© <span id="year"></span> <strong>Md Rifat Ahmed</strong> | Rifat Tools & Documents</p>
+  <p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+  <p>Designed with care | Bangladesh</p>
 </footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
 
 </body>
 </html>
