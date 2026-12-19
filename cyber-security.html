@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a30">
+
+<title>Cyber Security Learning Center | Md Rifat Ahmed</title>
+
+<meta name="description" content="সাইবার নিরাপত্তা ও ডিজিটাল সচেতনতা শিখুন। অনলাইন প্রতারণা, Phishing, Gmail Security, Password Protection, 2FA এবং নিরাপদ ইন্টারনেট ব্যবহারের ব্যবহারিক বাংলা গাইড।">
+
+<meta name="keywords" content="Cyber Security Bangla, Digital Safety, Online Security, Internet Safety, Phishing Awareness, Gmail Security, Password Safety">
+
+<meta name="author" content="Md Rifat Ahmed">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/cyber-security.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cyber Security Learning Center | Md Rifat Ahmed">
+<meta property="og:description" content="শিখুন নিরাপদ ইন্টারনেট ব্যবহার, অনলাইন প্রতারণা প্রতিরোধ ও ব্যক্তিগত তথ্য সুরক্ষার নিয়ম।">
+<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/cyber-security.html">
+
+<style>
+:root{
+ --navy:#071a30;
+ --navy2:#0d2948;
+ --blue:#1769aa;
+ --blue2:#eaf3ff;
+ --gold:#e8b84b;
+ --white:#ffffff;
+ --bg:#f4f7fb;
+ --text:#24364b;
+ --muted:#68798d;
+ --border:#e1e8f0;
+ --green:#16845b;
+ --red:#c94444;
+ --shadow:0 12px 35px rgba(7,26,48,.08);
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
+ scroll-padding-top:95px;
+}
+
+body{
+ font-family:Arial,"Noto Sans Bengali",sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.8;
+}
+
+a{
+ text-decoration:none;
+}
+
+.container{
+ width:92%;
+ max-width:1180px;
+ margin:auto;
+}
+
+/* HEADER */
+
+.topbar{
+ background:#041222;
+ color:#cbd8e8;
+ text-align:center;
+ padding:7px 12px;
+ font-size:12px;
+ letter-spacing:.3px;
+}
+
+header{
+ background:var(--navy);
+ border-bottom:3px solid var(--gold);
+ position:sticky;
+ top:0;
+ z-index:100;
+}
+
+.header-inner{
+ min-height:72px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:15px;
+ flex-wrap:wrap;
+}
+
+.logo{
+ color:white;
+ font-size:20px;
+ font-weight:800;
+ letter-spacing:.2px;
+}
+
+.logo span{
+ color:var(--gold);
+}
+
+nav{
+ display:flex;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:5px;
+}
+
+nav a{
+ color:#e4edf7;
+ font-size:13px;
+ padding:9px 12px;
+ border-radius:6px;
+ transition:.25s;
+}
+
+nav a:hover{
+ color:var(--navy);
+ background:var(--gold);
+}
+
+/* HERO */
+
+.hero{
+ background:
+ radial-gradient(circle at 85% 15%,rgba(43,135,207,.25),transparent 30%),
+ linear-gradient(125deg,#06172b,#103c65 65%,#14517e);
+ color:white;
+ padding:75px 0 90px;
+ position:relative;
+ overflow:hidden;
+}
+
+.hero-content{
+ max-width:850px;
+ text-align:center;
+ margin:auto;
+ position:relative;
+ z-index:2;
+}
+
+.eyebrow{
+ display:inline-block;
+ color:var(--gold);
+ border:1px solid rgba(232,184,75,.65);
+ background:rgba(232,184,75,.08);
+ padding:6px 17px;
+ border-radius:30px;
+ font-size:13px;
+ margin-bottom:20px;
+}
+
+.hero h1{
+ font-size:clamp(29px,5vw,46px);
+ line-height:1.35;
+ margin-bottom:18px;
+ font-weight:800;
+}
+
+.hero h1 span{
+ color:var(--gold);
+}
+
+.hero p{
+ color:#d9e6f4;
+ max-width:720px;
+ margin:auto;
+ font-size:16px;
+}
+
+.hero-actions{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:12px;
+ margin-top:28px;
+}
+
+.btn{
+ display:inline-block;
+ padding:11px 22px;
+ border-radius:7px;
+ font-weight:bold;
+ font-size:14px;
+ transition:.25s;
+}
+
+.btn:hover{
+ transform:translateY(-3px);
+}
+
+.btn-gold{
+ background:var(--gold);
+ color:#10243b;
+}
+
+.btn-light{
+ color:white;
+ border:1px solid rgba(255,255,255,.65);
+}
+
+.hero-stats{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ max-width:620px;
+ margin:42px auto 0;
+ border-top:1px solid rgba(255,255,255,.2);
+ padding-top:22px;
+ gap:15px;
+}
+
+.stat strong{
+ display:block;
+ color:var(--gold);
+ font-size:18px;
+}
+
+.stat span{
+ font-size:12px;
+ color:#d5e3f1;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+ padding:16px 0;
+ color:var(--muted);
+ font-size:13px;
+}
+
+.breadcrumb a{
+ color:var(--blue);
+}
+
+/* INTRO */
+
+.intro-card{
+ background:white;
+ padding:30px;
+ border-radius:13px;
+ border:1px solid var(--border);
+ box-shadow:var(--shadow);
+ margin-top:-25px;
+ position:relative;
+ z-index:3;
+}
+
+.intro-card h2{
+ color:var(--navy);
+ margin-bottom:10px;
+ font-size:23px;
+}
+
+.intro-card p{
+ color:var(--muted);
+}
+
+/* SECTION */
+
+.section{
+ padding:55px 0;
+}
+
+.section-heading{
+ text-align:center;
+ margin-bottom:30px;
+}
+
+.section-heading .mini{
+ color:var(--blue);
+ text-transform:uppercase;
+ font-size:12px;
+ font-weight:bold;
+ letter-spacing:1.5px;
+}
+
+.section-heading h2{
+ color:var(--navy);
+ font-size:29px;
+ margin:5px 0;
+}
+
+.section-heading p{
+ color:var(--muted);
+ font-size:14px;
+}
+
+/* LEARNING CARDS */
+
+.learning-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:18px;
+}
+
+.learning-card{
+ display:block;
+ background:white;
+ padding:24px;
+ border:1px solid var(--border);
+ border-radius:12px;
+ transition:.25s;
+ box-shadow:0 4px 15px rgba(7,26,48,.035);
+}
+
+.learning-card:hover{
+ transform:translateY(-5px);
+ border-color:#9abfe1;
+ box-shadow:var(--shadow);
+}
+
+.card-icon{
+ width:48px;
+ height:48px;
+ border-radius:12px;
+ background:var(--blue2);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:25px;
+ margin-bottom:14px;
+}
+
+.learning-card h3{
+ color:var(--navy);
+ font-size:17px;
+ margin-bottom:7px;
+}
+
+.learning-card p{
+ color:var(--muted);
+ font-size:13px;
+}
+
+.card-link{
+ display:inline-block;
+ color:var(--blue);
+ font-size:13px;
+ font-weight:bold;
+ margin-top:12px;
+}
+
+/* MAIN LEARNING LAYOUT */
+
+.learning-layout{
+ display:grid;
+ grid-template-columns:270px 1fr;
+ align-items:start;
+ gap:25px;
+}
+
+.sidebar{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:20px;
+ position:sticky;
+ top:95px;
+}
+
+.sidebar h3{
+ color:var(--navy);
+ font-size:17px;
+ margin-bottom:13px;
+}
+
+.sidebar a{
+ display:block;
+ color:var(--muted);
+ font-size:13px;
+ padding:9px 11px;
+ border-radius:6px;
+ border-bottom:1px solid #f0f3f7;
+}
+
+.sidebar a:hover{
+ background:var(--blue2);
+ color:var(--blue);
+}
+
+.lesson{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:28px;
+ margin-bottom:20px;
+ box-shadow:0 3px 13px rgba(7,26,48,.025);
+}
+
+.lesson h2{
+ color:var(--navy);
+ font-size:23px;
+ margin-bottom:13px;
+ line-height:1.5;
+}
+
+.lesson h3{
+ color:var(--blue);
+ font-size:17px;
+ margin:18px 0 8px;
+}
+
+.lesson p{
+ color:var(--muted);
+ margin-bottom:12px;
+ font-size:14px;
+}
+
+.lesson ul{
+ padding-left:22px;
+ color:var(--text);
+ font-size:14px;
+}
+
+.lesson li{
+ padding:4px 0;
+}
+
+.lesson-number{
+ display:inline-block;
+ background:var(--blue2);
+ color:var(--blue);
+ font-size:12px;
+ font-weight:bold;
+ padding:4px 11px;
+ border-radius:20px;
+ margin-bottom:12px;
+}
+
+/* INFO BOXES */
+
+.info-box{
+ padding:17px 19px;
+ border-radius:8px;
+ margin:17px 0;
+ font-size:14px;
+}
+
+.info-box strong{
+ display:block;
+ margin-bottom:5px;
+}
+
+.info-blue{
+ background:#edf5ff;
+ border-left:4px solid var(--blue);
+}
+
+.info-green{
+ background:#eaf8f1;
+ border-left:4px solid var(--green);
+}
+
+.info-red{
+ background:#fff0ef;
+ border-left:4px solid var(--red);
+}
+
+/* CHECKLIST */
+
+.checklist{
+ list-style:none;
+ padding:0!important;
+}
+
+.checklist li{
+ border-bottom:1px solid var(--border);
+ padding:10px 4px;
+}
+
+.checklist li:before{
+ content:"✓";
+ display:inline-block;
+ color:var(--green);
+ font-weight:bold;
+ margin-right:10px;
+}
+
+/* RESOURCES */
+
+.resource-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:18px;
+}
+
+.resource{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:23px;
+}
+
+.resource h3{
+ color:var(--navy);
+ margin-bottom:8px;
+}
+
+.resource p{
+ color:var(--muted);
+ font-size:14px;
+ margin-bottom:15px;
+}
+
+.resource a{
+ color:var(--blue);
+ font-weight:bold;
+ font-size:14px;
+}
+
+/* FAQ */
+
+.faq-list{
+ max-width:850px;
+ margin:auto;
+}
+
+details{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:9px;
+ padding:16px 19px;
+ margin-bottom:12px;
+}
+
+summary{
+ color:var(--navy);
+ font-weight:bold;
+ cursor:pointer;
+}
+
+details p{
+ color:var(--muted);
+ font-size:14px;
+ margin-top:12px;
+}
+
+/* CTA */
+
+.cta{
+ background:
+ radial-gradient(circle at 90% 10%,rgba(232,184,75,.12),transparent 25%),
+ linear-gradient(120deg,var(--navy),#164d79);
+ color:white;
+ text-align:center;
+ padding:45px 25px;
+ border-radius:15px;
+}
+
+.cta h2{
+ color:var(--gold);
+ font-size:27px;
+ margin-bottom:12px;
+}
+
+.cta p{
+ color:#dce8f4;
+ max-width:700px;
+ margin:0 auto 22px;
+ font-size:14px;
+}
+
+/* FOOTER */
+
+footer{
+ background:#041222;
+ color:#c5d3e2;
+ padding:35px 15px;
+ text-align:center;
+ margin-top:55px;
+}
+
+footer h3{
+ color:white;
+ font-size:21px;
+}
+
+footer .tagline{
+ color:var(--gold);
+ margin:8px 0 15px;
+ font-size:13px;
+}
+
+.footer-links{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin:15px 0;
+}
+
+.footer-links a{
+ color:#dce7f2;
+ font-size:13px;
+}
+
+.footer-links a:hover{
+ color:var(--gold);
+}
+
+.copyright{
+ border-top:1px solid rgba(255,255,255,.12);
+ padding-top:17px;
+ margin-top:18px;
+ font-size:12px;
+ color:#8ea3ba;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px){
+ .learning-grid{
+  grid-template-columns:repeat(2,1fr);
+ }
+ .learning-layout{
+  grid-template-columns:1fr;
+ }
+ .sidebar{
+  position:static;
+ }
+}
+
+@media(max-width:600px){
+ .header-inner{
+  justify-content:center;
+  padding:13px 0;
+ }
+ nav{
+  justify-content:center;
+ }
+ nav a{
+  padding:7px 8px;
+  font-size:12px;
+ }
+ .hero{
+  padding:55px 0 75px;
+ }
+ .hero p{
+  font-size:14px;
+ }
+ .hero-stats{
+  gap:8px;
+ }
+ .stat strong{
+  font-size:15px;
+ }
+ .stat span{
+  font-size:10px;
+ }
+ .intro-card{
+  padding:21px;
+ }
+ .section{
+  padding:40px 0;
+ }
+ .section-heading h2{
+  font-size:24px;
+ }
+ .learning-grid{
+  grid-template-columns:1fr;
+ }
+ .lesson{
+  padding:21px;
+ }
+ .lesson h2{
+  font-size:20px;
+ }
+ .resource-grid{
+  grid-template-columns:1fr;
+ }
+ .cta h2{
+  font-size:23px;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+Digital Learning • Cyber Awareness • Online Safety
+</div>
+
+<header>
+ <div class="container header-inner">
+
+  <a href="index.html" class="logo">
+   MD RIFAT AHMED <span>●</span>
+  </a>
+
+  <nav>
+   <a href="index.html">Home</a>
+   <a href="about.html">About</a>
+   <a href="services.html">Services</a>
+   <a href="my-works.html">My Works</a>
+   <a href="contact.html">Contact</a>
+  </nav>
+
+ </div>
+</header>
+
+<section class="hero">
+ <div class="container hero-content">
+
+  <span class="eyebrow">DIGITAL KNOWLEDGE SERIES • 09</span>
+
+  <h1>
+   সাইবার নিরাপত্তা ও<br>
+   <span>ডিজিটাল সচেতনতা</span>
+  </h1>
+
+  <p>
+   নিরাপদ ইন্টারনেট ব্যবহার শিখুন।
+   নিজের অনলাইন অ্যাকাউন্ট, ব্যক্তিগত তথ্য
+   এবং ডিজিটাল পরিচয় সুরক্ষিত রাখুন।
+   সচেতন হোন, নিরাপদ থাকুন।
+  </p>
+
+  <div class="hero-actions">
+   <a href="#learning" class="btn btn-gold">শেখা শুরু করুন</a>
+   <a href="#resources" class="btn btn-light">বিশ্বস্ত রিসোর্স</a>
+  </div>
+
+  <div class="hero-stats">
+   <div class="stat">
+    <strong>৬টি</strong>
+    <span>শেখার বিষয়</span>
+   </div>
+   <div class="stat">
+    <strong>বাংলা</strong>
+    <span>সহজ নির্দেশনা</span>
+   </div>
+   <div class="stat">
+    <strong>Free</strong>
+    <span>শিক্ষামূলক কনটেন্ট</span>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<main class="container">
+
+ <div class="breadcrumb">
+  <a href="index.html">Home</a> /
+  <span>Cyber Security</span>
+ </div>
+
+ <section class="intro-card">
+  <h2>ডিজিটাল নিরাপত্তা কেন গুরুত্বপূর্ণ?</h2>
+
+  <p>
+   ইন্টারনেট আমাদের শিক্ষা, যোগাযোগ, ব্যবসা ও
+   দৈনন্দিন কাজকে সহজ করেছে। কিন্তু অসতর্ক ব্যবহারে
+   অনলাইন অ্যাকাউন্ট, ব্যক্তিগত তথ্য এবং ডিজিটাল
+   পরিচয় ঝুঁকির মুখে পড়তে পারে।
+  </p>
+
+  <p>
+   এই Learning Center-এ সহজ বাংলা ভাষায়
+   সাইবার নিরাপত্তার মৌলিক বিষয়, সতর্কতা এবং
+   ব্যবহারিক নিরাপত্তা অভ্যাস সম্পর্কে জানতে পারবেন।
+  </p>
+ </section>
+
+ <section class="section" id="topics">
+
+  <div class="section-heading">
+   <span class="mini">Learning Topics</span>
+   <h2>আপনার শেখার বিষয় নির্বাচন করুন</h2>
+   <p>Choose a topic and improve your digital safety knowledge.</p>
+  </div>
+
+  <div class="learning-grid">
+
+   <a href="#password" class="learning-card">
+    <div class="card-icon">🔐</div>
+    <h3>শক্তিশালী পাসওয়ার্ড</h3>
+    <p>নিরাপদ পাসওয়ার্ড তৈরি ও অ্যাকাউন্ট সুরক্ষার নিয়ম।</p>
+    <span class="card-link">বিস্তারিত পড়ুন →</span>
+   </a>
+
+   <a href="#gmail" class="learning-card">
+    <div class="card-icon">📧</div>
+    <h3>Gmail নিরাপত্তা</h3>
+    <p>ইমেইল অ্যাকাউন্ট ও Recovery Information সুরক্ষিত রাখা।</p>
+    <span class="card-link">বিস্তারিত পড়ুন →</span>
+   </a>
+
+   <a href="#phishing" class="learning-card">
+    <div class="card-icon">⚠️</div>
+    <h3>Phishing প্রতিরোধ</h3>
+    <p>ভুয়া লিংক, প্রতারণামূলক মেসেজ ও ভুয়া ওয়েবসাইট চেনা।</p>
+    <span class="card-link">বিস্তারিত পড়ুন →</span>
+   </a>
+
+   <a href="#twofa" class="learning-card">
+    <div class="card-icon">🛡️</div>
+    <h3>Two-Factor Authentication</h3>
+    <p>অ্যাকাউন্টে অতিরিক্ত নিরাপত্তা স্তর যুক্ত করা।</p>
+    <span class="card-link">বিস্তারিত পড়ুন →</span>
+   </a>
+
+   <a href="#mobile" class="learning-card">
+    <div class="card-icon">📱</div>
+    <h3>মোবাইল নিরাপত্তা</h3>
+    <p>ফোন, অ্যাপ ও ব্যক্তিগত ডেটা নিরাপদ রাখার উপায়।</p>
+    <span class="card-link">বিস্তারিত পড়ুন →</span>
+   </a>
+
+   <a href="#checklist" class="learning-card">
+    <div class="card-icon">📋</div>
+    <h3>নিরাপত্তা চেকলিস্ট</h3>
+    <p>প্রতিদিনের ডিজিটাল নিরাপত্তা অভ্যাস যাচাই করুন।</p>
+    <span class="card-link">বিস্তারিত পড়ুন →</span>
+   </a>
+
+  </div>
+ </section>
+
+ <section class="section" id="learning">
+
+  <div class="section-heading">
+   <span class="mini">Practical Learning</span>
+   <h2>সাইবার নিরাপত্তা গাইড</h2>
+   <p>ধাপে ধাপে প্রয়োজনীয় বিষয়গুলো শিখুন।</p>
+  </div>
+
+  <div class="learning-layout">
+
+   <aside class="sidebar">
+    <h3>Quick Navigation</h3>
+    <a href="#password">১. Password Security</a>
+    <a href="#gmail">২. Gmail Security</a>
+    <a href="#phishing">৩. Phishing Awareness</a>
+    <a href="#twofa">৪. Two-Factor Authentication</a>
+    <a href="#mobile">৫. Mobile Security</a>
+    <a href="#checklist">৬. Safety Checklist</a>
+    <a href="#resources">বিশ্বস্ত রিসোর্স</a>
+    <a href="#faq">সাধারণ প্রশ্ন</a>
+   </aside>
+
+   <div class="lessons">
+
+    <article class="lesson" id="password">
+     <span class="lesson-number">LESSON 01</span>
+     <h2>শক্তিশালী পাসওয়ার্ড তৈরি ও ব্যবহার</h2>
+
+     <p>
+      পাসওয়ার্ড আপনার অনলাইন অ্যাকাউন্টের
+      গুরুত্বপূর্ণ নিরাপত্তা ব্যবস্থা। দুর্বল বা
+      একাধিক জায়গায় একই পাসওয়ার্ড ব্যবহার করলে
+      অ্যাকাউন্ট ঝুঁকিতে পড়তে পারে।
+     </p>
+
+     <h3>নিরাপদ পাসওয়ার্ডের অভ্যাস</h3>
+     <ul>
+      <li>দীর্ঘ ও অনন্য পাসওয়ার্ড ব্যবহার করুন।</li>
+      <li>প্রতিটি গুরুত্বপূর্ণ অ্যাকাউন্টে আলাদা পাসওয়ার্ড রাখুন।</li>
+      <li>নাম, জন্মতারিখ বা মোবাইল নম্বর ব্যবহার করবেন না।</li>
+      <li>বিশ্বস্ত Password Manager ব্যবহারের কথা বিবেচনা করুন।</li>
+      <li>পাসওয়ার্ড কারও সঙ্গে শেয়ার করবেন না।</li>
+     </ul>
+
+     <div class="info-box info-blue">
+      <strong>মনে রাখুন</strong>
+      পাসওয়ার্ড যত দীর্ঘ ও অনন্য হবে,
+      সাধারণত অনুমান করা তত কঠিন হবে।
+     </div>
+    </article>
+
+    <article class="lesson" id="gmail">
+     <span class="lesson-number">LESSON 02</span>
+     <h2>Gmail ও Google Account নিরাপত্তা</h2>
+
+     <p>
+      Gmail-এ ব্যক্তিগত, শিক্ষাগত ও ব্যবসায়িক
+      যোগাযোগ থাকতে পারে। তাই Google Account
+      নিয়মিত পরীক্ষা করা গুরুত্বপূর্ণ।
+     </p>
+
+     <h3>যা করতে পারেন</h3>
+     <ul>
+      <li>Recovery Email ও Phone Number আপডেট রাখুন।</li>
+      <li>Two-Step Verification চালু করুন।</li>
+      <li>অপরিচিত ডিভাইসের Login Activity পরীক্ষা করুন।</li>
+      <li>সন্দেহজনক ইমেইল ও সংযুক্ত ফাইল এড়িয়ে চলুন।</li>
+      <li>কাউকে OTP বা Verification Code দেবেন না।</li>
+     </ul>
+
+     <div class="info-box info-green">
+      <strong>বিশ্বস্ত নিরাপত্তা পরীক্ষা</strong>
+      Google-এর নিজস্ব Security Checkup ব্যবহার করে
+      অ্যাকাউন্টের নিরাপত্তা পরীক্ষা করুন।
+      <br><br>
+      <a href="https://myaccount.google.com/security-checkup"
+         target="_blank" rel="noopener noreferrer">
+       Google Security Checkup খুলুন →
+      </a>
+     </div>
+    </article>
+
+    <article class="lesson" id="phishing">
+     <span class="lesson-number">LESSON 03</span>
+     <h2>Phishing ও অনলাইন প্রতারণা থেকে সতর্ক থাকুন</h2>
+
+     <p>
+      Phishing হলো এমন একটি প্রতারণামূলক কৌশল,
+      যেখানে অপরাধীরা পরিচিত ব্যক্তি বা প্রতিষ্ঠানের
+      পরিচয় ব্যবহার করে গোপন তথ্য সংগ্রহের চেষ্টা করে।
+     </p>
+
+     <h3>সতর্ক হওয়ার লক্ষণ</h3>
+     <ul>
+      <li>অস্বাভাবিক পুরস্কার বা উপহারের প্রলোভন।</li>
+      <li>অ্যাকাউন্ট বন্ধের ভয় দেখিয়ে দ্রুত পদক্ষেপ নিতে বলা।</li>
+      <li>অচেনা লিংকে ক্লিক করতে চাপ দেওয়া।</li>
+      <li>OTP, Password বা ব্যাংকিং তথ্য চাওয়া।</li>
+      <li>পরিচিত প্রতিষ্ঠানের মতো দেখতে সন্দেহজনক ওয়েবসাইট।</li>
+     </ul>
+
+     <div class="info-box info-red">
+      <strong>গুরুত্বপূর্ণ সতর্কতা</strong>
+      অচেনা ব্যক্তি বা ওয়েবসাইটকে OTP,
+      Password, Recovery Code বা আর্থিক তথ্য দেবেন না।
+      সন্দেহ হলে প্রতিষ্ঠানের পরিচিত অফিসিয়াল মাধ্যমে
+      যোগাযোগ করে যাচাই করুন।
+     </div>
+    </article>
+
+    <article class="lesson" id="twofa">
+     <span class="lesson-number">LESSON 04</span>
+     <h2>Two-Factor Authentication (2FA)</h2>
+
+     <p>
+      Two-Factor Authentication হলো লগইনের সময়
+      পাসওয়ার্ডের পাশাপাশি আরেকটি যাচাইকরণ পদ্ধতি
+      ব্যবহার করা। এতে অ্যাকাউন্টে অতিরিক্ত নিরাপত্তা
+      স্তর যুক্ত হয়।
+     </p>
+
+     <h3>যা মনে রাখবেন</h3>
+     <ul>
+      <li>গুরুত্বপূর্ণ অ্যাকাউন্টে 2FA চালু রাখুন।</li>
+      <li>সম্ভব হলে Passkey বা Authenticator App বিবেচনা করুন।</li>
+      <li>Recovery Code নিরাপদ স্থানে সংরক্ষণ করুন।</li>
+      <li>যাচাইকরণ কোড কাউকে দেবেন না।</li>
+     </ul>
+
+     <div class="info-box info-blue">
+      <strong>শিক্ষণীয় বিষয়</strong>
+      2FA চালু থাকলেও সতর্ক থাকা জরুরি।
+      সন্দেহজনক Login Approval কখনো অনুমোদন করবেন না।
+     </div>
+    </article>
+
+    <article class="lesson" id="mobile">
+     <span class="lesson-number">LESSON 05</span>
+     <h2>মোবাইল ও ডিজিটাল ডিভাইস নিরাপত্তা</h2>
+
+     <p>
+      স্মার্টফোনে আমাদের ছবি, যোগাযোগ, ইমেইল
+      ও গুরুত্বপূর্ণ তথ্য থাকে। তাই ফোনের নিরাপত্তা
+      অবহেলা করা উচিত নয়।
+     </p>
+
+     <h3>নিরাপদ ব্যবহারের নিয়ম</h3>
+     <ul>
+      <li>ফোনে Screen Lock ব্যবহার করুন।</li>
+      <li>বিশ্বস্ত উৎস থেকে অ্যাপ ইনস্টল করুন।</li>
+      <li>অপ্রয়োজনীয় App Permission বন্ধ রাখুন।</li>
+      <li>অপারেটিং সিস্টেম ও অ্যাপ আপডেট রাখুন।</li>
+      <li>অপরিচিত APK ফাইল ইনস্টল করবেন না।</li>
+      <li>গুরুত্বপূর্ণ ফাইলের Backup রাখুন।</li>
+     </ul>
+    </article>
+
+    <article class="lesson" id="checklist">
+     <span class="lesson-number">LESSON 06</span>
+     <h2>দৈনন্দিন ডিজিটাল নিরাপত্তা চেকলিস্ট</h2>
+
+     <p>
+      নিচের বিষয়গুলো নিয়মিত অনুসরণ করলে
+      আপনার অনলাইন নিরাপত্তা অভ্যাস আরও ভালো হবে।
+     </p>
+
+     <ul class="checklist">
+      <li>প্রতিটি গুরুত্বপূর্ণ অ্যাকাউন্টে আলাদা পাসওয়ার্ড ব্যবহার করি।</li>
+      <li>গুরুত্বপূর্ণ অ্যাকাউন্টে 2FA চালু রাখি।</li>
+      <li>কাউকে OTP বা Password দিই না।</li>
+      <li>অচেনা লিংক খোলার আগে যাচাই করি।</li>
+      <li>মোবাইল ও অ্যাপ আপডেট রাখি।</li>
+      <li>ব্যক্তিগত তথ্য প্রকাশে সতর্ক থাকি।</li>
+      <li>গুরুত্বপূর্ণ ফাইলের Backup রাখি।</li>
+      <li>সন্দেহজনক অ্যাকাউন্ট বা মেসেজ রিপোর্ট করি।</li>
+     </ul>
+    </article>
+
+   </div>
+  </div>
+ </section>
+
+ <section class="section" id="resources">
+
+  <div class="section-heading">
+   <span class="mini">Trusted Resources</span>
+   <h2>বিশ্বস্ত শেখার রিসোর্স</h2>
+   <p>আরও জানার জন্য অফিসিয়াল শিক্ষামূলক উৎস ব্যবহার করুন।</p>
+  </div>
+
+  <div class="resource-grid">
+
+   <div class="resource">
+    <h3>Google Safety Center</h3>
+    <p>
+     Google Account ও অনলাইন নিরাপত্তা বিষয়ে
+     অফিসিয়াল নির্দেশনা ও শিক্ষামূলক তথ্য।
+    </p>
+    <a href="https://safety.google/"
+       target="_blank" rel="noopener noreferrer">
+     Visit Google Safety →
+    </a>
+   </div>
+
+   <div class="resource">
+    <h3>CISA – Secure Our World</h3>
+    <p>
+     পাসওয়ার্ড, Phishing ও অনলাইন নিরাপত্তা
+     বিষয়ে সচেতনতামূলক তথ্য।
+    </p>
+    <a href="https://www.cisa.gov/secure-our-world"
+       target="_blank" rel="noopener noreferrer">
+     Visit CISA →
+    </a>
+   </div>
+
+  </div>
+ </section>
+
+ <section class="section" id="faq">
+
+  <div class="section-heading">
+   <span class="mini">Frequently Asked Questions</span>
+   <h2>সাধারণ প্রশ্ন ও উত্তর</h2>
+   <p>সাইবার নিরাপত্তা সম্পর্কে কিছু প্রয়োজনীয় প্রশ্ন।</p>
+  </div>
+
+  <div class="faq-list">
+
+   <details>
+    <summary>সাইবার নিরাপত্তা বলতে কী বোঝায়?</summary>
+    <p>
+     কম্পিউটার, মোবাইল, নেটওয়ার্ক, অনলাইন অ্যাকাউন্ট
+     ও ডিজিটাল তথ্যকে অননুমোদিত প্রবেশ,
+     অপব্যবহার এবং বিভিন্ন ঝুঁকি থেকে সুরক্ষিত
+     রাখার ব্যবস্থাকে সাইবার নিরাপত্তা বলা হয়।
+    </p>
+   </details>
+
+   <details>
+    <summary>কেন প্রতিটি অ্যাকাউন্টে আলাদা পাসওয়ার্ড ব্যবহার করা উচিত?</summary>
+    <p>
+     একটি অ্যাকাউন্টের পাসওয়ার্ড ফাঁস হলে
+     অন্য অ্যাকাউন্টগুলোও ঝুঁকিতে পড়তে পারে।
+     আলাদা পাসওয়ার্ড এই ঝুঁকি কমাতে সাহায্য করে।
+    </p>
+   </details>
+
+   <details>
+    <summary>OTP অন্য কাউকে দেওয়া কি নিরাপদ?</summary>
+    <p>
+     না। OTP বা Verification Code গোপন রাখুন।
+     পরিচিত ব্যক্তি পরিচয় দিলেও কাউকে এই কোড দেবেন না।
+    </p>
+   </details>
+
+   <details>
+    <summary>2FA চালু করলে কি অ্যাকাউন্ট সম্পূর্ণ নিরাপদ?</summary>
+    <p>
+     2FA নিরাপত্তা বাড়ায়, তবে শতভাগ ঝুঁকিমুক্ত করে না।
+     শক্তিশালী পাসওয়ার্ড ও সতর্ক ব্যবহারও প্রয়োজন।
+    </p>
+   </details>
+
+   <details>
+    <summary>অপরিচিত লিংক পেলে কী করা উচিত?</summary>
+    <p>
+     লিংকে ক্লিক না করে প্রেরক ও ওয়েবসাইটের
+     ঠিকানা যাচাই করুন। সন্দেহ হলে মেসেজটি এড়িয়ে চলুন
+     এবং প্রয়োজন হলে রিপোর্ট করুন।
+    </p>
+   </details>
+
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="cta">
+
+   <h2>শিখুন • জানুন • সচেতন থাকুন</h2>
+
+   <p>
+    প্রযুক্তির সঠিক ব্যবহার শিখুন, নিজের তথ্য সুরক্ষিত রাখুন
+    এবং নিরাপদ ডিজিটাল সমাজ গঠনে সচেতন ভূমিকা রাখুন।
+   </p>
+
+   <a href="index.html" class="btn btn-gold">
+    মূল ওয়েবসাইটে ফিরে যান
+   </a>
+
+   <a href="contact.html" class="btn btn-light">
+    যোগাযোগ করুন
+   </a>
+
+  </div>
+ </section>
+
+</main>
+
+<footer>
+ <div class="container">
+
+  <h3>Md Rifat Ahmed</h3>
+
+  <p class="tagline">
+   শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন
+  </p>
+
+  <div class="footer-links">
+   <a href="index.html">Home</a>
+   <a href="about.html">About</a>
+   <a href="services.html">Services</a>
+   <a href="my-works.html">My Works</a>
+   <a href="contact.html">Contact</a>
+   <a href="privacy-policy.html">Privacy Policy</a>
+   <a href="terms-and-conditions.html">Terms</a>
+  </div>
+
+  <div class="copyright">
+   © <span id="year"></span> Md Rifat Ahmed.
+   All Rights Reserved.
+  </div>
+
+ </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
