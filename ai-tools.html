@@ -3,169 +3,547 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rifat AI Tools Studio | AI Photo Editing</title>
-<meta name="description" content="Rifat AI Tools Studio - AI Photo Editing, Background Removal, Auto Enhance and Photo Restoration tools.">
+<meta name="theme-color" content="#071a30">
+
+<title>AI Tools ও Smart Technology | Md Rifat Ahmed</title>
+<meta name="description" content="বাংলায় AI Tools, ChatGPT, Artificial Intelligence, Smart Technology, AI Writing, AI Image Generation ও নিরাপদ AI ব্যবহারের ব্যবহারিক শিক্ষা।">
+<meta name="keywords" content="AI Tools Bangla, ChatGPT Bangla, Artificial Intelligence, Smart Technology, AI Learning, AI Writing, AI Image">
+
+<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/ai-tools.html">
+
 <style>
+:root{
+  --navy:#071a30;
+  --blue:#123b68;
+  --gold:#f0bd58;
+  --light:#f4f7fb;
+  --white:#ffffff;
+  --text:#26364a;
+  --muted:#64748b;
+  --border:#e2e8f0;
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#071d35;color:#fff}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,"Noto Sans Bengali",sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.8;
+}
 header{
- background:linear-gradient(120deg,#071d35,#1769aa);
- padding:32px 15px;text-align:center;
- border-bottom:3px solid #f0c040
+  background:linear-gradient(135deg,#071a30,#123b68);
+  color:white;
+  padding:18px 5%;
 }
-header h1{font-size:29px;margin:0}
-header p{color:#dbeafe;line-height:1.7}
-.container{max-width:1150px;margin:25px auto;padding:15px}
+.nav{
+  max-width:1150px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.logo{
+  font-size:21px;
+  font-weight:bold;
+  color:var(--gold);
+}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+nav a:hover{color:var(--gold)}
 .hero{
- background:linear-gradient(135deg,#102a43,#174d77);
- padding:25px;border-radius:16px;text-align:center;
- border:1px solid #285477;margin-bottom:22px
+  background:linear-gradient(135deg,#071a30,#174b7d);
+  color:white;
+  text-align:center;
+  padding:75px 20px;
 }
-.hero h2{color:#f0c040}
-.hero p{line-height:1.8;color:#dbeafe}
+.hero .tag{
+  color:var(--gold);
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.hero h1{
+  font-size:clamp(29px,5vw,46px);
+  margin:12px 0;
+}
+.hero p{
+  max-width:760px;
+  margin:12px auto 25px;
+  color:#e5edf7;
+}
+.btn{
+  display:inline-block;
+  background:var(--gold);
+  color:#14243a;
+  padding:11px 23px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+  margin:5px;
+}
+.btn-outline{
+  background:transparent;
+  color:white;
+  border:1px solid var(--gold);
+}
+.container{
+  max-width:1150px;
+  margin:auto;
+  padding:45px 18px;
+}
+.section-title{
+  text-align:center;
+  margin-bottom:28px;
+}
+.section-title h2{
+  color:var(--navy);
+  font-size:28px;
+  margin-bottom:5px;
+}
+.section-title p{color:var(--muted);margin-top:0}
+.intro{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  margin-bottom:35px;
+}
+.intro h2{color:var(--blue);margin-top:0}
 .grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:18px
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+  gap:20px;
 }
-.tool{
- background:#102a43;border:1px solid #285477;
- border-radius:15px;padding:20px;
- transition:.2s
+.card{
+  background:white;
+  padding:23px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  box-shadow:0 5px 18px rgba(10,30,55,.045);
+  transition:.2s;
 }
-.tool:hover{transform:translateY(-4px);border-color:#f0c040}
-.icon{font-size:38px;margin-bottom:10px}
-.tool h3{color:#f0c040;margin:8px 0}
-.tool p{color:#c6d7e8;font-size:14px;line-height:1.7;min-height:65px}
-.status{
- display:inline-block;background:#614b18;color:#ffe49a;
- border-radius:20px;padding:6px 11px;font-size:12px;
- margin:7px 0 12px
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px rgba(10,30,55,.09);
 }
-button{
- display:block;width:100%;padding:11px;
- background:#1769aa;color:#fff;border:0;
- border-radius:9px;font-weight:bold;cursor:pointer
+.card .icon{font-size:30px}
+.card h3{color:var(--blue);margin:8px 0}
+.card p{color:var(--muted);font-size:15px}
+.lesson{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  margin-bottom:20px;
 }
-button:hover{background:#2196c8}
-.info{
- background:#102a43;border:1px solid #285477;
- padding:20px;border-radius:14px;margin-top:25px;
- line-height:1.8;color:#c6d7e8
+.lesson h3{color:var(--blue);margin-top:0}
+.lesson ul{padding-left:22px}
+.tip{
+  background:#fff8e9;
+  border-left:4px solid var(--gold);
+  padding:15px 18px;
+  border-radius:6px;
+  margin:18px 0;
 }
-footer{text-align:center;padding:25px;color:#9db5cc}
-@media(max-width:600px){header h1{font-size:23px}}
+.steps{
+  counter-reset:step;
+  list-style:none;
+  padding:0;
+}
+.steps li{
+  counter-increment:step;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:9px;
+  margin:12px 0;
+  padding:15px 18px 15px 55px;
+  position:relative;
+}
+.steps li:before{
+  content:counter(step);
+  position:absolute;
+  left:15px;
+  top:14px;
+  background:var(--blue);
+  color:white;
+  width:27px;
+  height:27px;
+  border-radius:50%;
+  text-align:center;
+  line-height:27px;
+  font-weight:bold;
+}
+.checklist{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:23px;
+}
+.checklist label{
+  display:block;
+  padding:8px 0;
+  cursor:pointer;
+}
+.checklist input{margin-right:9px}
+.resources a{
+  display:block;
+  color:#15599a;
+  margin:9px 0;
+  overflow-wrap:anywhere;
+}
+.faq details{
+  background:white;
+  padding:16px 20px;
+  border:1px solid var(--border);
+  border-radius:9px;
+  margin:10px 0;
+}
+.faq summary{
+  cursor:pointer;
+  color:var(--blue);
+  font-weight:bold;
+}
+footer{
+  background:var(--navy);
+  color:#dce6f2;
+  text-align:center;
+  padding:30px 15px;
+  margin-top:30px;
+}
+footer a{color:var(--gold);text-decoration:none}
+@media(max-width:600px){
+  .hero{padding:55px 17px}
+  nav{gap:10px}
+  nav a{font-size:13px}
+  .container{padding:32px 14px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>🤖 Rifat AI Tools Studio</h1>
-<p>স্মার্ট AI প্রযুক্তিতে ছবির নতুন রূপ দিন<br>
-Transform Your Photos with Smart AI Technology</p>
+  <div class="nav">
+    <div class="logo">Md Rifat Ahmed</div>
+    <nav>
+      <a href="index.html">হোম</a>
+      <a href="about.html">আমার সম্পর্কে</a>
+      <a href="services.html">সেবাসমূহ</a>
+      <a href="contact.html">যোগাযোগ</a>
+    </nav>
+  </div>
 </header>
 
-<div class="container">
+<section class="hero">
+  <div class="tag">CATEGORY 10 • AI LEARNING CENTER</div>
+  <h1>AI Tools ও Smart Technology</h1>
+  <p>
+    কৃত্রিম বুদ্ধিমত্তা সম্পর্কে জানুন, আধুনিক AI Tools ব্যবহার শিখুন
+    এবং প্রযুক্তিকে কাজে লাগিয়ে নিজের দক্ষতা বাড়ান।
+  </p>
+  <a class="btn" href="#learning">শেখা শুরু করুন</a>
+  <a class="btn btn-outline" href="#safety">নিরাপদ AI ব্যবহার</a>
+</section>
 
-<div class="hero">
-<h2>✨ Welcome to AI Photo Studio</h2>
-<p>
-আপনার ছবিকে আরও সুন্দর, পরিষ্কার ও আকর্ষণীয় করতে
-আমাদের AI Tools ব্যবহার করুন।<br>
-Use intelligent photo editing tools to improve your images.
-</p>
-</div>
+<main class="container">
 
-<div class="grid">
+<section class="intro">
+  <h2>AI Learning Center-এ স্বাগতম</h2>
+  <p>
+    Artificial Intelligence বা AI হলো এমন প্রযুক্তি, যা বিভিন্ন তথ্য
+    বিশ্লেষণ করে লেখা তৈরি, প্রশ্নের উত্তর, ছবি তৈরি, ভাষা অনুবাদ,
+    তথ্য সাজানো এবং বিভিন্ন কাজে সহায়তা করতে পারে।
+  </p>
+  <p>
+    এই পৃষ্ঠায় সহজ বাংলায় AI-এর প্রাথমিক ধারণা, ব্যবহারিক প্রয়োগ,
+    প্রয়োজনীয় দক্ষতা এবং নিরাপদ ব্যবহারের নিয়ম শেখানো হবে।
+  </p>
+  <div class="tip">
+    <strong>আমাদের লক্ষ্য:</strong>
+    শুধু AI ব্যবহার নয়, বরং বুঝে-শুনে AI ব্যবহার করা এবং নিজের
+    চিন্তা ও দক্ষতার উন্নয়ন করা।
+  </div>
+</section>
 
-<div class="tool">
-<div class="icon">✂️</div>
-<h3>AI Background Remover</h3>
-<p>ছবির মূল বিষয়বস্তু রেখে পেছনের Background সরানোর সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Background Remover')">বিস্তারিত | Details</button>
-</div>
+<section id="learning">
+  <div class="section-title">
+    <h2>এই বিভাগে যা শিখবেন</h2>
+    <p>Learn • Practice • Improve Your Skills</p>
+  </div>
 
-<div class="tool">
-<div class="icon">🌄</div>
-<h3>AI Background Changer</h3>
-<p>ছবির পেছনে নতুন Office, Studio, Nature বা Custom Background বসানোর সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Background Changer')">বিস্তারিত | Details</button>
-</div>
+  <div class="grid">
+    <article class="card">
+      <div class="icon">🤖</div>
+      <h3>১. AI-এর প্রাথমিক ধারণা</h3>
+      <p>Artificial Intelligence কী, কীভাবে কাজ করে এবং দৈনন্দিন জীবনে এর ব্যবহার সম্পর্কে জানুন।</p>
+    </article>
 
-<div class="tool">
-<div class="icon">✨</div>
-<h3>AI Auto Enhance</h3>
-<p>এক ক্লিকে ছবির আলো, রঙ, Contrast ও Sharpness উন্নত করার পরিকল্পনা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Auto Enhance')">বিস্তারিত | Details</button>
-</div>
+    <article class="card">
+      <div class="icon">💬</div>
+      <h3>২. ChatGPT ও AI Assistant</h3>
+      <p>AI-কে প্রশ্ন করা, নির্দেশনা দেওয়া এবং প্রয়োজন অনুযায়ী উত্তর পাওয়ার কৌশল শিখুন।</p>
+    </article>
 
-<div class="tool">
-<div class="icon">🖼️</div>
-<h3>AI Photo Restoration</h3>
-<p>পুরোনো, ফ্যাকাশে ও ক্ষতিগ্রস্ত ছবির মান উন্নত করার সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Photo Restoration')">বিস্তারিত | Details</button>
-</div>
+    <article class="card">
+      <div class="icon">✍️</div>
+      <h3>৩. AI Writing ও Content</h3>
+      <p>লেখা সাজানো, খসড়া তৈরি, অনুবাদ, সারাংশ এবং কনটেন্ট পরিকল্পনায় AI ব্যবহার শিখুন।</p>
+    </article>
 
-<div class="tool">
-<div class="icon">👤</div>
-<h3>AI Portrait Enhancement</h3>
-<p>Portrait ছবির আলো, ত্বকের টোন ও সামগ্রিক ছবির মান উন্নত করার সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Portrait Enhancement')">বিস্তারিত | Details</button>
-</div>
+    <article class="card">
+      <div class="icon">🎨</div>
+      <h3>৪. AI Image ও Design</h3>
+      <p>AI Image Generation, ডিজাইনের ধারণা এবং ছবি তৈরির নির্দেশনা বা Prompt লেখা শিখুন।</p>
+    </article>
 
-<div class="tool">
-<div class="icon">🧹</div>
-<h3>AI Object Remover</h3>
-<p>ছবির অপ্রয়োজনীয় বস্তু সরানোর AI সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Object Remover')">বিস্তারিত | Details</button>
-</div>
+    <article class="card">
+      <div class="icon">📚</div>
+      <h3>৫. শিক্ষা ও গবেষণায় AI</h3>
+      <p>কঠিন বিষয় সহজভাবে বোঝা, পড়াশোনার পরিকল্পনা এবং তথ্য যাচাইয়ের সহায়ক পদ্ধতি জানুন।</p>
+    </article>
 
-<div class="tool">
-<div class="icon">🔍</div>
-<h3>AI Image Upscaler</h3>
-<p>ছবির Resolution ও বিস্তারিত মান বাড়ানোর পরিকল্পিত সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Image Upscaler')">বিস্তারিত | Details</button>
-</div>
+    <article class="card">
+      <div class="icon">💼</div>
+      <h3>৬. কাজ ও উৎপাদনশীলতায় AI</h3>
+      <p>ইমেইল, অফিসের কাজ, পরিকল্পনা, আইডিয়া এবং দৈনন্দিন কাজ গুছিয়ে নিতে AI ব্যবহার শিখুন।</p>
+    </article>
 
-<div class="tool">
-<div class="icon">🎨</div>
-<h3>AI Creative Effects</h3>
-<p>ছবিতে নতুন Creative Look ও AI Effects প্রয়োগের সুবিধা।</p>
-<span class="status">সংযোগাধীন | Coming Soon</span>
-<button onclick="showInfo('AI Creative Effects')">বিস্তারিত | Details</button>
-</div>
+    <article class="card">
+      <div class="icon">📱</div>
+      <h3>৭. Smart Technology</h3>
+      <p>স্মার্টফোন, ক্লাউড সার্ভিস, ডিজিটাল সহকারী ও আধুনিক প্রযুক্তির ব্যবহার জানুন।</p>
+    </article>
 
-</div>
+    <article class="card">
+      <div class="icon">🔐</div>
+      <h3>৮. AI Safety ও Privacy</h3>
+      <p>ব্যক্তিগত তথ্য সুরক্ষা, ভুয়া তথ্য শনাক্ত এবং দায়িত্বশীল AI ব্যবহারের নিয়ম শিখুন।</p>
+    </article>
+  </div>
+</section>
 
-<div class="info">
-<h3 style="color:#f0c040">🔐 নিরাপত্তা ও ব্যবহার | Security & Usage</h3>
-এই AI Tools পেজটি বর্তমানে পরিচিতিমূলক Dashboard।
-AI Backend সংযুক্ত হলে Registration ও Login-এর মাধ্যমে
-ব্যবহারকারীরা প্রকৃত AI সেবা নিতে পারবেন।
+<section class="container" style="padding-left:0;padding-right:0">
+  <div class="section-title">
+    <h2>AI ব্যবহারের প্রাথমিক পাঠ</h2>
+    <p>Beginner Friendly Practical Lessons</p>
+  </div>
 
-<br><br>
-This is currently an AI tools dashboard. Actual AI editing
-services will become available after backend integration.
-</div>
+  <div class="lesson">
+    <h3>পাঠ ১: Artificial Intelligence কী?</h3>
+    <p>
+      Artificial Intelligence বা কৃত্রিম বুদ্ধিমত্তা হলো কম্পিউটার
+      প্রযুক্তির এমন একটি ক্ষেত্র, যেখানে মেশিনকে তথ্য থেকে শেখা,
+      ভাষা বোঝা, বিষয় বিশ্লেষণ এবং নির্দিষ্ট কাজ সম্পাদনে সহায়তা করার
+      মতো সক্ষমতা দেওয়া হয়।
+    </p>
+    <ul>
+      <li>AI প্রশ্নের উত্তর দিতে পারে।</li>
+      <li>লেখা ও তথ্য সাজাতে সাহায্য করতে পারে।</li>
+      <li>ছবি, শব্দ ও অন্যান্য কনটেন্ট তৈরিতে সহায়তা করতে পারে।</li>
+      <li>তবে AI-এর উত্তর সবসময় সঠিক নাও হতে পারে।</li>
+    </ul>
+  </div>
 
-</div>
+  <div class="lesson">
+    <h3>পাঠ ২: AI-কে ভালো নির্দেশনা বা Prompt দেওয়া</h3>
+    <p>
+      AI-কে আপনি কী চান, কার জন্য চান এবং কীভাবে চান—তা পরিষ্কারভাবে
+      জানানোকে Prompt লেখা বলা হয়।
+    </p>
+    <div class="tip">
+      <strong>উদাহরণ Prompt:</strong><br>
+      "আমাকে সহজ বাংলায় Microsoft Excel-এর ৫টি প্রাথমিক কাজ উদাহরণসহ শেখান।"
+    </div>
+    <p>ভালো Prompt লেখার সময়:</p>
+    <ul>
+      <li>কাজটি স্পষ্টভাবে বলুন।</li>
+      <li>কোন ভাষায় উত্তর চান তা জানান।</li>
+      <li>উত্তরের ধরন বা দৈর্ঘ্য উল্লেখ করুন।</li>
+      <li>প্রয়োজনে একটি উদাহরণ দিন।</li>
+    </ul>
+  </div>
 
-<footer>© 2026 Rifat AI Photo Studio | Powered by Rifat Ahmed</footer>
+  <div class="lesson">
+    <h3>পাঠ ৩: AI দিয়ে লেখা ও কনটেন্ট তৈরি</h3>
+    <p>
+      AI দিয়ে কোনো লেখার খসড়া, বিষয়বস্তুর পরিকল্পনা, বানান সংশোধন
+      বা অনুবাদের সহায়তা নেওয়া যায়।
+    </p>
+    <ul>
+      <li>ইমেইলের খসড়া তৈরি।</li>
+      <li>বিষয়ভিত্তিক নিবন্ধের পরিকল্পনা।</li>
+      <li>বাংলা ও ইংরেজি অনুবাদে সহায়তা।</li>
+      <li>লেখা সংক্ষিপ্ত ও সহজ করা।</li>
+    </ul>
+    <div class="tip">
+      AI-এর তৈরি লেখা যাচাই করে নিজের বোঝাপড়া ও প্রয়োজন অনুযায়ী
+      সম্পাদনা করুন।
+    </div>
+  </div>
+
+  <div class="lesson">
+    <h3>পাঠ ৪: AI দিয়ে ছবি ও ডিজাইন</h3>
+    <p>
+      কিছু AI Tools লিখিত নির্দেশনা থেকে নতুন ছবি বা ডিজাইনের ধারণা
+      তৈরি করতে পারে। ভালো ফল পেতে ছবির বিষয়, পরিবেশ, রং, স্টাইল
+      ও প্রয়োজনীয় বৈশিষ্ট্য পরিষ্কারভাবে লিখুন।
+    </p>
+    <div class="tip">
+      <strong>উদাহরণ Prompt:</strong><br>
+      "Create a clean professional blue and gold technology banner
+      with a modern digital background."
+    </div>
+    <p>
+      প্রকাশ বা বাণিজ্যিক ব্যবহারের আগে সংশ্লিষ্ট টুলের লাইসেন্স,
+      ব্যবহারের শর্ত এবং কপিরাইট নিয়ম যাচাই করুন।
+    </p>
+  </div>
+
+  <div class="lesson">
+    <h3>পাঠ ৫: পড়াশোনা ও দৈনন্দিন কাজে AI</h3>
+    <ul>
+      <li>কোনো বিষয় সহজ ভাষায় ব্যাখ্যা করতে বলা।</li>
+      <li>পড়াশোনার রুটিন তৈরি করতে সহায়তা নেওয়া।</li>
+      <li>কোনো বিষয়ের অনুশীলনী প্রশ্ন তৈরি করা।</li>
+      <li>কাজের তালিকা ও পরিকল্পনা সাজানো।</li>
+    </ul>
+    <p>
+      AI-কে শেখার সহকারী হিসেবে ব্যবহার করুন। নিজের চিন্তা,
+      অনুশীলন এবং বোঝার বিকল্প হিসেবে নয়।
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>নতুনদের জন্য শেখার ধাপ</h2>
+    <p>আপনার শেখার যাত্রা শুরু করুন</p>
+  </div>
+  <ol class="steps">
+    <li>প্রথমে AI ও Smart Technology-এর প্রাথমিক ধারণা নিন।</li>
+    <li>একটি AI Assistant ব্যবহার করে সহজ প্রশ্ন করুন।</li>
+    <li>ভালো Prompt লেখা অনুশীলন করুন।</li>
+    <li>লেখা, পড়াশোনা ও ডিজাইনের ছোট কাজ অনুশীলন করুন।</li>
+    <li>AI-এর দেওয়া তথ্য অন্য নির্ভরযোগ্য উৎস থেকে যাচাই করুন।</li>
+    <li>নিরাপত্তা ও গোপনীয়তার নিয়ম মেনে নিয়মিত শিখুন।</li>
+  </ol>
+</section>
+
+<section id="safety">
+  <div class="section-title">
+    <h2>AI ব্যবহারে নিরাপত্তা ও সতর্কতা</h2>
+    <p>Use AI Responsibly and Safely</p>
+  </div>
+
+  <div class="lesson">
+    <ul>
+      <li>পাসওয়ার্ড, OTP, ব্যাংক তথ্য বা ব্যক্তিগত গোপন তথ্য AI-তে দেবেন না।</li>
+      <li>AI-এর উত্তরকে যাচাই ছাড়া শতভাগ সত্য ধরে নেবেন না।</li>
+      <li>ভুয়া ছবি, কণ্ঠস্বর ও প্রতারণামূলক কনটেন্ট সম্পর্কে সতর্ক থাকুন।</li>
+      <li>অন্যের ছবি, লেখা বা ব্যক্তিগত তথ্য অনুমতি ছাড়া ব্যবহার করবেন না।</li>
+      <li>গুরুত্বপূর্ণ চিকিৎসা, আইনগত বা আর্থিক সিদ্ধান্তে শুধু AI-এর ওপর নির্ভর করবেন না।</li>
+      <li>যে AI Tool ব্যবহার করছেন তার Privacy Policy ও Terms পড়ে নিন।</li>
+    </ul>
+    <div class="tip">
+      <strong>মনে রাখবেন:</strong>
+      AI একটি সহায়ক প্রযুক্তি। চূড়ান্ত সিদ্ধান্ত ও দায়িত্ব মানুষের।
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>আপনার শেখার অগ্রগতি যাচাই করুন</h2>
+    <p>Learning Checklist</p>
+  </div>
+
+  <div class="checklist">
+    <label><input type="checkbox"> AI কী তা বুঝতে পেরেছি।</label>
+    <label><input type="checkbox"> AI Assistant-কে প্রশ্ন করতে শিখেছি।</label>
+    <label><input type="checkbox"> সাধারণ Prompt লিখতে পেরেছি।</label>
+    <label><input type="checkbox"> AI দিয়ে লেখা সাজানোর অনুশীলন করেছি।</label>
+    <label><input type="checkbox"> AI-এর উত্তর যাচাই করার প্রয়োজন বুঝেছি।</label>
+    <label><input type="checkbox"> ব্যক্তিগত তথ্য সুরক্ষার নিয়ম শিখেছি।</label>
+  </div>
+</section>
+
+<section class="resources">
+  <div class="section-title">
+    <h2>বিশ্বস্ত AI শেখার রিসোর্স</h2>
+    <p>Official Learning & Information Sources</p>
+  </div>
+  <div class="lesson">
+    <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">OpenAI – Official Website</a>
+    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT – AI Assistant</a>
+    <a href="https://ai.google/" target="_blank" rel="noopener noreferrer">Google AI – Official Information</a>
+    <a href="https://www.microsoft.com/en-us/ai" target="_blank" rel="noopener noreferrer">Microsoft AI</a>
+    <a href="https://www.unesco.org/en/artificial-intelligence" target="_blank" rel="noopener noreferrer">UNESCO – Artificial Intelligence</a>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="section-title">
+    <h2>সাধারণ প্রশ্ন ও উত্তর</h2>
+    <p>Frequently Asked Questions</p>
+  </div>
+
+  <details>
+    <summary>AI কি নতুনদের জন্য শেখা কঠিন?</summary>
+    <p>না। প্রাথমিক ধারণা ও সহজ প্রশ্ন দিয়ে শুরু করলে ধীরে ধীরে AI ব্যবহার শেখা সম্ভব।</p>
+  </details>
+
+  <details>
+    <summary>AI কি সবসময় সঠিক উত্তর দেয়?</summary>
+    <p>না। AI ভুল, অসম্পূর্ণ বা পুরোনো তথ্য দিতে পারে। গুরুত্বপূর্ণ তথ্য যাচাই করা জরুরি।</p>
+  </details>
+
+  <details>
+    <summary>AI কি মানুষের কাজ পুরোপুরি করতে পারে?</summary>
+    <p>AI অনেক কাজে সহায়তা করতে পারে, কিন্তু মানুষের বিচারবুদ্ধি, অভিজ্ঞতা ও দায়িত্বের বিকল্প নয়।</p>
+  </details>
+
+  <details>
+    <summary>AI ব্যবহার করতে কি প্রোগ্রামিং জানতে হবে?</summary>
+    <p>সাধারণ AI Assistant ব্যবহারের জন্য প্রোগ্রামিং জানা বাধ্যতামূলক নয়।</p>
+  </details>
+
+  <details>
+    <summary>AI দিয়ে তৈরি লেখা বা ছবি কি যাচাই করা দরকার?</summary>
+    <p>হ্যাঁ। তথ্যের নির্ভুলতা, কপিরাইট, লাইসেন্স ও ব্যবহারের অনুমতি যাচাই করা উচিত।</p>
+  </details>
+</section>
+
+<section class="intro" style="text-align:center;margin-top:35px">
+  <h2>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</h2>
+  <p>
+    প্রযুক্তিকে বুঝুন, দায়িত্বশীলভাবে ব্যবহার করুন এবং
+    প্রতিদিন নতুন কিছু শেখার চেষ্টা করুন।
+  </p>
+  <a class="btn" href="index.html">মূল ওয়েবসাইটে ফিরে যান</a>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>Md Rifat Ahmed – Personal & Online Business</strong></p>
+  <p>AI Tools ও Smart Technology Learning Center</p>
+  <p>শিক্ষা, প্রযুক্তি ও দক্ষতা উন্নয়নের একটি উদ্যোগ</p>
+  <p>
+    <a href="privacy-policy.html">Privacy Policy</a> |
+    <a href="terms-and-conditions.html">Terms & Conditions</a> |
+    <a href="contact.html">Contact</a>
+  </p>
+  <p>© <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.</p>
+</footer>
 
 <script>
-function showInfo(tool){
- alert(
-  tool+
-  "\n\nএই AI সেবাটি এখনো Backend-এর সঙ্গে সংযুক্ত হয়নি।\n"+
-  "This AI service is coming soon."
- );
-}
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
