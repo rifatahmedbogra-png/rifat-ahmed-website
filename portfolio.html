@@ -1,298 +1,669 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071a30">
+<meta name="theme-color" content="#07172c">
 
-<title>Md Rifat Ahmed | Professional Portfolio</title>
+<title>Md Rifat Ahmed | Digital Creative Portfolio</title>
 
-<meta name="description" content="Explore Md Rifat Ahmed's portfolio featuring graphic design, web design, photo editing, Excel, digital marketing and creative digital projects.">
+<meta name="description" content="Explore the portfolio of Md Rifat Ahmed — graphic design, web design, photo editing, Excel, data entry and digital creative concepts.">
 <meta name="author" content="Md Rifat Ahmed">
 
 <style>
-:root {
-  --navy:#071a30;
-  --blue:#124779;
-  --gold:#f5bd32;
-  --white:#fff;
-  --light:#f3f6fb;
-  --text:#26364a;
-  --muted:#68788d;
+:root{
+  --navy:#07172c;
+  --navy2:#0b2340;
+  --blue:#14518a;
+  --gold:#efbd50;
+  --white:#ffffff;
+  --bg:#f4f7fb;
+  --text:#26374b;
+  --muted:#728096;
+  --border:#e2e8f0;
+  --shadow:0 12px 35px rgba(7,23,44,.08);
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 
 body{
-  font-family:Arial,"Noto Sans Bengali",sans-serif;
-  background:var(--light);
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
   color:var(--text);
   line-height:1.7;
 }
 
 a{text-decoration:none;color:inherit}
-.container{width:min(1120px,92%);margin:auto}
+
+button,input{font:inherit}
+
+.container{
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+.section{padding:85px 0}
+.white{background:#fff}
+
+.section-heading{
+  text-align:center;
+  max-width:680px;
+  margin:0 auto 42px;
+}
+
+.section-heading .mini{
+  color:#b17c16;
+  text-transform:uppercase;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.section-heading h2{
+  color:var(--navy);
+  font-size:clamp(27px,4vw,38px);
+  margin:8px 0;
+}
+
+.section-heading p{
+  color:var(--muted);
+  font-size:15px;
+}
+
+.heading-line{
+  width:58px;
+  height:4px;
+  background:var(--gold);
+  border-radius:10px;
+  margin:14px auto;
+}
+
+/* HEADER */
 
 header{
-  background:var(--navy);
-  color:white;
   position:sticky;
   top:0;
-  z-index:10;
-  box-shadow:0 4px 15px #0002;
+  z-index:100;
+  background:rgba(7,23,44,.97);
+  backdrop-filter:blur(12px);
+  box-shadow:0 5px 25px #0002;
 }
 
 .navbar{
-  min-height:70px;
+  min-height:76px;
   display:flex;
   justify-content:space-between;
   align-items:center;
-  gap:15px;
+  gap:20px;
 }
 
 .logo{
   font-size:21px;
-  font-weight:bold;
+  font-weight:900;
   color:var(--gold);
+  white-space:nowrap;
 }
 
-.logo span{color:white}
+.logo span{color:#fff}
 
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{font-size:14px;color:#e5edf7}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:22px;
+}
+
+nav a{
+  color:#e6edf6;
+  font-size:13px;
+  font-weight:700;
+  transition:.2s;
+}
+
 nav a:hover{color:var(--gold)}
 
+.nav-contact{
+  background:var(--gold);
+  color:var(--navy);
+  padding:9px 17px;
+  border-radius:7px;
+}
+
+/* HERO */
+
 .hero{
-  background:linear-gradient(125deg,#06172b,#124779 65%,#071a30);
-  color:white;
-  padding:75px 0;
+  background:
+    radial-gradient(circle at 80% 20%,#1a4c7b 0,transparent 32%),
+    linear-gradient(125deg,#061326,#0b2d50 65%,#07172c);
+  color:#fff;
+  padding:95px 0;
+  overflow:hidden;
 }
 
 .hero-grid{
   display:grid;
-  grid-template-columns:1fr 330px;
-  gap:35px;
+  grid-template-columns:1.3fr .7fr;
+  gap:65px;
   align-items:center;
 }
 
-.eyebrow{
+.hero-label{
   display:inline-block;
+  border:1px solid #efbd5070;
   color:var(--gold);
-  border:1px solid #f5bd3277;
+  padding:7px 16px;
   border-radius:30px;
-  padding:5px 14px;
-  font-size:13px;
-  margin-bottom:16px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.8px;
+  margin-bottom:20px;
 }
 
-.hero h1{font-size:clamp(35px,5vw,55px);line-height:1.2}
-.hero h1 span{color:var(--gold)}
-.hero h2{font-size:21px;font-weight:500;margin:14px 0}
-.hero p{color:#dce7f5;max-width:650px;margin-bottom:24px}
+.hero h1{
+  font-size:clamp(40px,6vw,66px);
+  line-height:1.13;
+  margin-bottom:14px;
+}
 
-.hero-image{
-  width:100%;
-  border:4px solid var(--gold);
-  border-radius:18px;
-  box-shadow:0 12px 35px #0005;
-  display:block;
+.hero h1 span{color:var(--gold)}
+
+.hero h2{
+  font-size:21px;
+  color:#d9e7f6;
+  font-weight:500;
+  margin-bottom:18px;
+}
+
+.hero p{
+  color:#c5d4e5;
+  max-width:650px;
+  font-size:15px;
+  margin-bottom:27px;
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
 }
 
 .btn{
   display:inline-block;
-  padding:11px 20px;
+  padding:13px 23px;
   border-radius:8px;
-  font-weight:bold;
-  margin:5px 7px 5px 0;
+  font-weight:800;
+  font-size:13px;
+  transition:.25s;
 }
 
-.btn-gold{background:var(--gold);color:var(--navy)}
-.btn-outline{border:1px solid white;color:white}
+.btn:hover{transform:translateY(-3px)}
 
-.section{padding:65px 0}
-.white{background:white}
+.btn-gold{
+  background:var(--gold);
+  color:var(--navy);
+}
 
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:29px;color:var(--navy)}
-.heading p{color:var(--muted);margin-top:7px}
-.line{width:65px;height:4px;background:var(--gold);margin:12px auto;border-radius:5px}
+.btn-outline{
+  border:1px solid #ffffff70;
+  color:#fff;
+}
+
+.hero-image-wrap{
+  position:relative;
+  max-width:370px;
+  margin:auto;
+}
+
+.hero-image{
+  width:100%;
+  display:block;
+  border-radius:22px;
+  border:4px solid var(--gold);
+  box-shadow:0 20px 60px #0005;
+}
+
+.hero-image-wrap:after{
+  content:"";
+  position:absolute;
+  inset:14px -14px -14px 14px;
+  border:1px solid #efbd5070;
+  border-radius:22px;
+  z-index:-1;
+}
+
+/* STATS */
+
+.stats{
+  background:#fff;
+  padding:28px 0;
+  box-shadow:0 5px 25px #07172c08;
+}
+
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  text-align:center;
+  gap:15px;
+}
+
+.stat strong{
+  display:block;
+  color:var(--navy);
+  font-size:28px;
+}
+
+.stat span{
+  color:var(--muted);
+  font-size:12px;
+  font-weight:700;
+}
+
+/* ABOUT */
 
 .about-grid{
   display:grid;
-  grid-template-columns:1.2fr .8fr;
-  gap:22px;
+  grid-template-columns:1.15fr .85fr;
+  gap:25px;
 }
 
 .panel{
-  background:white;
-  border:1px solid #dce5ef;
-  border-radius:14px;
-  padding:25px;
-  box-shadow:0 7px 20px #102b480c;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:30px;
+  box-shadow:var(--shadow);
 }
 
-.panel h3{color:var(--navy);margin-bottom:12px}
+.panel h3{
+  color:var(--navy);
+  font-size:21px;
+  margin-bottom:15px;
+}
 
-.info{list-style:none}
-.info li{padding:8px 0;border-bottom:1px solid #e5eaf0;font-size:14px}
-.info li:last-child{border:0}
-.info strong{color:var(--blue)}
+.panel p{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:13px;
+}
 
-.services{
+.info-list{list-style:none}
+
+.info-list li{
+  padding:10px 0;
+  border-bottom:1px solid var(--border);
+  font-size:13px;
+}
+
+.info-list li:last-child{border:0}
+
+.info-list strong{
+  color:var(--navy);
+  display:inline-block;
+  min-width:105px;
+}
+
+/* SERVICES */
+
+.services-grid{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:17px;
+  gap:19px;
 }
 
-.service{
-  background:white;
-  padding:23px 15px;
-  text-align:center;
-  border:1px solid #dce5ef;
+.service-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:27px 20px;
+  transition:.25s;
+}
+
+.service-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:#e8c66d;
+}
+
+.service-icon{
+  width:53px;
+  height:53px;
+  display:grid;
+  place-items:center;
+  background:#fff6df;
   border-radius:13px;
+  font-size:26px;
+  margin-bottom:17px;
 }
 
-.service .symbol{font-size:32px;margin-bottom:8px}
-.service h3{font-size:17px;color:var(--navy)}
-.service p{font-size:13px;color:var(--muted);margin-top:7px}
+.service-card h3{
+  color:var(--navy);
+  font-size:17px;
+  margin-bottom:8px;
+}
 
-.portfolio-count{
-  display:inline-block;
-  margin-top:12px;
-  background:#edf3fa;
-  color:#124779;
-  border:1px solid #d6e4f3;
-  border-radius:30px;
-  padding:7px 17px;
+.service-card p{
+  color:var(--muted);
   font-size:13px;
-  font-weight:bold;
 }
+
+/* PORTFOLIO */
+
+.portfolio-section{background:#f4f7fb}
+
+.portfolio-tools{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:18px;
+  margin-bottom:32px;
+}
+
+.search-box{
+  width:min(480px,100%);
+  position:relative;
+}
+
+.search-box input{
+  width:100%;
+  padding:14px 18px;
+  border:1px solid #dce4ef;
+  background:#fff;
+  border-radius:9px;
+  outline:none;
+  font-size:14px;
+}
+
+.search-box input:focus{
+  border-color:var(--blue);
+  box-shadow:0 0 0 3px #14518a15;
+}
+
+.filters{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
+.filter-btn{
+  border:1px solid #dce4ef;
+  background:#fff;
+  color:var(--text);
+  border-radius:30px;
+  padding:9px 16px;
+  font-size:12px;
+  font-weight:800;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+
+.project-count{
+  text-align:center;
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:24px;
+}
+
+.project-count strong{color:var(--blue)}
 
 .gallery{
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:22px;
+  gap:23px;
 }
 
 .project{
-  background:white;
-  border:1px solid #dce5ef;
+  background:#fff;
+  border:1px solid var(--border);
   border-radius:14px;
   overflow:hidden;
-  box-shadow:0 6px 20px #102b4810;
-  transition:.2s;
+  box-shadow:0 5px 18px #07172c08;
+  transition:.25s;
 }
 
 .project:hover{
   transform:translateY(-5px);
-  box-shadow:0 12px 26px #102b4820;
+  box-shadow:var(--shadow);
 }
+
+.project[hidden]{display:none}
 
 .project img{
-  display:block;
   width:100%;
-  height:240px;
+  height:230px;
+  display:block;
   object-fit:contain;
-  background:#e9eef5;
-  padding:7px;
+  background:#eaf0f7;
+  padding:8px;
+  transition:.3s;
 }
 
-.project-info{padding:17px}
-.project-info h3{font-size:18px;color:var(--navy);margin-bottom:6px}
-.project-info p{font-size:13px;color:var(--muted)}
+.project:hover img{transform:scale(1.02)}
 
-.tag{
+.project-info{padding:19px}
+
+.project-category{
+  color:#a5771d;
+  font-size:10px;
+  font-weight:900;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.project-info h3{
+  color:var(--navy);
+  font-size:17px;
+  margin:6px 0;
+}
+
+.project-info p{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.7;
+}
+
+.project-tag{
   display:inline-block;
-  margin-top:11px;
-  padding:4px 10px;
-  border-radius:20px;
+  margin-top:12px;
+  padding:5px 11px;
+  border-radius:30px;
   background:#edf3fa;
   color:#174a7e;
-  font-size:11px;
-  font-weight:bold;
+  font-size:10px;
+  font-weight:800;
 }
 
-.note{
-  margin-top:25px;
-  padding:15px;
-  border-radius:10px;
-  background:#fff8e5;
-  border:1px solid #f4d98d;
-  color:#76530c;
+.empty-message{
+  display:none;
+  text-align:center;
+  padding:35px;
+  color:var(--muted);
+  background:white;
+  border-radius:12px;
+  margin-top:20px;
+}
+
+/* WORK PROCESS */
+
+.process-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.process-card{
+  background:#fff;
+  border:1px solid var(--border);
+  padding:24px;
+  border-radius:13px;
+}
+
+.process-number{
+  color:#b17c16;
+  font-size:13px;
+  font-weight:900;
+}
+
+.process-card h3{
+  color:var(--navy);
+  font-size:17px;
+  margin:9px 0;
+}
+
+.process-card p{
+  color:var(--muted);
   font-size:13px;
 }
 
-.values{
+/* VALUES */
+
+.values-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:18px;
 }
 
-.value{
-  background:white;
-  padding:22px;
-  border:1px solid #dce5ef;
+.value-card{
+  background:#fff;
+  border:1px solid var(--border);
+  padding:23px;
   border-radius:13px;
 }
 
-.value h3{color:var(--navy);margin-bottom:7px}
-.value p{font-size:13px;color:var(--muted)}
-
-.contact{
-  background:linear-gradient(125deg,#071a30,#124779);
-  color:white;
+.value-card h3{
+  color:var(--navy);
+  font-size:16px;
+  margin-bottom:7px;
 }
 
-.contact .heading h2{color:white}
-.contact .heading p{color:#dce7f5}
+.value-card p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* CONTACT */
+
+.contact{
+  background:
+    radial-gradient(circle at 85% 10%,#164675,transparent 35%),
+    linear-gradient(125deg,#061326,#0b2d50);
+  color:#fff;
+}
+
+.contact .section-heading h2{color:#fff}
+.contact .section-heading p{color:#c7d7e8}
 
 .contact-grid{
   display:grid;
   grid-template-columns:repeat(2,1fr);
-  gap:17px;
+  gap:18px;
 }
 
 .contact-card{
-  padding:20px;
-  background:#ffffff12;
-  border:1px solid #ffffff35;
-  border-radius:12px;
+  padding:23px;
+  border:1px solid #ffffff30;
+  background:#ffffff0c;
+  border-radius:13px;
+}
+
+.contact-card h3{
+  color:var(--gold);
+  font-size:16px;
+  margin-bottom:7px;
+}
+
+.contact-card p{
+  color:#dce7f5;
+  font-size:14px;
   overflow-wrap:anywhere;
 }
 
-.contact-card h3{color:var(--gold);margin-bottom:7px}
-.contact-card a{color:white;text-decoration:underline;text-decoration-color:var(--gold)}
+.contact-card a{
+  color:#fff;
+  text-decoration:underline;
+  text-decoration-color:var(--gold);
+}
 
-.center{text-align:center;margin-top:25px}
+.contact-actions{
+  text-align:center;
+  margin-top:30px;
+}
+
+/* FOOTER */
 
 footer{
-  background:#041020;
-  color:#bac8d8;
+  background:#040e1c;
+  color:#aebed0;
   text-align:center;
-  padding:24px 12px;
-  font-size:13px;
+  padding:28px 15px;
+  font-size:12px;
 }
 
 footer strong{color:var(--gold)}
+footer p{margin:4px}
 
-@media(max-width:850px){
-  .hero-grid{grid-template-columns:1fr 260px}
-  .services{grid-template-columns:repeat(2,1fr)}
+/* RESPONSIVE */
+
+@media(max-width:900px){
+  .hero-grid{gap:35px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
   .gallery{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
 }
 
-@media(max-width:600px){
-  .navbar{flex-direction:column;padding:13px 0}
-  nav{justify-content:center;gap:12px}
-  nav a{font-size:12px}
-  .hero{padding:45px 0}
-  .hero-grid{grid-template-columns:1fr;text-align:center}
-  .hero-image{max-width:300px;margin:auto}
-  .about-grid,.gallery,.values,.contact-grid{grid-template-columns:1fr}
-  .section{padding:45px 0}
-  .heading h2{font-size:24px}
-  .project img{height:220px}
+@media(max-width:650px){
+  .navbar{
+    flex-direction:column;
+    padding:14px 0;
+  }
+
+  nav{
+    justify-content:center;
+    gap:13px;
+  }
+
+  nav a{font-size:11px}
+
+  .hero{padding:58px 0}
+
+  .hero-grid{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .hero p{margin-left:auto;margin-right:auto}
+
+  .hero-actions{justify-content:center}
+
+  .hero-image-wrap{max-width:270px}
+
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+
+  .about-grid,
+  .contact-grid,
+  .values-grid{grid-template-columns:1fr}
+
+  .gallery{grid-template-columns:1fr}
+
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+
+  .process-grid{grid-template-columns:1fr}
+
+  .section{padding:60px 0}
+
+  .project img{height:230px}
+}
+
+@media(max-width:380px){
+  .services-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -301,411 +672,812 @@ footer strong{color:var(--gold)}
 
 <header>
   <div class="container navbar">
-    <a href="#home" class="logo">Rifat <span>Portfolio</span></a>
+    <a href="#home" class="logo">RIFAT<span> PORTFOLIO</span></a>
+
     <nav>
-      <a href="#home">হোম</a>
-      <a href="#about">পরিচিতি</a>
-      <a href="#services">সার্ভিস</a>
-      <a href="#portfolio">কাজের নমুনা</a>
-      <a href="#contact">যোগাযোগ</a>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#process">Process</a>
+      <a href="#contact" class="nav-contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
   <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">WELCOME TO MY PORTFOLIO</span>
-      <h1>Md <span>Rifat Ahmed</span></h1>
-      <h2>Digital Services & Creative Work</h2>
-      <p>
-        স্বাগতম আমার পেশাদার পোর্টফোলিওতে।
-        এখানে আমার ডিজিটাল কাজের নমুনা, ডিজাইন ধারণা,
-        ওয়েব ডিজাইন এবং অফিস-সম্পর্কিত কাজের পরিচিতি
-        দেখতে পারবেন। আমি নিয়মিত নতুন দক্ষতা শিখছি
-        এবং অনুশীলনের মাধ্যমে কাজের মান উন্নত করছি।
-      </p>
-      <a href="#portfolio" class="btn btn-gold">কাজের নমুনা দেখুন</a>
-      <a href="#contact" class="btn btn-outline">যোগাযোগ করুন</a>
-    </div>
 
     <div>
-      <img class="hero-image"
+      <span class="hero-label">WELCOME TO MY PORTFOLIO</span>
+
+      <h1>Md <span>Rifat Ahmed</span></h1>
+
+      <h2>Digital Services | Creative Design | Web Solutions</h2>
+
+      <p>
+        Welcome to my professional portfolio. I am an aspiring
+        digital service provider focused on creative design,
+        website development, photo editing, Excel and digital
+        productivity. I continuously learn, practice and improve
+        my skills to deliver responsible and quality-focused work.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-gold">Explore My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap">
+      <img
+        class="hero-image"
         src="images/profile-design.jpg"
         alt="Md Rifat Ahmed Portfolio Profile">
     </div>
+
   </div>
 </section>
+
+<!-- STATS -->
+
+<section class="stats">
+  <div class="container stats-grid">
+
+    <div class="stat">
+      <strong>43+</strong>
+      <span>Portfolio Samples</span>
+    </div>
+
+    <div class="stat">
+      <strong>08+</strong>
+      <span>Creative Categories</span>
+    </div>
+
+    <div class="stat">
+      <strong>100%</strong>
+      <span>Learning Mindset</span>
+    </div>
+
+    <div class="stat">
+      <strong>24/7</strong>
+      <span>Online Portfolio</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
 
 <section class="section white" id="about">
   <div class="container">
-    <div class="heading">
-      <h2>About Me | আমার পরিচিতি</h2>
-      <div class="line"></div>
-      <p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+
+    <div class="section-heading">
+      <span class="mini">ABOUT ME</span>
+      <h2>Professional Introduction</h2>
+      <div class="heading-line"></div>
+      <p>Learn, improve and create meaningful digital experiences.</p>
     </div>
 
     <div class="about-grid">
+
       <div class="panel">
-        <h3>আমি Md Rifat Ahmed</h3>
+        <h3>Hello, I am Md Rifat Ahmed.</h3>
+
         <p>
-          আমি একজন আগ্রহী শিক্ষার্থী ও নতুন ডিজিটাল সার্ভিস
-          প্রদানকারী। Graphic Design, Web Design, Excel,
-          Data Entry এবং বাংলা ও ইংরেজি টাইপিং বিষয়ে
-          নিজের দক্ষতা উন্নয়নে কাজ করছি।
+          I am an aspiring digital professional from Bangladesh
+          with a strong interest in graphic design, web design,
+          photo editing, Excel, data entry and digital services.
         </p>
-        <br>
+
         <p>
-          প্রতিটি কাজের নির্দেশনা ভালোভাবে বোঝা, কাজ যাচাই করা,
-          দায়িত্বশীল থাকা এবং নতুন কিছু শেখাকে গুরুত্ব দিই।
-          আমার লক্ষ্য হলো ধীরে ধীরে বাস্তব কাজের অভিজ্ঞতা অর্জন করা।
+          I enjoy learning new technologies and practicing
+          creative solutions. My approach is based on clear
+          communication, careful work and continuous improvement.
+        </p>
+
+        <p>
+          My goal is to develop practical skills, build a strong
+          professional portfolio and gain real-world work experience.
         </p>
       </div>
 
       <div class="panel">
-        <h3>Portfolio Information</h3>
-        <ul class="info">
+        <h3>Personal Information</h3>
+
+        <ul class="info-list">
           <li><strong>Name:</strong> Md Rifat Ahmed</li>
-          <li><strong>Brand:</strong> Rifat Tools & Documents</li>
           <li><strong>Location:</strong> Bangladesh</li>
-          <li><strong>Language:</strong> বাংলা ও English</li>
-          <li><strong>Work:</strong> Digital Services</li>
-          <li><strong>Portfolio:</strong> Sample Projects</li>
+          <li><strong>Brand:</strong> Rifat Tools & Documents</li>
+          <li><strong>Language:</strong> Bengali & English</li>
+          <li><strong>Focus:</strong> Digital Creative Services</li>
+          <li><strong>Portfolio:</strong> Concept & Practice Samples</li>
         </ul>
       </div>
+
     </div>
   </div>
 </section>
+
+<!-- SERVICES -->
 
 <section class="section" id="services">
   <div class="container">
-    <div class="heading">
-      <h2>My Services | আমার কাজের বিভাগ</h2>
-      <div class="line"></div>
-      <p>আমার আগ্রহ ও অনুশীলনের ক্ষেত্রসমূহ</p>
+
+    <div class="section-heading">
+      <span class="mini">WHAT I EXPLORE</span>
+      <h2>My Service Areas</h2>
+      <div class="heading-line"></div>
+      <p>Creative and digital work areas I am developing and practicing.</p>
     </div>
 
-    <div class="services">
-      <div class="service">
-        <div class="symbol">🎨</div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
         <h3>Graphic Design</h3>
-        <p>Social Media Post, Banner, Poster ও Logo Design ধারণা।</p>
+        <p>Logo concepts, banners, posters, business cards and social media graphics.</p>
       </div>
 
-      <div class="service">
-        <div class="symbol">💻</div>
+      <div class="service-card">
+        <div class="service-icon">💻</div>
         <h3>Web Design</h3>
-        <p>HTML, CSS ও Responsive Webpage Design।</p>
+        <p>HTML, CSS, responsive layouts and modern website interface concepts.</p>
       </div>
 
-      <div class="service">
-        <div class="symbol">📊</div>
+      <div class="service-card">
+        <div class="service-icon">📸</div>
+        <h3>Photo Editing</h3>
+        <p>Image enhancement, background editing and creative photo presentation.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📊</div>
         <h3>Excel & Data Entry</h3>
-        <p>Spreadsheet, Data Organization ও সাধারণ রিপোর্ট।</p>
+        <p>Spreadsheet organization, data entry and basic reporting practice.</p>
       </div>
 
-      <div class="service">
-        <div class="symbol">📝</div>
-        <h3>Typing & Documents</h3>
-        <p>বাংলা ও ইংরেজি টাইপিং এবং Document Formatting।</p>
+      <div class="service-card">
+        <div class="service-icon">📝</div>
+        <h3>Document Design</h3>
+        <p>Document formatting, reports, proposals and professional layouts.</p>
       </div>
+
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Social Media Design</h3>
+        <p>Creative content concepts for Facebook and other social platforms.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <h3>Digital Marketing</h3>
+        <p>Digital promotion concepts, online visibility and marketing graphics.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🤖</div>
+        <h3>AI Creative Concepts</h3>
+        <p>Exploring AI-assisted creative workflows and digital design ideas.</p>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section class="section white" id="portfolio">
+<!-- PORTFOLIO -->
+
+<section class="section portfolio-section" id="portfolio">
   <div class="container">
 
-    <div class="heading">
-      <h2>My Portfolio | কাজের নমুনা</h2>
-      <div class="line"></div>
-      <p>আমার তৈরি ও অনুশীলন করা ডিজাইনের নমুনা</p>
-      <span class="portfolio-count">23 Portfolio Projects</span>
+    <div class="section-heading">
+      <span class="mini">SELECTED WORK</span>
+      <h2>My Portfolio Projects</h2>
+      <div class="heading-line"></div>
+      <p>
+        Explore a collection of design concepts, practice projects
+        and creative digital samples.
+      </p>
     </div>
 
-    <div class="gallery">
+    <div class="portfolio-tools">
 
-      <!-- PREVIOUS PORTFOLIO PROJECTS: PRESERVED -->
+      <div class="search-box">
+        <input
+          type="search"
+          id="projectSearch"
+          placeholder="Search projects by name..."
+          aria-label="Search portfolio projects">
+      </div>
 
-      <article class="project">
-        <img src="images/profile-design.jpg" alt="Personal Branding Design">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+        <button class="filter-btn" data-filter="photo">Photo Editing</button>
+        <button class="filter-btn" data-filter="office">Office & Documents</button>
+        <button class="filter-btn" data-filter="marketing">Marketing & SEO</button>
+        <button class="filter-btn" data-filter="digital">Digital & AI</button>
+      </div>
+
+    </div>
+
+    <div class="project-count">
+      Showing <strong id="visibleCount">43</strong> of 43 projects
+    </div>
+
+    <div class="gallery" id="projectGallery">
+
+      <!-- ORIGINAL 11 PROJECTS -->
+
+      <article class="project" data-category="branding">
+        <img src="images/profile-design.jpg" alt="Personal Branding Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Branding</span>
           <h3>Personal Branding</h3>
-          <p>Md Rifat Ahmed-এর ব্যক্তিগত পরিচিতি ও ব্র্যান্ডিং ডিজাইন।</p>
-          <span class="tag">Branding Sample</span>
+          <p>Personal identity and portfolio branding design sample.</p>
+          <span class="project-tag">Branding Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/graphic-design.jpg" alt="Graphic Design Sample">
+      <article class="project" data-category="graphic">
+        <img src="images/graphic-design.jpg" alt="Graphic Design Sample" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Graphic Design</span>
           <h3>Graphic Design</h3>
-          <p>ব্যবসায়িক প্রচারণা ও সোশ্যাল মিডিয়া ডিজাইনের নমুনা।</p>
-          <span class="tag">Graphic Design Sample</span>
+          <p>Creative promotional and visual communication design.</p>
+          <span class="project-tag">Graphic Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/web-design.jpg" alt="Web Design Sample">
+      <article class="project" data-category="web">
+        <img src="images/web-design.jpg" alt="Website Design Sample" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Web Design</span>
           <h3>Website Design</h3>
-          <p>আধুনিক ওয়েবসাইট লেআউট ও ডিজাইন ধারণা।</p>
-          <span class="tag">Web Design Sample</span>
+          <p>Modern website layout and interface design concept.</p>
+          <span class="project-tag">Web Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/excel-design.jpg" alt="Excel Data Entry Sample">
+      <article class="project" data-category="office">
+        <img src="images/excel-design.jpg" alt="Excel Design Sample" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Office & Data</span>
           <h3>Excel & Data Entry</h3>
-          <p>তথ্য সাজানো ও সাধারণ রিপোর্টের নমুনা।</p>
-          <span class="tag">Excel Sample</span>
+          <p>Spreadsheet organization and basic reporting sample.</p>
+          <span class="project-tag">Excel Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/logo-design.png" alt="Logo Design Sample">
+      <article class="project" data-category="branding">
+        <img src="images/logo-design.png" alt="Logo Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Branding</span>
           <h3>Logo Design</h3>
-          <p>ব্র্যান্ড পরিচিতির জন্য লোগো ডিজাইনের ধারণা।</p>
-          <span class="tag">Logo Sample</span>
+          <p>Creative logo concept for brand identity.</p>
+          <span class="project-tag">Logo Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/business-card.png" alt="Business Card Sample">
+      <article class="project" data-category="branding">
+        <img src="images/business-card.png" alt="Business Card" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Branding</span>
           <h3>Business Card</h3>
-          <p>ব্যক্তিগত ও ব্যবসায়িক পরিচিতির কার্ড ডিজাইন।</p>
-          <span class="tag">Business Card Sample</span>
+          <p>Personal and professional business card layout.</p>
+          <span class="project-tag">Card Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/facebook-cover.png" alt="Facebook Cover Design">
+      <article class="project" data-category="social">
+        <img src="images/facebook-cover.png" alt="Facebook Cover" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Social Media</span>
           <h3>Facebook Cover</h3>
-          <p>সোশ্যাল মিডিয়া পেজের কভার ডিজাইনের নমুনা।</p>
-          <span class="tag">Social Media Sample</span>
+          <p>Social media page cover design concept.</p>
+          <span class="project-tag">Social Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/youtube-thumbnail.png" alt="YouTube Thumbnail Sample">
+      <article class="project" data-category="social">
+        <img src="images/youtube-thumbnail.png" alt="YouTube Thumbnail" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Social Media</span>
           <h3>YouTube Thumbnail</h3>
-          <p>ভিডিও প্রচারণার জন্য থাম্বনেইল ডিজাইন।</p>
-          <span class="tag">Thumbnail Sample</span>
+          <p>Promotional thumbnail design for video content.</p>
+          <span class="project-tag">Thumbnail Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/restaurant-design.png" alt="Restaurant Promotion Design">
+      <article class="project" data-category="graphic">
+        <img src="images/restaurant-design.png" alt="Restaurant Promotion" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Graphic Design</span>
           <h3>Restaurant Promotion</h3>
-          <p>রেস্টুরেন্ট ও খাবারের বিজ্ঞাপনের ডিজাইন ধারণা।</p>
-          <span class="tag">Advertisement Sample</span>
+          <p>Restaurant and food advertising design concept.</p>
+          <span class="project-tag">Advertising Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/ecommerce-design.png" alt="E-commerce Design Sample">
+      <article class="project" data-category="graphic">
+        <img src="images/ecommerce-design.png" alt="Ecommerce Promotion" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Graphic Design</span>
           <h3>E-commerce Promotion</h3>
-          <p>অনলাইন শপ ও পণ্য প্রচারণার ডিজাইন নমুনা।</p>
-          <span class="tag">E-commerce Sample</span>
+          <p>Online shop and product promotion design.</p>
+          <span class="project-tag">E-commerce Sample</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/qr-barcode-design.png" alt="QR and Barcode Design">
+      <article class="project" data-category="digital">
+        <img src="images/qr-barcode-design.png" alt="QR Barcode Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Digital</span>
           <h3>QR & Barcode Design</h3>
-          <p>QR Code ও Barcode সম্পর্কিত ডিজাইন নমুনা।</p>
-          <span class="tag">Digital Tool Sample</span>
+          <p>Digital QR and barcode presentation concept.</p>
+          <span class="project-tag">Digital Sample</span>
         </div>
       </article>
 
-      <!-- NEW 12 PORTFOLIO PROJECTS -->
+      <!-- PREVIOUS 12 PROJECTS -->
 
-      <article class="project">
-        <img src="images/01-logo-brand-identity.jpg" alt="Logo and Brand Identity Design">
+      <article class="project" data-category="branding">
+        <img src="images/01-logo-brand-identity.jpg" alt="Logo Brand Identity" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Branding</span>
           <h3>Logo & Brand Identity</h3>
-          <p>আধুনিক ব্র্যান্ড পরিচিতি, লোগো এবং ভিজ্যুয়াল আইডেন্টিটির ধারণা।</p>
-          <span class="tag">New Branding Concept</span>
+          <p>Modern brand identity and visual branding concept.</p>
+          <span class="project-tag">Branding Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/02-business-card-design.jpg" alt="Business Card Design">
+      <article class="project" data-category="branding">
+        <img src="images/02-business-card-design.jpg" alt="Business Card Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Branding</span>
           <h3>Professional Business Card</h3>
-          <p>প্রফেশনাল ব্যক্তিগত ও ব্যবসায়িক পরিচিতির কার্ড ডিজাইন।</p>
-          <span class="tag">New Business Card Concept</span>
+          <p>Professional personal and business card concept.</p>
+          <span class="project-tag">Card Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/03-web-design.jpg" alt="Modern Web Design">
+      <article class="project" data-category="web">
+        <img src="images/03-web-design.jpg" alt="Modern Web Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Web Design</span>
           <h3>Modern Website Design</h3>
-          <p>আধুনিক ব্যবসায়িক ওয়েবসাইটের লেআউট ও UI ডিজাইন ধারণা।</p>
-          <span class="tag">New Web Design Concept</span>
+          <p>Modern business website layout and UI concept.</p>
+          <span class="project-tag">Web Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/04-social-media-design.jpg" alt="Social Media Design">
+      <article class="project" data-category="social">
+        <img src="images/04-social-media-design.jpg" alt="Social Media Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Social Media</span>
           <h3>Social Media Design</h3>
-          <p>Facebook, Instagram ও অন্যান্য সামাজিক মাধ্যমের প্রচারণামূলক ডিজাইন।</p>
-          <span class="tag">New Social Media Concept</span>
+          <p>Promotional creative concepts for social platforms.</p>
+          <span class="project-tag">Social Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/05-photo-editing.jpg" alt="Photo Editing Before and After with Black Panjabi">
+      <article class="project" data-category="photo">
+        <img src="images/05-photo-editing.jpg" alt="Photo Editing Before After" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Photo Editing</span>
           <h3>Photo Editing – Before & After</h3>
-          <p>নিজের ছবির ভিত্তিতে কালো পাঞ্জাবি পরা Before & After Photo Editing নমুনা।</p>
-          <span class="tag">Personal Photo Editing Concept</span>
+          <p>Photo editing and creative image transformation sample.</p>
+          <span class="project-tag">Photo Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/06-data-entry-excel.jpg" alt="Data Entry and Excel Dashboard">
+      <article class="project" data-category="office">
+        <img src="images/06-data-entry-excel.jpg" alt="Excel Dashboard" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Office & Data</span>
           <h3>Excel Dashboard & Data Entry</h3>
-          <p>Spreadsheet, তথ্য সাজানো, চার্ট এবং সাধারণ রিপোর্টের ডিজাইন।</p>
-          <span class="tag">New Excel Concept</span>
+          <p>Spreadsheet, data organization and reporting concept.</p>
+          <span class="project-tag">Excel Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/07-document-design.jpg" alt="Professional Document Design">
+      <article class="project" data-category="office">
+        <img src="images/07-document-design.jpg" alt="Document Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Office & Documents</span>
           <h3>Professional Document Design</h3>
-          <p>Report, Proposal, Form এবং Business Document Formatting-এর নমুনা।</p>
-          <span class="tag">New Document Concept</span>
+          <p>Report, proposal and business document layout.</p>
+          <span class="project-tag">Document Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/08-qr-code-barcode.jpg" alt="QR Code and Barcode Design">
+      <article class="project" data-category="digital">
+        <img src="images/08-qr-code-barcode.jpg" alt="QR Code Barcode" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Digital</span>
           <h3>QR Code & Barcode Design</h3>
-          <p>ডিজিটাল QR Code ও Barcode উপস্থাপনার ডিজাইন নমুনা।</p>
-          <span class="tag">New QR Design Concept</span>
+          <p>Digital QR and barcode presentation design.</p>
+          <span class="project-tag">QR Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/09-digital-marketing.jpg" alt="Digital Marketing Design">
+      <article class="project" data-category="marketing">
+        <img src="images/09-digital-marketing.jpg" alt="Digital Marketing" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Marketing</span>
           <h3>Digital Marketing</h3>
-          <p>অনলাইন প্রচারণা, ডিজিটাল মার্কেটিং এবং ব্যবসা বৃদ্ধির ভিজ্যুয়াল ধারণা।</p>
-          <span class="tag">New Marketing Concept</span>
+          <p>Online promotion and digital marketing visual concepts.</p>
+          <span class="project-tag">Marketing Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/10-seo-optimization.jpg" alt="SEO Optimization Concept">
+      <article class="project" data-category="marketing">
+        <img src="images/10-seo-optimization.jpg" alt="SEO Optimization" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Marketing & SEO</span>
           <h3>SEO & Optimization</h3>
-          <p>Search Engine Optimization এবং অনলাইন দৃশ্যমানতা বৃদ্ধির ধারণা।</p>
-          <span class="tag">New SEO Concept</span>
+          <p>Search engine optimization and online visibility concepts.</p>
+          <span class="project-tag">SEO Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/11-ai-creative-services.jpg" alt="AI Creative Services">
+      <article class="project" data-category="digital">
+        <img src="images/11-ai-creative-services.jpg" alt="AI Creative Services" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Digital & AI</span>
           <h3>AI Creative Services</h3>
-          <p>Artificial Intelligence ভিত্তিক সৃজনশীল ডিজাইন ও প্রযুক্তির ধারণা।</p>
-          <span class="tag">New AI Concept</span>
+          <p>AI-assisted creative design and digital technology concepts.</p>
+          <span class="project-tag">AI Concept</span>
         </div>
       </article>
 
-      <article class="project">
-        <img src="images/12-ecommerce-design.jpg" alt="E-commerce Design">
+      <article class="project" data-category="web">
+        <img src="images/12-ecommerce-design.jpg" alt="Ecommerce Design" loading="lazy">
         <div class="project-info">
+          <span class="project-category">Web Design</span>
           <h3>E-commerce Design</h3>
-          <p>Online Store, Product Display এবং Shopping Interface-এর ডিজাইন ধারণা।</p>
-          <span class="tag">New E-commerce Concept</span>
+          <p>Online store and shopping interface design concept.</p>
+          <span class="project-tag">E-commerce Concept</span>
+        </div>
+      </article>
+
+      <!-- NEW 20 PROJECTS -->
+
+      <article class="project" data-category="branding">
+        <img src="images/13-logo-branding.jpg" alt="Logo Branding" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Branding</span>
+          <h3>Creative Logo Branding</h3>
+          <p>Creative logo and visual identity design sample.</p>
+          <span class="project-tag">Branding Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="branding">
+        <img src="images/14-business-card.jpg" alt="Business Card" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Branding</span>
+          <h3>Modern Business Card</h3>
+          <p>Modern and professional business card design.</p>
+          <span class="project-tag">Card Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="web">
+        <img src="images/15-website-design.jpg" alt="Website Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Web Design</span>
+          <h3>Business Website Layout</h3>
+          <p>Professional business website design and layout.</p>
+          <span class="project-tag">Website Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="social">
+        <img src="images/16-social-media-design.jpg" alt="Social Media Creative" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Social Media</span>
+          <h3>Social Media Creatives</h3>
+          <p>Creative social media graphics and promotional layouts.</p>
+          <span class="project-tag">Social Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="photo">
+        <img src="images/17-photo-editing.jpg" alt="Creative Photo Editing" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Photo Editing</span>
+          <h3>Creative Photo Editing</h3>
+          <p>Photo enhancement, background and visual editing concepts.</p>
+          <span class="project-tag">Photo Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="office">
+        <img src="images/18-excel-data-entry.jpg" alt="Excel Data Entry" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Office & Data</span>
+          <h3>Excel & Data Management</h3>
+          <p>Spreadsheet management and data entry practice.</p>
+          <span class="project-tag">Excel Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="office">
+        <img src="images/19-document-design.jpg" alt="Business Document" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Office & Documents</span>
+          <h3>Business Document Layout</h3>
+          <p>Professional reports and business document formatting.</p>
+          <span class="project-tag">Document Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="digital">
+        <img src="images/20-qr-barcode-design.jpg" alt="QR Barcode Presentation" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Digital</span>
+          <h3>QR & Barcode Presentation</h3>
+          <p>QR and barcode design presentation sample.</p>
+          <span class="project-tag">QR Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="marketing">
+        <img src="images/21-digital-marketing.jpg" alt="Digital Marketing Creative" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Marketing</span>
+          <h3>Digital Marketing Creative</h3>
+          <p>Online business promotion and marketing graphics.</p>
+          <span class="project-tag">Marketing Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="marketing">
+        <img src="images/22-seo-optimization.jpg" alt="SEO Optimization" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Marketing & SEO</span>
+          <h3>SEO Optimization</h3>
+          <p>Website visibility and search optimization concept.</p>
+          <span class="project-tag">SEO Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="digital">
+        <img src="images/23-ai-creative-services.jpg" alt="AI Creative Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Digital & AI</span>
+          <h3>AI Creative Design</h3>
+          <p>AI-assisted creative design and technology concepts.</p>
+          <span class="project-tag">AI Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="web">
+        <img src="images/24-ecommerce-design.jpg" alt="Ecommerce Store Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Web Design</span>
+          <h3>E-commerce Store Design</h3>
+          <p>Online store and product display interface concept.</p>
+          <span class="project-tag">E-commerce Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="graphic">
+        <img src="images/25-graphic-design.jpg" alt="Creative Graphic Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Graphic Design</span>
+          <h3>Creative Graphic Design</h3>
+          <p>Creative visual design and graphic composition sample.</p>
+          <span class="project-tag">Graphic Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="web">
+        <img src="images/26-web-development.jpg" alt="Web Development" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Web Design</span>
+          <h3>Web Development Concept</h3>
+          <p>Website layout and web development design concept.</p>
+          <span class="project-tag">Web Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="social">
+        <img src="images/27-social-media-promotion.jpg" alt="Social Media Promotion" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Social Media</span>
+          <h3>Social Media Promotion</h3>
+          <p>Business promotion concepts for social media platforms.</p>
+          <span class="project-tag">Promotion Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="graphic">
+        <img src="images/28-banner-design.jpg" alt="Banner Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Graphic Design</span>
+          <h3>Professional Banner Design</h3>
+          <p>Promotional banner concepts for online and print use.</p>
+          <span class="project-tag">Banner Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="graphic">
+        <img src="images/29-poster-design.jpg" alt="Poster Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Graphic Design</span>
+          <h3>Creative Poster Design</h3>
+          <p>Event and promotional poster design sample.</p>
+          <span class="project-tag">Poster Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="graphic">
+        <img src="images/30-print-design.jpg" alt="Print Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Graphic Design</span>
+          <h3>Print Design</h3>
+          <p>Print-ready promotional design concepts.</p>
+          <span class="project-tag">Print Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="graphic">
+        <img src="images/31-menu-design.jpg" alt="Restaurant Menu Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Graphic Design</span>
+          <h3>Restaurant Menu Design</h3>
+          <p>Restaurant and cafe menu layout concept.</p>
+          <span class="project-tag">Menu Concept</span>
+        </div>
+      </article>
+
+      <article class="project" data-category="office">
+        <img src="images/32-presentation-design.jpg" alt="Presentation Design" loading="lazy">
+        <div class="project-info">
+          <span class="project-category">Office & Documents</span>
+          <h3>Professional Presentation</h3>
+          <p>Business and educational presentation design concept.</p>
+          <span class="project-tag">Presentation Concept</span>
         </div>
       </article>
 
     </div>
 
-    <div class="note">
-      <strong>Portfolio Note:</strong>
-      এখানে প্রদর্শিত ছবিগুলো পরিচিতি, অনুশীলন ও ধারণাভিত্তিক
-      নমুনা হিসেবে দেখানো হয়েছে। এগুলো বাস্তব ক্লায়েন্টের
-      সম্পন্ন কাজ হিসেবে দাবি করা হচ্ছে না। নতুন ডিজাইনগুলো
-      Concept Sample হিসেবে উপস্থাপন করা হয়েছে।
+    <div class="empty-message" id="emptyMessage">
+      No matching projects found. Try another search.
+    </div>
+
+    <div class="panel" style="margin-top:35px;background:#fff9e9;border-color:#f1dca7">
+      <h3 style="font-size:16px">Portfolio Transparency</h3>
+      <p style="margin:0">
+        The images displayed in this portfolio include concept designs,
+        practice projects and illustrative samples. They are presented
+        for demonstration purposes and are not claimed as completed
+        client projects unless explicitly identified as such.
+      </p>
     </div>
 
   </div>
 </section>
+
+<!-- PROCESS -->
+
+<section class="section white" id="process">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="mini">HOW I WORK</span>
+      <h2>My Work Approach</h2>
+      <div class="heading-line"></div>
+      <p>A simple and responsible approach to learning and completing tasks.</p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <span class="process-number">STEP 01</span>
+        <h3>Understand</h3>
+        <p>Understand the requirements, instructions and expected result.</p>
+      </div>
+
+      <div class="process-card">
+        <span class="process-number">STEP 02</span>
+        <h3>Plan</h3>
+        <p>Organize the task and choose an appropriate working approach.</p>
+      </div>
+
+      <div class="process-card">
+        <span class="process-number">STEP 03</span>
+        <h3>Create</h3>
+        <p>Work carefully and focus on clarity, quality and presentation.</p>
+      </div>
+
+      <div class="process-card">
+        <span class="process-number">STEP 04</span>
+        <h3>Review</h3>
+        <p>Review the work and make necessary corrections before delivery.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
 
 <section class="section">
   <div class="container">
-    <div class="heading">
-      <h2>My Work Principles | আমার কাজের নীতি</h2>
-      <div class="line"></div>
-      <p>প্রতিটি কাজের ক্ষেত্রে আমার লক্ষ্য</p>
+
+    <div class="section-heading">
+      <span class="mini">MY COMMITMENT</span>
+      <h2>Professional Work Principles</h2>
+      <div class="heading-line"></div>
+      <p>The values I aim to follow in every professional interaction.</p>
     </div>
 
-    <div class="values">
-      <div class="value">
-        <h3>✓ দায়িত্বশীলতা</h3>
-        <p>কাজের নির্দেশনা বুঝে সতর্কতার সঙ্গে কাজ করার চেষ্টা।</p>
+    <div class="values-grid">
+
+      <div class="value-card">
+        <h3>✓ Responsibility</h3>
+        <p>Taking instructions seriously and working carefully.</p>
       </div>
 
-      <div class="value">
-        <h3>✓ যোগাযোগ</h3>
-        <p>কাজের প্রয়োজন ও অগ্রগতি সম্পর্কে পরিষ্কার যোগাযোগ।</p>
+      <div class="value-card">
+        <h3>✓ Clear Communication</h3>
+        <p>Maintaining clear and respectful communication.</p>
       </div>
 
-      <div class="value">
-        <h3>✓ শেখার মানসিকতা</h3>
-        <p>নতুন দক্ষতা শেখা ও কাজের মান উন্নত করার চেষ্টা।</p>
+      <div class="value-card">
+        <h3>✓ Continuous Learning</h3>
+        <p>Improving skills through regular practice and learning.</p>
       </div>
 
-      <div class="value">
-        <h3>✓ কাজ যাচাই</h3>
-        <p>জমা দেওয়ার আগে কাজ পরীক্ষা ও প্রয়োজনীয় সংশোধন।</p>
+      <div class="value-card">
+        <h3>✓ Quality Review</h3>
+        <p>Checking work and making necessary improvements.</p>
       </div>
 
-      <div class="value">
-        <h3>✓ সময়ের গুরুত্ব</h3>
-        <p>সম্মত সময়সীমা মেনে কাজ শেষ করার চেষ্টা।</p>
+      <div class="value-card">
+        <h3>✓ Time Awareness</h3>
+        <p>Respecting agreed schedules and project timelines.</p>
       </div>
 
-      <div class="value">
-        <h3>✓ সততা</h3>
-        <p>নিজের দক্ষতা ও অভিজ্ঞতা সম্পর্কে সঠিক তথ্য দেওয়া।</p>
+      <div class="value-card">
+        <h3>✓ Honesty</h3>
+        <p>Presenting skills, experience and project status honestly.</p>
       </div>
+
     </div>
   </div>
 </section>
+
+<!-- CONTACT -->
 
 <section class="section contact" id="contact">
   <div class="container">
 
-    <div class="heading">
-      <h2>Contact Me | যোগাযোগ করুন</h2>
-      <div class="line"></div>
-      <p>আপনার কাজের বিষয়ে আলোচনা করতে যোগাযোগ করতে পারেন।</p>
+    <div class="section-heading">
+      <span class="mini">GET IN TOUCH</span>
+      <h2>Let's Connect</h2>
+      <div class="heading-line"></div>
+      <p>
+        Have a question or want to discuss a project?
+        Feel free to contact me.
+      </p>
     </div>
 
     <div class="contact-grid">
 
       <div class="contact-card">
-        <h3>🌐 My Website</h3>
+        <h3>Website</h3>
         <p>
           <a href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/"
              target="_blank" rel="noopener">
@@ -715,7 +1487,7 @@ footer strong{color:var(--gold)}
       </div>
 
       <div class="contact-card">
-        <h3>📘 Facebook Page</h3>
+        <h3>Facebook</h3>
         <p>
           <a href="https://www.facebook.com/share/1JpBw9t5b5/"
              target="_blank" rel="noopener">
@@ -725,7 +1497,7 @@ footer strong{color:var(--gold)}
       </div>
 
       <div class="contact-card">
-        <h3>✉ Email</h3>
+        <h3>Email</h3>
         <p>
           <a href="mailto:rifatahmedbogra@gmail.com">
             rifatahmedbogra@gmail.com
@@ -734,20 +1506,22 @@ footer strong{color:var(--gold)}
       </div>
 
       <div class="contact-card">
-        <h3>💼 Freelancing Platforms</h3>
+        <h3>Freelancing Platforms</h3>
         <p>
-          <a href="https://www.fiverr.com/" target="_blank" rel="noopener">Fiverr</a> |
-          <a href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork</a> |
+          <a href="https://www.fiverr.com/" target="_blank" rel="noopener">Fiverr</a>
+          &nbsp;|&nbsp;
+          <a href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork</a>
+          &nbsp;|&nbsp;
           <a href="https://www.freelancer.com/" target="_blank" rel="noopener">Freelancer</a>
         </p>
       </div>
 
     </div>
 
-    <div class="center">
+    <div class="contact-actions">
       <a class="btn btn-gold"
-         href="mailto:rifatahmedbogra@gmail.com?subject=Work%20Inquiry">
-        Email Me
+         href="mailto:rifatahmedbogra@gmail.com?subject=Portfolio%20Work%20Inquiry">
+        Send an Email
       </a>
 
       <a class="btn btn-outline"
@@ -763,14 +1537,75 @@ footer strong{color:var(--gold)}
 </main>
 
 <footer>
-  <p>© <span id="year"></span> <strong>Md Rifat Ahmed</strong> | Rifat Tools & Documents</p>
-  <p>শিখুন • জানুন • দক্ষতা বাড়ান • কাজ সম্পন্ন করুন</p>
+  <p>
+    © <span id="year"></span>
+    <strong>Md Rifat Ahmed</strong> |
+    Rifat Tools & Documents
+  </p>
+  <p>Learn • Explore • Improve Skills • Complete Work</p>
   <p>Designed with care | Bangladesh</p>
 </footer>
 
 <script>
 document.getElementById("year").textContent =
   new Date().getFullYear();
+
+const searchInput = document.getElementById("projectSearch");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projects = document.querySelectorAll(".project");
+const visibleCount = document.getElementById("visibleCount");
+const emptyMessage = document.getElementById("emptyMessage");
+
+let currentFilter = "all";
+
+function filterProjects(){
+
+  const searchText = searchInput.value.toLowerCase().trim();
+  let visible = 0;
+
+  projects.forEach(function(project){
+
+    const category = project.dataset.category;
+    const searchableText = project.textContent.toLowerCase();
+
+    const categoryMatch =
+      currentFilter === "all" || category === currentFilter;
+
+    const searchMatch =
+      searchableText.includes(searchText);
+
+    if(categoryMatch && searchMatch){
+      project.hidden = false;
+      visible++;
+    }else{
+      project.hidden = true;
+    }
+
+  });
+
+  visibleCount.textContent = visible;
+  emptyMessage.style.display = visible === 0 ? "block" : "none";
+}
+
+filterButtons.forEach(function(button){
+
+  button.addEventListener("click",function(){
+
+    filterButtons.forEach(function(item){
+      item.classList.remove("active");
+    });
+
+    button.classList.add("active");
+    currentFilter = button.dataset.filter;
+
+    filterProjects();
+
+  });
+
+});
+
+searchInput.addEventListener("input",filterProjects);
+
 </script>
 
 </body>
