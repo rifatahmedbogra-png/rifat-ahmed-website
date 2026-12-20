@@ -3,768 +3,683 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071a30">
 
 <title>Professional Digital Services | Md Rifat Ahmed</title>
 
-<meta name="description" content="Explore Graphic Design, Web Design, Photo Editing, Excel, Document Design, QR Code, Digital Marketing, SEO and other digital services by Md Rifat Ahmed.">
-
-<meta name="keywords" content="Graphic Design, Web Design, Photo Editing, Data Entry, Excel, QR Code, Digital Services, Bangladesh">
-
+<meta name="description" content="Explore professional digital services including graphic design, web design, photo editing, data entry, QR design, digital marketing, SEO and more.">
+<meta name="keywords" content="Graphic Design, Web Design, Photo Editing, Digital Services, Data Entry, QR Code, SEO, Digital Marketing">
 <meta name="author" content="Md Rifat Ahmed">
+<meta name="theme-color" content="#071a30">
 
 <link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/graphic-web-design.html">
 
+<meta property="og:title" content="Professional Digital Services | Md Rifat Ahmed">
+<meta property="og:description" content="Creative ideas, digital solutions and professional services.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/graphic-web-design.html">
+
 <style>
-:root{
- --navy:#071a30;
- --navy2:#0d2948;
- --blue:#123b64;
- --gold:#d6ad55;
- --gold2:#f3d58b;
- --white:#ffffff;
- --light:#f3f6fa;
- --text:#25364a;
- --muted:#64748b;
- --border:#e3e9f0;
- --shadow:0 12px 35px rgba(7,26,48,.09);
+:root {
+    --navy: #071a30;
+    --blue: #0d3b66;
+    --royal: #1769aa;
+    --gold: #e5ad32;
+    --light: #f3f7fb;
+    --white: #ffffff;
+    --text: #263445;
+    --muted: #64748b;
+    --shadow: 0 8px 28px rgba(7,26,48,.09);
 }
 
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{scroll-behavior:smooth;}
-
-body{
- font-family:Arial,"Segoe UI",sans-serif;
- background:#f5f7fb;
- color:var(--text);
- line-height:1.75;
+html {
+    scroll-behavior: smooth;
 }
 
-a{text-decoration:none;color:inherit;}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
 
-button,input,textarea,select{font:inherit;}
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 92%;
+    max-width: 1180px;
+    margin: auto;
+}
 
 /* HEADER */
 
-header{
- background:var(--navy);
- color:white;
- position:sticky;
- top:0;
- z-index:1000;
- box-shadow:0 4px 20px rgba(0,0,0,.15);
+header {
+    background: var(--navy);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,.15);
 }
 
-.header-inner{
- max-width:1200px;
- margin:auto;
- padding:14px 20px;
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:15px;
+.navbar {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 12px 0;
 }
 
-.brand{
- font-size:20px;
- font-weight:bold;
- color:var(--gold2);
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+    color: white;
 }
 
-.brand small{
- display:block;
- font-size:11px;
- font-weight:normal;
- color:#d5dfeb;
- letter-spacing:1px;
+.logo span {
+    color: var(--gold);
 }
 
-nav{
- display:flex;
- flex-wrap:wrap;
- gap:18px;
- align-items:center;
+nav {
+    display: flex;
+    gap: 19px;
+    flex-wrap: wrap;
 }
 
-nav a{
- color:#edf4fb;
- font-size:14px;
- transition:.3s;
+nav a {
+    color: #e5edf5;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
 }
 
-nav a:hover{color:var(--gold2);}
-
-.nav-contact{
- background:var(--gold);
- color:var(--navy);
- padding:8px 16px;
- border-radius:25px;
- font-weight:bold;
+nav a:hover {
+    color: var(--gold);
 }
 
 /* HERO */
 
-.hero{
- background:linear-gradient(115deg,rgba(7,26,48,.97),rgba(13,41,72,.93));
- color:white;
- padding:85px 20px 90px;
- position:relative;
- overflow:hidden;
+.hero {
+    background: linear-gradient(120deg, #071a30, #0d3b66 65%, #1769aa);
+    color: white;
+    padding: 85px 0;
+    overflow: hidden;
 }
 
-.hero:before{
- content:"";
- position:absolute;
- width:350px;
- height:350px;
- border:1px solid rgba(214,173,85,.25);
- border-radius:50%;
- right:-100px;
- top:-130px;
- box-shadow:0 0 0 35px rgba(214,173,85,.04),
- 0 0 0 75px rgba(214,173,85,.03);
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 45px;
 }
 
-.hero-inner{
- max-width:1100px;
- margin:auto;
- position:relative;
- z-index:1;
+.hero-label {
+    display: inline-block;
+    color: var(--gold);
+    border: 1px solid rgba(229,173,50,.6);
+    border-radius: 30px;
+    padding: 6px 16px;
+    font-size: 13px;
+    margin-bottom: 20px;
 }
 
-.hero-label{
- display:inline-block;
- color:var(--gold2);
- border:1px solid rgba(243,213,139,.5);
- padding:6px 15px;
- border-radius:25px;
- font-size:13px;
- margin-bottom:20px;
+.hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.18;
+    margin-bottom: 22px;
 }
 
-.hero h1{
- font-size:clamp(30px,5vw,53px);
- line-height:1.25;
- max-width:800px;
- margin-bottom:20px;
+.hero h1 span {
+    color: var(--gold);
 }
 
-.hero h1 span{color:var(--gold2);}
-
-.hero p{
- color:#d6e0ed;
- max-width:720px;
- font-size:16px;
- margin-bottom:30px;
+.hero p {
+    color: #dbe8f5;
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 28px;
 }
 
-.hero-buttons{
- display:flex;
- flex-wrap:wrap;
- gap:13px;
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
 }
 
-.btn{
- display:inline-block;
- padding:12px 23px;
- border-radius:7px;
- font-weight:bold;
- transition:.3s;
- border:1px solid transparent;
- cursor:pointer;
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: .3s;
 }
 
-.btn-gold{
- background:var(--gold);
- color:var(--navy);
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
 }
 
-.btn-gold:hover{
- background:var(--gold2);
- transform:translateY(-3px);
+.btn-gold:hover {
+    background: #f5c75c;
+    transform: translateY(-3px);
 }
 
-.btn-outline{
- border-color:rgba(255,255,255,.6);
- color:white;
+.btn-outline {
+    color: white;
+    border: 1px solid white;
 }
 
-.btn-outline:hover{
- background:white;
- color:var(--navy);
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
 }
 
-/* TRUST STRIP */
-
-.trust-strip{
- max-width:1100px;
- margin:-25px auto 0;
- position:relative;
- z-index:2;
- padding:0 20px;
+.hero-image {
+    border: 5px solid rgba(255,255,255,.15);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
 }
 
-.trust-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- background:white;
- border-radius:12px;
- box-shadow:var(--shadow);
- overflow:hidden;
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
 }
 
-.trust-item{
- text-align:center;
- padding:20px 10px;
- border-right:1px solid var(--border);
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 0;
 }
 
-.trust-item:last-child{border:0;}
-
-.trust-item strong{
- display:block;
- color:var(--navy);
- font-size:16px;
+.section-heading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 38px;
 }
 
-.trust-item span{
- font-size:12px;
- color:var(--muted);
+.section-heading .small-title {
+    color: var(--royal);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
-/* COMMON SECTION */
-
-.section{
- max-width:1200px;
- margin:auto;
- padding:75px 20px;
+.section-heading h2 {
+    font-size: clamp(27px, 4vw, 37px);
+    color: var(--navy);
+    margin: 9px 0 12px;
 }
 
-.section-heading{
- text-align:center;
- max-width:750px;
- margin:0 auto 38px;
-}
-
-.eyebrow{
- color:#9a762e;
- font-weight:bold;
- font-size:13px;
- letter-spacing:1.5px;
- text-transform:uppercase;
-}
-
-.section-heading h2{
- color:var(--navy);
- font-size:clamp(25px,4vw,36px);
- margin:8px 0 12px;
-}
-
-.section-heading p{
- color:var(--muted);
- font-size:15px;
+.section-heading p {
+    color: var(--muted);
 }
 
 /* SEARCH */
 
-.search-box{
- max-width:600px;
- margin:0 auto 15px;
- display:flex;
- gap:10px;
+.search-area {
+    max-width: 650px;
+    margin: 0 auto 38px;
 }
 
-.search-box input{
- width:100%;
- padding:14px 17px;
- border:1px solid var(--border);
- border-radius:8px;
- outline:none;
- background:white;
+.search-area input {
+    width: 100%;
+    padding: 16px 19px;
+    border: 1px solid #d4dfeb;
+    border-radius: 9px;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
 }
 
-.search-box input:focus{
- border-color:var(--gold);
- box-shadow:0 0 0 3px rgba(214,173,85,.15);
-}
-
-.search-box button{
- border:0;
- padding:0 20px;
- border-radius:8px;
- background:var(--navy);
- color:white;
- cursor:pointer;
-}
-
-#searchMessage{
- text-align:center;
- color:var(--muted);
- margin-bottom:15px;
- font-size:13px;
+.search-area input:focus {
+    border-color: var(--royal);
 }
 
 /* SERVICE CARDS */
 
-.services-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:22px;
+.services {
+    background: white;
 }
 
-.service-card{
- background:white;
- border:1px solid var(--border);
- border-radius:13px;
- padding:26px 23px;
- box-shadow:0 5px 20px rgba(7,26,48,.035);
- transition:.3s;
- position:relative;
- overflow:hidden;
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
-.service-card:hover{
- transform:translateY(-6px);
- box-shadow:var(--shadow);
- border-color:#d7bd80;
+.service-card {
+    background: white;
+    border: 1px solid #e5edf5;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: .3s;
 }
 
-.service-icon{
- width:52px;
- height:52px;
- display:flex;
- align-items:center;
- justify-content:center;
- border-radius:12px;
- background:#f8f1df;
- font-size:26px;
- margin-bottom:17px;
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 35px rgba(7,26,48,.14);
 }
 
-.service-card h3{
- color:var(--navy);
- font-size:19px;
- margin-bottom:8px;
+.service-image {
+    width: 100%;
+    height: 215px;
+    overflow: hidden;
+    background: #eaf2f8;
 }
 
-.service-card p{
- color:var(--muted);
- font-size:14px;
- margin-bottom:14px;
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s ease;
 }
 
-.service-card ul{
- padding-left:19px;
- color:#42536a;
- font-size:13px;
- margin-bottom:17px;
+.service-card:hover .service-image img {
+    transform: scale(1.06);
 }
 
-.service-card li{margin:4px 0;}
-
-.service-tag{
- display:inline-block;
- background:#edf3f9;
- color:#234b73;
- font-size:11px;
- font-weight:bold;
- padding:5px 10px;
- border-radius:20px;
- margin-bottom:14px;
+.service-content {
+    padding: 23px;
 }
 
-.service-link{
- display:inline-block;
- color:#9a762e;
- font-weight:bold;
- font-size:13px;
- border-bottom:1px solid var(--gold);
- padding-bottom:2px;
+.service-number {
+    display: inline-block;
+    color: #9a6b0c;
+    background: #fff3d5;
+    padding: 4px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 10px;
 }
 
-.no-results{
- grid-column:1/-1;
- text-align:center;
- padding:30px;
- color:var(--muted);
- background:white;
- border-radius:10px;
+.service-content h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service-content p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.service-content ul {
+    list-style: none;
+    margin-bottom: 19px;
+}
+
+.service-content li {
+    font-size: 13px;
+    color: #45566a;
+    padding: 4px 0;
+}
+
+.service-content li::before {
+    content: "✓";
+    color: #16834a;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.service-link {
+    display: inline-block;
+    color: var(--royal);
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.service-link:hover {
+    color: #b27a08;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+    grid-column: 1 / -1;
 }
 
 /* ABOUT */
 
-.about-section{background:white;}
-
-.about-grid{
- max-width:1100px;
- margin:auto;
- padding:75px 20px;
- display:grid;
- grid-template-columns:1.1fr .9fr;
- gap:45px;
- align-items:center;
+.about {
+    background: #edf3f9;
 }
 
-.about-content h2{
- color:var(--navy);
- font-size:32px;
- margin-bottom:17px;
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
 }
 
-.about-content p{
- color:var(--muted);
- margin-bottom:14px;
- font-size:15px;
+.about h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 18px;
 }
 
-.about-list{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:12px;
- margin-top:23px;
+.about p {
+    color: #526276;
+    margin-bottom: 15px;
 }
 
-.about-list div{
- background:#f5f7fa;
- padding:12px;
- border-radius:8px;
- font-size:13px;
- color:var(--navy);
- font-weight:bold;
+.about-list {
+    margin-top: 20px;
 }
 
-.about-panel{
- background:linear-gradient(145deg,var(--navy),var(--blue));
- color:white;
- padding:35px;
- border-radius:15px;
- box-shadow:var(--shadow);
+.about-list div {
+    padding: 9px 0;
+    font-weight: 600;
 }
 
-.about-panel h3{
- color:var(--gold2);
- font-size:23px;
- margin-bottom:14px;
+.about-list span {
+    color: #16834a;
+    margin-right: 10px;
 }
 
-.about-panel p{
- color:#d6e0ed;
- font-size:14px;
- margin-bottom:15px;
+.about-panel {
+    background: white;
+    border-radius: 15px;
+    padding: 32px;
+    box-shadow: var(--shadow);
 }
 
-.about-panel ul{
- padding-left:20px;
- font-size:14px;
- color:#edf4fb;
+.about-panel h3 {
+    color: var(--navy);
+    margin-bottom: 14px;
 }
 
 /* PROCESS */
 
-.process-grid{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:18px;
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
 }
 
-.process-card{
- background:white;
- border:1px solid var(--border);
- border-radius:12px;
- padding:24px 18px;
- text-align:center;
+.process-card {
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    padding: 27px 17px;
+    box-shadow: var(--shadow);
 }
 
-.process-number{
- width:42px;
- height:42px;
- border-radius:50%;
- margin:0 auto 13px;
- display:flex;
- align-items:center;
- justify-content:center;
- background:var(--navy);
- color:var(--gold2);
- font-weight:bold;
- font-size:18px;
+.process-number {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--gold);
+    font-size: 20px;
+    font-weight: 800;
 }
 
-.process-card h3{
- color:var(--navy);
- font-size:16px;
- margin-bottom:7px;
+.process-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 8px;
 }
 
-.process-card p{
- color:var(--muted);
- font-size:13px;
+.process-card p {
+    color: var(--muted);
+    font-size: 13px;
 }
 
-/* WHY US */
+/* WHY CHOOSE */
 
-.why-section{background:#eaf0f6;}
-
-.why-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:18px;
+.why {
+    background: white;
 }
 
-.why-card{
- background:white;
- padding:23px;
- border-radius:11px;
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
-.why-card h3{
- color:var(--navy);
- font-size:16px;
- margin-bottom:7px;
+.why-card {
+    padding: 25px;
+    border-radius: 12px;
+    background: #f5f8fc;
+    border-left: 4px solid var(--gold);
 }
 
-.why-card p{
- color:var(--muted);
- font-size:13px;
+.why-card h3 {
+    color: var(--navy);
+    margin-bottom: 9px;
 }
 
-/* PORTFOLIO */
-
-.portfolio-box{
- background:linear-gradient(120deg,#071a30,#153d65);
- border-radius:16px;
- padding:45px 25px;
- text-align:center;
- color:white;
+.why-card p {
+    color: var(--muted);
+    font-size: 14px;
 }
 
-.portfolio-box h2{
- font-size:29px;
- margin-bottom:12px;
+/* CONTACT */
+
+.contact {
+    background: linear-gradient(120deg, #071a30, #0d3b66);
+    color: white;
 }
 
-.portfolio-box p{
- color:#d5e1ef;
- max-width:650px;
- margin:0 auto 22px;
- font-size:14px;
+.contact .section-heading h2 {
+    color: white;
 }
 
-/* WORK REQUEST */
-
-.request-section{background:white;}
-
-.request-box{
- max-width:760px;
- margin:auto;
- background:#f5f7fa;
- padding:30px;
- border-radius:13px;
- border:1px solid var(--border);
+.contact .section-heading p {
+    color: #dbe8f5;
 }
 
-.request-box h3{
- color:var(--navy);
- text-align:center;
- margin-bottom:7px;
- font-size:23px;
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 35px;
 }
 
-.request-box>p{
- color:var(--muted);
- text-align:center;
- font-size:13px;
- margin-bottom:23px;
+.contact-info {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.15);
+    padding: 30px;
+    border-radius: 13px;
 }
 
-.form-grid{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:15px;
+.contact-info h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
 }
 
-.form-group{margin-bottom:15px;}
-
-.form-group label{
- display:block;
- color:var(--navy);
- font-weight:bold;
- font-size:13px;
- margin-bottom:6px;
+.contact-info p {
+    color: #e0eaf4;
+    margin-bottom: 14px;
+    overflow-wrap: anywhere;
 }
 
-.form-group input,
-.form-group select,
-.form-group textarea{
- width:100%;
- padding:12px;
- border:1px solid #d9e1ea;
- border-radius:7px;
- outline:none;
- background:white;
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 13px;
+    color: var(--text);
 }
 
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus{
- border-color:var(--gold);
+.contact-form h3 {
+    color: var(--navy);
+    margin-bottom: 20px;
 }
 
-.form-group textarea{
- min-height:115px;
- resize:vertical;
+.contact-form label {
+    display: block;
+    font-weight: 700;
+    font-size: 13px;
+    margin: 12px 0 6px;
 }
 
-.full-width{grid-column:1/-1;}
-
-.submit-btn{
- width:100%;
- padding:13px;
- border:0;
- border-radius:7px;
- background:var(--navy);
- color:white;
- font-weight:bold;
- cursor:pointer;
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6e0ea;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: inherit;
 }
 
-.submit-btn:hover{background:var(--blue);}
-
-/* FREELANCE */
-
-.freelance-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:18px;
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
 }
 
-.freelance-card{
- background:white;
- border:1px solid var(--border);
- padding:25px 18px;
- border-radius:12px;
- text-align:center;
- transition:.3s;
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    margin-top: 18px;
+    width: 100%;
+    font-size: 15px;
 }
 
-.freelance-card:hover{
- transform:translateY(-4px);
- box-shadow:var(--shadow);
+/* TRANSPARENCY */
+
+.transparency {
+    background: #fff8e8;
+    border-left: 5px solid var(--gold);
+    padding: 20px 23px;
+    border-radius: 8px;
+    margin-top: 30px;
 }
 
-.freelance-card h3{
- color:var(--navy);
- margin-bottom:7px;
+.transparency h3 {
+    color: var(--navy);
+    margin-bottom: 7px;
 }
 
-.freelance-card p{
- color:var(--muted);
- font-size:13px;
- margin-bottom:15px;
-}
-
-.freelance-card a{
- color:#9a762e;
- font-weight:bold;
- font-size:13px;
-}
-
-/* NOTICE */
-
-.notice{
- max-width:1100px;
- margin:0 auto 55px;
- padding:18px 22px;
- background:#fff9e9;
- border:1px solid #ead9a9;
- border-left:5px solid var(--gold);
- border-radius:8px;
- color:#66552e;
- font-size:13px;
+.transparency p {
+    color: #5e6470;
+    font-size: 14px;
 }
 
 /* FOOTER */
 
-footer{
- background:var(--navy);
- color:white;
- padding:45px 20px 20px;
+footer {
+    background: #041221;
+    color: #c6d2df;
+    padding: 40px 0 20px;
 }
 
-.footer-inner{
- max-width:1150px;
- margin:auto;
- display:grid;
- grid-template-columns:1.4fr 1fr 1fr;
- gap:35px;
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 25px;
 }
 
-.footer-col h3{
- color:var(--gold2);
- margin-bottom:14px;
- font-size:17px;
+footer h3 {
+    color: white;
+    margin-bottom: 13px;
 }
 
-.footer-col p{
- color:#c6d3e1;
- font-size:13px;
+footer p {
+    font-size: 14px;
+    margin-bottom: 9px;
 }
 
-.footer-col a{
- display:block;
- color:#d6e0ed;
- font-size:13px;
- margin:8px 0;
+footer a {
+    display: block;
+    color: #c6d2df;
+    font-size: 14px;
+    margin: 7px 0;
 }
 
-.footer-col a:hover{color:var(--gold2);}
+footer a:hover {
+    color: var(--gold);
+}
 
-.footer-bottom{
- max-width:1150px;
- margin:30px auto 0;
- padding-top:18px;
- border-top:1px solid rgba(255,255,255,.15);
- text-align:center;
- color:#aebfd1;
- font-size:12px;
+.footer-bottom {
+    border-top: 1px solid #26384a;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 13px;
 }
 
 /* RESPONSIVE */
 
-@media(max-width:900px){
- .services-grid{grid-template-columns:repeat(2,1fr);}
- .process-grid{grid-template-columns:repeat(2,1fr);}
- .about-grid{grid-template-columns:1fr;}
+@media(max-width: 900px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        max-width: 520px;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
-@media(max-width:650px){
- .header-inner{flex-direction:column;}
- nav{justify-content:center;gap:12px;}
- nav a{font-size:12px;}
- .hero{padding:65px 20px 75px;}
- .trust-grid{grid-template-columns:1fr;}
- .trust-item{
-  border-right:0;
-  border-bottom:1px solid var(--border);
- }
- .services-grid,
- .why-grid,
- .freelance-grid,
- .footer-inner{grid-template-columns:1fr;}
- .process-grid{grid-template-columns:1fr 1fr;}
- .form-grid{grid-template-columns:1fr;}
- .full-width{grid-column:auto;}
- .request-box{padding:20px;}
- .about-list{grid-template-columns:1fr;}
- .section{padding:55px 17px;}
-}
+@media(max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
 
-@media(max-width:380px){
- .process-grid{grid-template-columns:1fr;}
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .service-grid,
+    .process-grid,
+    .why-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-image {
+        height: 225px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
 }
 </style>
 </head>
@@ -772,653 +687,775 @@ footer{
 <body>
 
 <header>
- <div class="header-inner">
+    <div class="container navbar">
+        <a href="index.html" class="logo">Md Rifat <span>Ahmed</span></a>
 
-  <a class="brand" href="index.html">
-   MD RIFAT AHMED
-   <small>PERSONAL & DIGITAL BUSINESS</small>
-  </a>
-
-  <nav>
-   <a href="index.html">Home</a>
-   <a href="about.html">About</a>
-   <a href="#services">Services</a>
-   <a href="portfolio.html">Portfolio</a>
-   <a href="contact.html">Contact</a>
-   <a class="nav-contact" href="#request">Work With Me</a>
-  </nav>
-
- </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#services">Services</a>
+            <a href="my-works.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+            <a href="#contact">Work With Me</a>
+        </nav>
+    </div>
 </header>
 
+<!-- HERO SECTION -->
+
 <section class="hero">
- <div class="hero-inner">
+    <div class="container hero-content">
+
+        <div>
+            <span class="hero-label">PROFESSIONAL DIGITAL SERVICES</span>
+
+            <h1>
+                Creative Ideas.<br>
+                Digital Solutions.<br>
+                <span>Professional Growth.</span>
+            </h1>
+
+            <p>
+                Welcome to my digital services platform. Explore creative,
+                practical and technology-focused solutions designed to help
+                individuals, entrepreneurs and businesses build a stronger
+                digital presence.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-gold">Explore Services</a>
+                <a href="#contact" class="btn btn-outline">Request a Project</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/01-graphic-design.jpg"
+                 alt="Professional digital creative workspace"
+                 fetchpriority="high">
+        </div>
 
-  <span class="hero-label">DIGITAL SERVICES & CREATIVE SOLUTIONS</span>
-
-  <h1>
-   Creative Ideas. <span>Digital Solutions.</span><br>
-   Professional Growth.
-  </h1>
-
-  <p>
-   Welcome to Md Rifat Ahmed's Digital Services.
-   Explore creative design, website development,
-   document solutions and practical digital services.
-   Our goal is to understand your requirements and
-   help you move forward with effective digital solutions.
-  </p>
-
-  <div class="hero-buttons">
-   <a class="btn btn-gold" href="#services">
-    Explore Services →
-   </a>
-
-   <a class="btn btn-outline" href="portfolio.html">
-    View Portfolio
-   </a>
-  </div>
-
- </div>
-</section>
-
-<div class="trust-strip">
- <div class="trust-grid">
-
-  <div class="trust-item">
-   <strong>Creative Solutions</strong>
-   <span>Design & Digital Creativity</span>
-  </div>
-
-  <div class="trust-item">
-   <strong>Practical Approach</strong>
-   <span>Requirement-Based Work</span>
-  </div>
-
-  <div class="trust-item">
-   <strong>Continuous Learning</strong>
-   <span>Skills & Quality Development</span>
-  </div>
-
- </div>
-</div>
-
-<section class="section" id="services">
-
- <div class="section-heading">
-  <span class="eyebrow">OUR SERVICES</span>
-  <h2>Explore Our Digital Services</h2>
-  <p>
-   Discover our service categories for different digital needs.
-   Choose the type of work that best matches your requirements.
-  </p>
- </div>
-
- <div class="search-box">
-  <input
-   type="search"
-   id="serviceSearch"
-   placeholder="Search services..."
-   oninput="searchServices()"
-  >
-  <button onclick="searchServices()">Search</button>
- </div>
-
- <div id="searchMessage">
-  12 service categories
- </div>
-
- <div class="services-grid" id="servicesGrid">
-
-  <article class="service-card" data-search="graphic design logo business card flyer poster banner branding">
-   <div class="service-icon">🎨</div>
-   <span class="service-tag">CREATIVE DESIGN</span>
-   <h3>01. Graphic Design</h3>
-   <p>Present your brand, business or ideas through clean, attractive and purposeful visual designs.</p>
-   <ul>
-    <li>Logo Design</li>
-    <li>Business Card Design</li>
-    <li>Flyer, Poster & Banner</li>
-    <li>Branding Materials</li>
-   </ul>
-   <a class="service-link" href="portfolio.html">View Design Samples →</a>
-  </article>
-
-  <article class="service-card" data-search="web design website landing page personal business portfolio responsive">
-   <div class="service-icon">💻</div>
-   <span class="service-tag">WEB SOLUTIONS</span>
-   <h3>02. Web Design</h3>
-   <p>Modern and responsive website design for personal profiles, businesses and online projects.</p>
-   <ul>
-    <li>Personal Website</li>
-    <li>Business Website</li>
-    <li>Landing Page</li>
-    <li>Portfolio Website</li>
-   </ul>
-   <a class="service-link" href="portfolio.html">View Website Samples →</a>
-  </article>
-
-  <article class="service-card" data-search="social media facebook cover instagram youtube thumbnail post">
-   <div class="service-icon">📱</div>
-   <span class="service-tag">SOCIAL MEDIA</span>
-   <h3>03. Social Media Design</h3>
-   <p>Visual content to help present your social media posts and promotions in an engaging way.</p>
-   <ul>
-    <li>Facebook Cover</li>
-    <li>Social Media Posts</li>
-    <li>YouTube Thumbnails</li>
-    <li>Promotional Graphics</li>
-   </ul>
-   <a class="service-link" href="portfolio.html">View Samples →</a>
-  </article>
-
-  <article class="service-card" data-search="photo editing retouching crop background image enhancement">
-   <div class="service-icon">🖼️</div>
-   <span class="service-tag">PHOTO SOLUTIONS</span>
-   <h3>04. Photo Editing</h3>
-   <p>Image editing, cleanup and visual improvements according to project requirements.</p>
-   <ul>
-    <li>Photo Retouching</li>
-    <li>Image Cropping</li>
-    <li>Background Editing</li>
-    <li>Image Enhancement</li>
-   </ul>
-   <a class="service-link" href="portfolio.html">View Samples →</a>
-  </article>
-
-  <article class="service-card" data-search="data entry excel spreadsheet formatting data organization office">
-   <div class="service-icon">📊</div>
-   <span class="service-tag">OFFICE PRODUCTIVITY</span>
-   <h3>05. Data Entry & Excel</h3>
-   <p>Organizing information, preparing spreadsheets and supporting basic office data tasks.</p>
-   <ul>
-    <li>Data Entry</li>
-    <li>Excel Formatting</li>
-    <li>Basic Spreadsheets</li>
-    <li>Data Organization</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
-  <article class="service-card" data-search="document design word cv resume report formatting microsoft word">
-   <div class="service-icon">📄</div>
-   <span class="service-tag">DOCUMENT SOLUTIONS</span>
-   <h3>06. Document Design</h3>
-   <p>Clean, readable and well-organized digital documents for personal and business use.</p>
-   <ul>
-    <li>MS Word Formatting</li>
-    <li>CV & Resume Layout</li>
-    <li>Report Formatting</li>
-    <li>Document Organization</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
-  <article class="service-card" data-search="qr code barcode text qr pdf qr barcode design">
-   <div class="service-icon">🔳</div>
-   <span class="service-tag">QR & BARCODE</span>
-   <h3>07. QR Code & Barcode</h3>
-   <p>Create and design QR codes and barcodes for legitimate information and file-sharing purposes.</p>
-   <ul>
-    <li>Text QR Code</li>
-    <li>PDF QR Code</li>
-    <li>Website QR Code</li>
-    <li>Barcode Design</li>
-   </ul>
-   <a class="service-link" href="https://rifatahmedbogra-png.github.io/rifora-studio/qr-studio/" target="_blank" rel="noopener noreferrer">Explore QR Studio →</a>
-  </article>
-
-  <article class="service-card" data-search="digital marketing social media promotion content planning marketing">
-   <div class="service-icon">📣</div>
-   <span class="service-tag">DIGITAL GROWTH</span>
-   <h3>08. Digital Marketing</h3>
-   <p>Support with content planning and promotional ideas for digital platforms.</p>
-   <ul>
-    <li>Content Planning</li>
-    <li>Social Media Promotion</li>
-    <li>Basic Marketing Research</li>
-    <li>Digital Presence Planning</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
-  <article class="service-card" data-search="seo search engine optimization meta description sitemap website performance">
-   <div class="service-icon">🔎</div>
-   <span class="service-tag">WEBSITE VISIBILITY</span>
-   <h3>09. SEO & Optimization</h3>
-   <p>Basic search optimization and setup to help present websites clearly to search engines.</p>
-   <ul>
-    <li>Basic On-Page SEO</li>
-    <li>Meta Descriptions</li>
-    <li>Sitemap & Robots</li>
-    <li>Basic Performance Review</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
-  <article class="service-card" data-search="artificial intelligence ai image editing background creative design">
-   <div class="service-icon">🤖</div>
-   <span class="service-tag">AI CREATIVE</span>
-   <h3>10. AI-Based Creative Services</h3>
-   <p>Creative image and design support using suitable AI-assisted tools and workflows.</p>
-   <ul>
-    <li>AI Image Editing</li>
-    <li>Background Design</li>
-    <li>Creative Image Enhancement</li>
-    <li>AI-Assisted Design Ideas</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
-  <article class="service-card" data-search="ecommerce online shop product image catalog product banner">
-   <div class="service-icon">🛒</div>
-   <span class="service-tag">ONLINE BUSINESS</span>
-   <h3>11. E-commerce Design</h3>
-   <p>Visual design support for products and promotional materials used by online shops.</p>
-   <ul>
-    <li>Product Image Design</li>
-    <li>Product Banners</li>
-    <li>Product Catalogs</li>
-    <li>Basic Online Shop Layout</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
-  <article class="service-card" data-search="website maintenance support update content technical assistance">
-   <div class="service-icon">🛠️</div>
-   <span class="service-tag">WEB SUPPORT</span>
-   <h3>12. Website Maintenance</h3>
-   <p>Basic website updates and content changes to keep pages organized and current.</p>
-   <ul>
-    <li>Basic Website Updates</li>
-    <li>Content Changes</li>
-    <li>Page Updates</li>
-    <li>Basic Technical Assistance</li>
-   </ul>
-   <a class="service-link" href="#request">Discuss Your Project →</a>
-  </article>
-
- </div>
-</section>
-
-<section class="about-section">
- <div class="about-grid">
-
-  <div class="about-content">
-   <span class="service-tag">ABOUT THE APPROACH</span>
-   <h2>Digital Skills With Purpose</h2>
-
-   <p>
-    Md Rifat Ahmed – Personal & Online Business
-    is an independent digital initiative focused on
-    creative design, websites, office productivity
-    and technology-based solutions.
-   </p>
-
-   <p>
-    The goal is to build practical skills, improve
-    work quality and develop useful digital services
-    through continuous learning and hands-on practice.
-   </p>
-
-   <div class="about-list">
-    <div>✓ Practical Learning</div>
-    <div>✓ Creative Thinking</div>
-    <div>✓ Clear Communication</div>
-    <div>✓ Quality Focus</div>
-   </div>
-  </div>
-
-  <div class="about-panel">
-   <h3>Our Working Principles</h3>
-   <p>We give importance to the following principles in every project:</p>
-   <ul>
-    <li>Understanding project requirements</li>
-    <li>Preparing a realistic work plan</li>
-    <li>Clean design and presentation</li>
-    <li>Clear communication about progress</li>
-    <li>Accepting work within our capabilities</li>
-   </ul>
-  </div>
-
- </div>
-</section>
-
-<section class="section">
- <div class="section-heading">
-  <span class="eyebrow">OUR PROCESS</span>
-  <h2>How We Work</h2>
-  <p>A simple and transparent process for handling project inquiries and agreed work.</p>
- </div>
-
- <div class="process-grid">
-
-  <div class="process-card">
-   <div class="process-number">01</div>
-   <h3>Requirement</h3>
-   <p>Understand your project needs, goals and expectations.</p>
-  </div>
-
-  <div class="process-card">
-   <div class="process-number">02</div>
-   <h3>Planning</h3>
-   <p>Discuss the scope, timeline and a suitable approach.</p>
-  </div>
-
-  <div class="process-card">
-   <div class="process-number">03</div>
-   <h3>Development</h3>
-   <p>Work on the project according to the agreed plan.</p>
-  </div>
-
-  <div class="process-card">
-   <div class="process-number">04</div>
-   <h3>Delivery</h3>
-   <p>Review the completed work and deliver the agreed output.</p>
-  </div>
-
- </div>
-</section>
-
-<section class="why-section">
- <div class="section">
-
-  <div class="section-heading">
-   <span class="eyebrow">WHY THIS INITIATIVE</span>
-   <h2>A Practical & Responsible Approach</h2>
-   <p>Our focus is on trust, transparency and realistic project commitments.</p>
-  </div>
-
-  <div class="why-grid">
-
-   <div class="why-card">
-    <h3>🎯 Clear Requirements</h3>
-    <p>We aim to understand the project scope and expectations before starting work.</p>
-   </div>
-
-   <div class="why-card">
-    <h3>💡 Creative Thinking</h3>
-    <p>We look for suitable and practical design ideas for each project.</p>
-   </div>
-
-   <div class="why-card">
-    <h3>🤝 Honest Communication</h3>
-    <p>We communicate clearly about skills, limitations, timelines and project scope.</p>
-   </div>
-
-  </div>
-
- </div>
-</section>
-
-<section class="section">
- <div class="portfolio-box">
-
-  <span class="hero-label">OUR WORK SHOWCASE</span>
-
-  <h2>Explore Our Portfolio</h2>
-
-  <p>
-   Visit the Portfolio page to explore selected design,
-   website and practice-project samples.
-  </p>
-
-  <a class="btn btn-gold" href="portfolio.html">
-   View My Portfolio →
-  </a>
-
- </div>
-</section>
-
-<section class="section request-section" id="request">
-
- <div class="section-heading">
-  <span class="eyebrow">START A PROJECT</span>
-  <h2>Discuss Your Work Request</h2>
-  <p>Share a few details about your project to prepare an inquiry email.</p>
- </div>
-
- <div class="request-box">
-
-  <h3>Project Inquiry Form</h3>
-
-  <p>Complete the fields below. Your email application will open with a prepared message.</p>
-
-  <form id="requestForm">
-
-   <div class="form-grid">
-
-    <div class="form-group">
-     <label for="clientName">Your Name *</label>
-     <input type="text" id="clientName" required placeholder="Enter your name">
     </div>
-
-    <div class="form-group">
-     <label for="clientEmail">Your Email *</label>
-     <input type="email" id="clientEmail" required placeholder="Enter your email">
-    </div>
-
-    <div class="form-group full-width">
-     <label for="serviceType">Select a Service *</label>
-
-     <select id="serviceType" required>
-      <option value="">Choose a service</option>
-      <option>Graphic Design</option>
-      <option>Web Design</option>
-      <option>Social Media Design</option>
-      <option>Photo Editing</option>
-      <option>Data Entry & Excel</option>
-      <option>Document Design</option>
-      <option>QR Code & Barcode</option>
-      <option>Digital Marketing</option>
-      <option>SEO & Optimization</option>
-      <option>AI-Based Creative Services</option>
-      <option>E-commerce Design</option>
-      <option>Website Maintenance</option>
-      <option>Other / General Inquiry</option>
-     </select>
-    </div>
-
-    <div class="form-group full-width">
-     <label for="projectDetails">Project Details *</label>
-     <textarea id="projectDetails" required placeholder="Describe your project and requirements..."></textarea>
-    </div>
-
-   </div>
-
-   <button type="submit" class="submit-btn">
-    Prepare Email Request →
-   </button>
-
-  </form>
-
-  <p style="margin-top:15px">
-   <small>
-    This form prepares an email in your email application.
-    It does not store or automatically send your information to a server.
-   </small>
-  </p>
-
- </div>
 </section>
 
-<section class="section">
+<!-- SERVICES SECTION -->
 
- <div class="section-heading">
-  <span class="eyebrow">FREELANCE PLATFORMS</span>
-  <h2>Explore Freelance Platforms</h2>
-  <p>Visit these established platforms to learn about freelance work and explore opportunities.</p>
- </div>
+<section class="services" id="services">
+    <div class="container">
 
- <div class="freelance-grid">
+        <div class="section-heading">
+            <span class="small-title">WHAT I CAN HELP WITH</span>
+            <h2>Explore My Digital Services</h2>
+            <p>
+                Discover a range of digital service categories for creative
+                projects, online businesses and professional development.
+            </p>
+        </div>
 
-  <div class="freelance-card">
-   <h3>Fiverr</h3>
-   <p>A marketplace for freelance services and creative work.</p>
-   <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">
-    Visit Fiverr →
-   </a>
-  </div>
+        <div class="search-area">
+            <input
+                type="search"
+                id="serviceSearch"
+                placeholder="Search services... e.g. Web Design, SEO, Excel"
+                aria-label="Search digital services">
+        </div>
 
-  <div class="freelance-card">
-   <h3>Upwork</h3>
-   <p>A platform for professional freelance projects and opportunities.</p>
-   <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">
-    Visit Upwork →
-   </a>
-  </div>
+        <div class="service-grid" id="serviceGrid">
 
-  <div class="freelance-card">
-   <h3>Freelancer</h3>
-   <p>Explore projects and independent work opportunities.</p>
-   <a href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer">
-    Visit Freelancer →
-   </a>
-  </div>
+            <!-- 01 GRAPHIC DESIGN -->
 
- </div>
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/01-graphic-design.jpg"
+                         alt="Graphic design service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 01</span>
+                    <h3>Graphic Design</h3>
+                    <p>
+                        Creative visual design solutions that help individuals
+                        and businesses communicate their ideas professionally.
+                    </p>
+                    <ul>
+                        <li>Business cards and stationery</li>
+                        <li>Flyers and promotional designs</li>
+                        <li>Posters and banners</li>
+                        <li>Creative visual materials</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 02 WEB DESIGN -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/02-web-design.jpg"
+                         alt="Website design service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 02</span>
+                    <h3>Web Design</h3>
+                    <p>
+                        Modern and responsive website design concepts for
+                        personal brands, small businesses and online projects.
+                    </p>
+                    <ul>
+                        <li>Personal and portfolio websites</li>
+                        <li>Business website layouts</li>
+                        <li>HTML and CSS page design</li>
+                        <li>Responsive website structure</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 03 SOCIAL MEDIA -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/03-social-media-design.jpg"
+                         alt="Social media design service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 03</span>
+                    <h3>Social Media Design</h3>
+                    <p>
+                        Attractive visual content to support social media
+                        profiles, campaigns and digital communication.
+                    </p>
+                    <ul>
+                        <li>Social media post design</li>
+                        <li>Facebook cover and banners</li>
+                        <li>Promotional graphics</li>
+                        <li>Profile branding concepts</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 04 PHOTO EDITING -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/04-photo-editing.jpg"
+                         alt="Photo editing service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 04</span>
+                    <h3>Photo Editing</h3>
+                    <p>
+                        Image improvement and creative photo editing for
+                        personal, business and digital presentation purposes.
+                    </p>
+                    <ul>
+                        <li>Photo enhancement</li>
+                        <li>Background editing</li>
+                        <li>Color and lighting adjustment</li>
+                        <li>Creative image composition</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 05 DATA ENTRY -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/05-data-entry-excel.jpg"
+                         alt="Data entry and Excel service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 05</span>
+                    <h3>Data Entry &amp; Excel</h3>
+                    <p>
+                        Organized data handling and spreadsheet support for
+                        everyday business and administrative tasks.
+                    </p>
+                    <ul>
+                        <li>Data entry and formatting</li>
+                        <li>Excel spreadsheet preparation</li>
+                        <li>Data organization</li>
+                        <li>Basic tables and reports</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 06 DOCUMENT DESIGN -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/06-document-design.jpg"
+                         alt="Document design service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 06</span>
+                    <h3>Document Design</h3>
+                    <p>
+                        Clean and organized document layouts for professional
+                        communication, information and presentation.
+                    </p>
+                    <ul>
+                        <li>Microsoft Word formatting</li>
+                        <li>PDF document layout</li>
+                        <li>Reports and proposals</li>
+                        <li>Document presentation design</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 07 QR AND BARCODE -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/07-qr-code-barcode.jpg"
+                         alt="QR code and barcode design service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 07</span>
+                    <h3>QR Code &amp; Barcode</h3>
+                    <p>
+                        Practical QR code and barcode solutions for links,
+                        business information and digital document access.
+                    </p>
+                    <ul>
+                        <li>Custom QR code design</li>
+                        <li>Website and contact QR codes</li>
+                        <li>Barcode generation</li>
+                        <li>QR code styling and layouts</li>
+                    </ul>
+                    <a href="https://rifatahmedbogra-png.github.io/rifora-studio/qr-studio/"
+                       class="service-link" target="_blank" rel="noopener">
+                       Explore QR Studio →
+                    </a>
+                </div>
+            </article>
+
+            <!-- 08 DIGITAL MARKETING -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/08-digital-marketing.jpg"
+                         alt="Digital marketing service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 08</span>
+                    <h3>Digital Marketing</h3>
+                    <p>
+                        Digital promotion concepts and online visibility
+                        support for brands, creators and small businesses.
+                    </p>
+                    <ul>
+                        <li>Digital marketing planning</li>
+                        <li>Social media promotion concepts</li>
+                        <li>Content planning</li>
+                        <li>Online brand visibility</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 09 SEO -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/09-seo-optimization.jpg"
+                         alt="SEO and website optimization service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 09</span>
+                    <h3>SEO &amp; Optimization</h3>
+                    <p>
+                        Basic website optimization practices to improve
+                        structure, discoverability and search presentation.
+                    </p>
+                    <ul>
+                        <li>Page title and meta description</li>
+                        <li>Basic on-page SEO</li>
+                        <li>Image alt text optimization</li>
+                        <li>Website content structure</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 10 AI CREATIVE -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/10-ai-creative-services.jpg"
+                         alt="AI based creative service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 10</span>
+                    <h3>AI-Based Creative Services</h3>
+                    <p>
+                        Exploring AI-assisted creative workflows for
+                        visual concepts, productivity and digital projects.
+                    </p>
+                    <ul>
+                        <li>AI image concepts</li>
+                        <li>Creative prompt development</li>
+                        <li>AI-assisted design ideas</li>
+                        <li>Digital creative experiments</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 11 E-COMMERCE -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/11-ecommerce-design.jpg"
+                         alt="E-commerce design service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 11</span>
+                    <h3>E-commerce Design</h3>
+                    <p>
+                        Design concepts and visual layouts for online stores
+                        and product-focused digital businesses.
+                    </p>
+                    <ul>
+                        <li>Product presentation layouts</li>
+                        <li>Online shop page concepts</li>
+                        <li>Product banners and graphics</li>
+                        <li>Store visual organization</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <!-- 12 WEBSITE MAINTENANCE -->
+
+            <article class="service-card">
+                <div class="service-image">
+                    <img src="images/12-website-maintenance.jpg"
+                         alt="Website maintenance service"
+                         loading="lazy">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">SERVICE 12</span>
+                    <h3>Website Maintenance</h3>
+                    <p>
+                        Basic website updates and maintenance support to
+                        help keep digital projects organized and up to date.
+                    </p>
+                    <ul>
+                        <li>Website content updates</li>
+                        <li>Image and link updates</li>
+                        <li>Basic HTML and CSS adjustments</li>
+                        <li>Page layout improvements</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Discuss This Service →</a>
+                </div>
+            </article>
+
+            <div class="no-results" id="noResults">
+                <h3>No services found.</h3>
+                <p>Try searching with another keyword.</p>
+            </div>
+
+        </div>
+    </div>
 </section>
 
-<div class="notice">
- <strong>Transparency Notice:</strong>
- The service categories describe areas of interest and planned capabilities.
- Every project will be reviewed before acceptance based on requirements,
- skills, timeline and scope. Portfolio samples may include practice or
- concept work and are not represented as client projects.
-</div>
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+    <div class="container about-grid">
+
+        <div>
+            <span class="small-title">ABOUT THIS INITIATIVE</span>
+            <h2>Building Practical Digital Solutions</h2>
+
+            <p>
+                I am Md Rifat Ahmed. This platform represents my interest
+                in digital creativity, technology, online services and
+                continuous professional learning.
+            </p>
+
+            <p>
+                My goal is to develop useful digital solutions, improve
+                practical skills and support individuals and businesses
+                through carefully planned digital projects.
+            </p>
+
+            <div class="about-list">
+                <div><span>✓</span> Focus on practical digital solutions</div>
+                <div><span>✓</span> Continuous learning and improvement</div>
+                <div><span>✓</span> Clear project communication</div>
+                <div><span>✓</span> Honest and transparent collaboration</div>
+            </div>
+        </div>
+
+        <div class="about-panel">
+            <h3>My Working Approach</h3>
+            <p>
+                Every project begins with understanding the requirements.
+                The work scope, available skills, timeline and expected
+                results are discussed before a project is accepted.
+            </p>
+            <p>
+                I value clear communication, responsible work practices
+                and continuous improvement.
+            </p>
+            <a href="#contact" class="btn btn-gold">Let's Discuss a Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- WORK PROCESS -->
+
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="small-title">HOW IT WORKS</span>
+            <h2>My Project Process</h2>
+            <p>
+                A simple and transparent process for discussing and
+                organizing digital projects.
+            </p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card">
+                <div class="process-number">01</div>
+                <h3>Discussion</h3>
+                <p>Understand your requirements, goals and expectations.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">02</div>
+                <h3>Planning</h3>
+                <p>Review the project scope and prepare a suitable approach.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">03</div>
+                <h3>Development</h3>
+                <p>Work on the agreed tasks and review the progress.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">04</div>
+                <h3>Delivery</h3>
+                <p>Share the completed work and discuss any agreed revisions.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE -->
+
+<section class="why">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="small-title">OUR VALUES</span>
+            <h2>Why Work With Me?</h2>
+            <p>
+                A responsible and learning-focused approach to digital work.
+            </p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <h3>Clear Communication</h3>
+                <p>
+                    Project requirements and expectations are discussed
+                    clearly before work begins.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>Practical Approach</h3>
+                <p>
+                    Focus on useful solutions and realistic project goals.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>Continuous Learning</h3>
+                <p>
+                    Improve knowledge and practical skills through
+                    ongoing learning and project experience.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>Organized Workflow</h3>
+                <p>
+                    Keep project communication, requirements and
+                    deliverables organized.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>Honest Collaboration</h3>
+                <p>
+                    Discuss available capabilities and project limitations
+                    transparently.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>Professional Mindset</h3>
+                <p>
+                    Respect project requirements, agreed scope and
+                    responsible working practices.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="small-title">LET'S CONNECT</span>
+            <h2>Have a Project in Mind?</h2>
+            <p>
+                Share your project requirements and let's discuss
+                how we can move forward.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+
+                <p>
+                    <strong>Name:</strong><br>
+                    Md Rifat Ahmed
+                </p>
+
+                <p>
+                    <strong>Email:</strong><br>
+                    rifatahmedbogra@gmail.com
+                </p>
+
+                <p>
+                    <strong>Website:</strong><br>
+                    rifatahmedbogra-png.github.io
+                </p>
+
+                <p>
+                    <strong>Project Communication:</strong><br>
+                    Send your requirements through the project request form.
+                </p>
+
+                <p>
+                    I will review the project details and respond through email.
+                </p>
+            </div>
+
+            <form class="contact-form" id="projectForm">
+                <h3>Send a Project Request</h3>
+
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName"
+                       placeholder="Enter your name" required>
+
+                <label for="clientEmail">Your Email</label>
+                <input type="email" id="clientEmail"
+                       placeholder="Enter your email" required>
+
+                <label for="serviceType">Select a Service</label>
+                <select id="serviceType" required>
+                    <option value="">Choose a service</option>
+                    <option>Graphic Design</option>
+                    <option>Web Design</option>
+                    <option>Social Media Design</option>
+                    <option>Photo Editing</option>
+                    <option>Data Entry & Excel</option>
+                    <option>Document Design</option>
+                    <option>QR Code & Barcode</option>
+                    <option>Digital Marketing</option>
+                    <option>SEO & Optimization</option>
+                    <option>AI-Based Creative Services</option>
+                    <option>E-commerce Design</option>
+                    <option>Website Maintenance</option>
+                    <option>Other Project</option>
+                </select>
+
+                <label for="projectDetails">Project Details</label>
+                <textarea id="projectDetails"
+                          placeholder="Describe your project requirements..."
+                          required></textarea>
+
+                <button type="submit" class="btn btn-gold">
+                    Send Project Request
+                </button>
+            </form>
+
+        </div>
+
+        <div class="transparency">
+            <h3>Service Transparency</h3>
+            <p>
+                The service categories on this page represent areas of
+                interest, learning and developing capabilities. Every
+                project is reviewed according to its requirements,
+                available skills and scope before acceptance. Portfolio
+                examples may include practice projects, concept designs
+                or demonstration work. No specific result or delivery
+                timeline is guaranteed before project discussion.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
 
 <footer>
+    <div class="container">
 
- <div class="footer-inner">
+        <div class="footer-grid">
 
-  <div class="footer-col">
-   <h3>Md Rifat Ahmed</h3>
-   <p>
-    Personal & Online Business.
-    Learn, create, improve and build useful
-    digital solutions through practical skills.
-   </p>
-   <p style="margin-top:12px">
-    Learn • Discover • Improve Skills • Get Things Done
-   </p>
-  </div>
+            <div>
+                <h3>Md Rifat Ahmed</h3>
+                <p>
+                    Personal & Online Business
+                </p>
+                <p>
+                    Exploring digital creativity, technology and
+                    practical online solutions.
+                </p>
+            </div>
 
-  <div class="footer-col">
-   <h3>Quick Links</h3>
-   <a href="index.html">Home</a>
-   <a href="about.html">About Me</a>
-   <a href="services.html">Other Services</a>
-   <a href="portfolio.html">Portfolio</a>
-   <a href="contact.html">Contact</a>
-  </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="my-works.html">Portfolio</a>
+                <a href="#services">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
 
-  <div class="footer-col">
-   <h3>Contact & Explore</h3>
-   <a href="mailto:rifatahmedbogra@gmail.com">Email: Contact Me</a>
-   <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">Fiverr</a>
-   <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork</a>
-   <a href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer">Freelancer</a>
-  </div>
+            <div>
+                <h3>Freelance Platforms</h3>
+                <a href="https://www.fiverr.com/"
+                   target="_blank" rel="noopener">Fiverr</a>
 
- </div>
+                <a href="https://www.upwork.com/"
+                   target="_blank" rel="noopener">Upwork</a>
 
- <div class="footer-bottom">
-  © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
-  <br>
-  Professional Digital Services & Creative Solutions.
- </div>
+                <a href="https://www.freelancer.com/"
+                   target="_blank" rel="noopener">Freelancer</a>
 
+                <a href="https://rifatahmedbogra-png.github.io/rifora-studio/qr-studio/"
+                   target="_blank" rel="noopener">Rifora QR Studio</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © <span id="currentYear"></span> Md Rifat Ahmed.
+            All Rights Reserved.
+        </div>
+
+    </div>
 </footer>
 
 <script>
-
 /* SERVICE SEARCH */
 
-function searchServices(){
+const searchInput = document.getElementById("serviceSearch");
+const serviceCards = document.querySelectorAll(".service-card");
+const noResults = document.getElementById("noResults");
 
- const input=document.getElementById("serviceSearch");
- const query=input.value.toLowerCase().trim();
+searchInput.addEventListener("input", function () {
 
- const cards=document.querySelectorAll(".service-card");
- const message=document.getElementById("searchMessage");
+    const searchText = this.value.toLowerCase().trim();
+    let visibleCount = 0;
 
- let count=0;
+    serviceCards.forEach(function (card) {
 
- cards.forEach(card=>{
+        const cardText = card.innerText.toLowerCase();
 
-  const content=(
-   card.innerText+" "+card.dataset.search
-  ).toLowerCase();
+        if (cardText.includes(searchText)) {
+            card.style.display = "";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
 
-  if(content.includes(query)){
-   card.style.display="";
-   count++;
-  }else{
-   card.style.display="none";
-  }
+    });
 
- });
-
- message.textContent=query
-  ? "Found "+count+" matching service(s)"
-  : "12 service categories";
-
- const old=document.querySelector(".no-results");
-
- if(old)old.remove();
-
- if(count===0){
-
-  const empty=document.createElement("div");
-  empty.className="no-results";
-  empty.textContent="No matching services found. Try a different keyword.";
-
-  document.getElementById("servicesGrid").appendChild(empty);
-
- }
-
-}
-
-/* EMAIL REQUEST */
-
-document.getElementById("requestForm").addEventListener("submit",function(e){
-
- e.preventDefault();
-
- const name=document.getElementById("clientName").value.trim();
- const email=document.getElementById("clientEmail").value.trim();
- const service=document.getElementById("serviceType").value;
- const details=document.getElementById("projectDetails").value.trim();
-
- if(!name||!email||!service||!details){
-  alert("Please complete all required fields.");
-  return;
- }
-
- const subject=encodeURIComponent(
-  "Project Inquiry - "+service
- );
-
- const body=encodeURIComponent(
-  "Hello Md Rifat Ahmed,\n\n"+
-  "I would like to discuss a project.\n\n"+
-  "Name: "+name+"\n"+
-  "Email: "+email+"\n"+
-  "Service: "+service+"\n\n"+
-  "Project Details:\n"+details+"\n\n"+
-  "Thank you."
- );
-
- window.location.href=
-  "mailto:rifatahmedbogra@gmail.com?subject="+subject+"&body="+body;
+    noResults.style.display = visibleCount === 0 ? "block" : "none";
 
 });
 
-/* COPYRIGHT YEAR */
+/* PROJECT REQUEST EMAIL */
 
-document.getElementById("year").textContent=
- new Date().getFullYear();
+document.getElementById("projectForm").addEventListener("submit", function(event) {
 
+    event.preventDefault();
+
+    const name = document.getElementById("clientName").value.trim();
+    const email = document.getElementById("clientEmail").value.trim();
+    const service = document.getElementById("serviceType").value;
+    const details = document.getElementById("projectDetails").value.trim();
+
+    const subject = encodeURIComponent("New Project Request - " + service);
+
+    const body = encodeURIComponent(
+        "Hello Md Rifat Ahmed,\n\n" +
+        "I would like to discuss a project.\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Service: " + service + "\n\n" +
+        "Project Details:\n" + details + "\n\n" +
+        "Thank you."
+    );
+
+    window.location.href =
+        "mailto:rifatahmedbogra@gmail.com?subject=" +
+        subject + "&body=" + body;
+
+});
+
+/* CURRENT YEAR */
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
 </script>
 
 </body>
