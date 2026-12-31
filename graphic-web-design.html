@@ -3,658 +3,715 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071a30">
 
 <title>Professional Digital Services | Md Rifat Ahmed</title>
-<meta name="description" content="Professional digital services by Md Rifat Ahmed: data entry, Excel, Bengali typing, graphic and web design, photo editing, online application assistance and document services.">
-<meta name="keywords" content="Digital Services, Data Entry, Excel, Bengali Typing, Graphic Design, Web Design, Photo Editing, Online Application, Bangladesh">
+
+<meta name="description" content="Explore professional digital services by Md Rifat Ahmed including Data Entry, Excel, Bengali Typing, Graphic Design, Web Design, Photo Editing, Online Application Assistance and Document Services.">
+
+<meta name="keywords" content="Digital Services, Data Entry, Excel, Bengali Typing, Graphic Design, Web Design, Photo Editing, CV Design, PDF Services, PowerPoint, Online Application Assistance">
+
 <meta name="author" content="Md Rifat Ahmed">
 
-<link rel="canonical" href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/graphic-web-design.html">
+<meta name="theme-color" content="#071a35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --navy:#071a30;
-  --navy2:#0d2948;
-  --blue:#164b80;
-  --gold:#d6ad55;
-  --gold2:#f3d58b;
-  --light:#f3f6fa;
-  --text:#25364a;
-  --muted:#64748b;
-  --border:#e3e9f0;
-  --shadow:0 12px 35px rgba(7,26,48,.10);
+:root{
+  --navy:#071a35;
+  --navy2:#102b50;
+  --blue:#1769aa;
+  --gold:#e6b84a;
+  --light:#f4f7fb;
+  --white:#ffffff;
+  --text:#26364a;
+  --muted:#66758a;
+  --border:#e3e9f1;
+  --shadow:0 12px 35px rgba(7,26,53,.09);
 }
 
-* {
-  box-sizing:border-box;
+*{
   margin:0;
   padding:0;
+  box-sizing:border-box;
 }
 
-html {
+html{
   scroll-behavior:smooth;
 }
 
-body {
-  font-family:Arial,"Segoe UI",sans-serif;
+body{
+  font-family:'Inter',Arial,sans-serif;
   background:var(--light);
   color:var(--text);
-  line-height:1.65;
+  line-height:1.7;
 }
 
-a {
+a{
   text-decoration:none;
   color:inherit;
 }
 
-button,input,select,textarea {
-  font:inherit;
+.container{
+  width:min(1160px,92%);
+  margin:auto;
 }
 
 /* HEADER */
 
-header {
+header{
   background:var(--navy);
-  color:#fff;
+  color:white;
   position:sticky;
   top:0;
-  z-index:10;
-  box-shadow:0 4px 18px #071a3025;
+  z-index:1000;
+  box-shadow:0 5px 20px rgba(0,0,0,.12);
 }
 
-.header-inner {
-  max-width:1200px;
-  margin:auto;
-  padding:14px 20px;
+.navbar{
+  min-height:76px;
   display:flex;
-  align-items:center;
   justify-content:space-between;
-  gap:18px;
+  align-items:center;
+  gap:20px;
 }
 
-.brand {
-  font-weight:800;
-  color:var(--gold2);
+.brand{
   font-size:19px;
-  line-height:1.15;
+  font-weight:800;
+  color:white;
+  line-height:1.3;
 }
 
-.brand small {
+.brand span{
   display:block;
-  color:#d5dfeb;
   font-size:10px;
-  letter-spacing:1.2px;
-  font-weight:500;
+  letter-spacing:2px;
+  color:var(--gold);
   margin-top:4px;
 }
 
-nav {
+.nav-links{
   display:flex;
   align-items:center;
-  gap:18px;
-  flex-wrap:wrap;
+  gap:23px;
 }
 
-nav a {
-  color:#edf4fb;
+.nav-links a{
   font-size:13px;
   font-weight:600;
+  color:#e4edf8;
+  transition:.3s;
 }
 
-nav a:hover {
-  color:var(--gold2);
+.nav-links a:hover{
+  color:var(--gold);
 }
 
-.nav-cta {
-  background:var(--gold);
-  color:var(--navy);
-  padding:8px 14px;
-  border-radius:25px;
+.menu-btn{
+  display:none;
+  background:none;
+  color:white;
+  border:1px solid #ffffff55;
+  padding:8px 12px;
+  border-radius:7px;
+  font-size:20px;
+  cursor:pointer;
 }
 
 /* HERO */
 
-.hero {
-  background:linear-gradient(115deg,#071a30,#123d6b);
-  color:#fff;
-  padding:76px 20px 82px;
+.hero{
+  background:
+    radial-gradient(circle at 85% 20%,#23558a 0,transparent 32%),
+    linear-gradient(125deg,#071a35,#102e55);
+  color:white;
+  padding:95px 0 85px;
   position:relative;
   overflow:hidden;
 }
 
-.hero:after {
-  content:"";
-  position:absolute;
-  width:340px;
-  height:340px;
-  border:1px solid #d6ad5544;
-  border-radius:50%;
-  right:-90px;
-  top:-130px;
-  box-shadow:0 0 0 35px #d6ad550c,
-             0 0 0 75px #d6ad5508;
-}
-
-.hero-inner {
-  max-width:1100px;
-  margin:auto;
-  position:relative;
-  z-index:1;
-}
-
-.eyebrow {
-  display:inline-block;
-  color:var(--gold2);
-  font-size:12px;
-  font-weight:bold;
-  letter-spacing:1.4px;
-  border:1px solid #f3d58b66;
-  border-radius:20px;
-  padding:6px 13px;
-}
-
-.hero h1 {
-  font-size:clamp(30px,5vw,52px);
-  line-height:1.18;
-  margin:18px 0;
-}
-
-.hero h1 span {
-  color:var(--gold2);
-}
-
-.hero p {
-  max-width:720px;
-  color:#d7e2ef;
-  font-size:16px;
-  margin-bottom:25px;
-}
-
-.btn {
-  display:inline-block;
-  border-radius:7px;
-  padding:11px 20px;
-  font-weight:bold;
-  font-size:14px;
-}
-
-.btn-gold {
-  background:var(--gold);
-  color:var(--navy);
-}
-
-.btn-outline {
-  border:1px solid #ffffff88;
-  color:#fff;
-  margin-left:8px;
-}
-
-/* TRUST SECTION */
-
-.trust {
-  max-width:1100px;
-  margin:-24px auto 0;
-  padding:0 18px;
-  position:relative;
-  z-index:2;
-}
-
-.trust-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  background:#fff;
-  border-radius:12px;
-  box-shadow:var(--shadow);
-  overflow:hidden;
-}
-
-.trust-item {
+.hero-content{
+  max-width:790px;
   text-align:center;
-  padding:18px 10px;
-  border-right:1px solid var(--border);
+  margin:auto;
 }
 
-.trust-item:last-child {
-  border:0;
+.hero-tag{
+  display:inline-block;
+  color:var(--gold);
+  border:1px solid #e6b84a66;
+  background:#e6b84a12;
+  border-radius:30px;
+  padding:7px 18px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:23px;
 }
 
-.trust-item strong {
-  display:block;
-  color:var(--navy);
+.hero h1{
+  font-size:clamp(32px,5vw,54px);
+  line-height:1.2;
+  margin-bottom:20px;
+  font-weight:800;
+}
+
+.hero h1 span{
+  color:var(--gold);
+}
+
+.hero p{
+  color:#d5e1ef;
+  max-width:690px;
+  margin:0 auto 30px;
   font-size:15px;
 }
 
-.trust-item span {
-  font-size:12px;
+.hero-actions{
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 23px;
+  border-radius:7px;
+  font-weight:700;
+  font-size:13px;
+  transition:.3s;
+  cursor:pointer;
+}
+
+.btn-gold{
+  background:var(--gold);
+  color:#10213b;
+}
+
+.btn-gold:hover{
+  background:#f3cc6b;
+  transform:translateY(-2px);
+}
+
+.btn-outline{
+  border:1px solid #ffffff80;
+  color:white;
+}
+
+.btn-outline:hover{
+  background:white;
+  color:var(--navy);
+}
+
+/* TRUST STRIP */
+
+.trust-strip{
+  background:white;
+  border-bottom:1px solid var(--border);
+  padding:22px 0;
+}
+
+.trust-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  text-align:center;
+}
+
+.trust-item strong{
+  display:block;
+  color:var(--navy);
+  font-size:14px;
+}
+
+.trust-item span{
+  font-size:11px;
   color:var(--muted);
 }
 
-/* SERVICES */
+/* SECTION */
 
-.section {
-  max-width:1200px;
-  margin:auto;
-  padding:68px 20px;
+.section{
+  padding:75px 0;
 }
 
-.section-head {
+.section-heading{
   text-align:center;
-  max-width:760px;
-  margin:0 auto 32px;
+  max-width:700px;
+  margin:0 auto 40px;
 }
 
-.section-head .eyebrow {
-  color:#98732c;
-  border:0;
-  padding:0;
+.section-label{
+  color:var(--blue);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:10px;
 }
 
-.section-head h2 {
-  font-size:clamp(25px,4vw,35px);
+.section-heading h2{
   color:var(--navy);
-  margin:7px 0;
+  font-size:clamp(25px,4vw,36px);
+  line-height:1.3;
+  margin-bottom:12px;
 }
 
-.section-head p {
+.section-heading p{
   color:var(--muted);
   font-size:14px;
 }
 
-.services-grid {
+/* SERVICE GRID */
+
+.services-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:23px;
 }
 
-.service-card {
-  background:#fff;
+.service-card{
+  background:white;
   border:1px solid var(--border);
   border-radius:13px;
   overflow:hidden;
-  box-shadow:0 5px 18px #071a3008;
-  transition:.25s;
-}
-
-.service-card:hover {
-  transform:translateY(-5px);
-  box-shadow:var(--shadow);
-  border-color:#d7bd80;
-}
-
-.service-photo {
-  width:100%;
-  height:170px;
-  object-fit:cover;
-  display:block;
-  background:#e8edf4;
-}
-
-.service-visual {
-  width:100%;
-  height:170px;
+  box-shadow:0 5px 20px rgba(7,26,53,.04);
+  transition:.3s;
   display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:65px;
-  background:linear-gradient(135deg,#eaf0f7,#d8e4f1);
+  flex-direction:column;
 }
 
-.service-body {
-  padding:18px 19px 20px;
+.service-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:#c9d9ec;
 }
 
-.service-tag {
-  display:inline-block;
-  background:#edf3f9;
-  color:#234b73;
-  font-size:10px;
-  font-weight:bold;
-  letter-spacing:.5px;
-  padding:4px 9px;
-  border-radius:15px;
-  margin-bottom:8px;
+.service-image{
+  width:100%;
+  height:215px;
+  display:block;
+  object-fit:cover;
+  background:#e7edf5;
 }
 
-.service-card h3 {
-  font-size:18px;
-  color:var(--navy);
+.service-body{
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.service-number{
+  color:var(--blue);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1px;
   margin-bottom:7px;
 }
 
-.service-card p {
-  font-size:13px;
+.service-body h3{
+  color:var(--navy);
+  font-size:18px;
+  line-height:1.4;
+  margin-bottom:10px;
+}
+
+.service-body p{
+  font-size:12px;
   color:var(--muted);
-  min-height:43px;
+  margin-bottom:15px;
 }
 
-.service-card ul {
-  padding-left:18px;
+.service-body ul{
+  list-style:none;
+  margin-bottom:20px;
+}
+
+.service-body li{
   font-size:12px;
-  color:#42536a;
-  margin:10px 0 15px;
+  color:#43546a;
+  padding:4px 0 4px 19px;
+  position:relative;
 }
 
-.service-link {
+.service-body li:before{
+  content:"✓";
+  position:absolute;
+  left:0;
+  color:#16835d;
+  font-weight:800;
+}
+
+.service-link{
+  margin-top:auto;
   display:inline-block;
-  background:var(--navy);
-  color:#fff;
-  padding:8px 13px;
-  border-radius:6px;
+  color:var(--blue);
+  font-weight:800;
   font-size:12px;
-  font-weight:bold;
 }
 
-.service-link:hover {
-  background:var(--blue);
+.service-link:hover{
+  color:#b18420;
 }
 
 /* PACKAGES */
 
-.packages {
-  background:linear-gradient(120deg,#071a30,#123d6b);
-  color:#fff;
+.packages{
+  background:#eaf0f7;
 }
 
-.packages-inner {
-  max-width:1160px;
-  margin:auto;
-  padding:60px 20px;
-}
-
-.packages .section-head h2 {
-  color:#fff;
-}
-
-.packages .section-head p {
-  color:#d5e1ef;
-}
-
-.package-grid {
+.package-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  align-items:stretch;
+}
+
+.package-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:30px 25px;
+  position:relative;
+}
+
+.package-card.featured{
+  border:2px solid var(--gold);
+  box-shadow:var(--shadow);
+}
+
+.package-tag{
+  color:var(--blue);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+
+.package-card h3{
+  font-size:25px;
+  color:var(--navy);
+  margin:12px 0;
+}
+
+.package-card p{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:17px;
+}
+
+.package-card ul{
+  list-style:none;
+  margin-bottom:23px;
+}
+
+.package-card li{
+  font-size:12px;
+  padding:7px 0;
+  border-bottom:1px solid #edf0f4;
+}
+
+.package-card li:before{
+  content:"✓ ";
+  color:#16835d;
+  font-weight:800;
+}
+
+.package-card .btn{
+  background:var(--navy);
+  color:white;
+}
+
+/* ORDER STEPS */
+
+.steps-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
   gap:18px;
 }
 
-.package {
-  background:#fff;
-  color:var(--text);
-  border-radius:12px;
-  padding:25px 22px;
-  border:2px solid transparent;
-}
-
-.package.popular {
-  border-color:var(--gold);
-  transform:translateY(-5px);
-}
-
-.package h3 {
-  color:var(--navy);
-  font-size:21px;
-}
-
-.package .level {
-  color:#9a762e;
-  font-size:12px;
-  font-weight:bold;
-  margin:3px 0 10px;
-}
-
-.package p {
-  color:var(--muted);
-  font-size:13px;
-}
-
-.package ul {
-  padding-left:18px;
-  margin:13px 0;
-  font-size:13px;
-}
-
-.package a {
-  display:block;
-  text-align:center;
-  background:var(--navy);
-  color:#fff;
-  border-radius:6px;
-  padding:9px;
-  font-size:13px;
-  font-weight:bold;
-}
-
-/* ORDER PROCESS */
-
-.process-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
-}
-
-.process-card {
-  background:#fff;
+.step{
+  background:white;
   border:1px solid var(--border);
-  border-radius:10px;
-  padding:20px 15px;
+  border-radius:12px;
+  padding:24px 18px;
   text-align:center;
 }
 
-.number {
-  width:38px;
-  height:38px;
+.step-number{
+  width:42px;
+  height:42px;
   display:grid;
   place-items:center;
   background:var(--navy);
-  color:var(--gold2);
+  color:var(--gold);
   border-radius:50%;
-  font-weight:bold;
-  margin:0 auto 10px;
+  font-size:14px;
+  font-weight:800;
+  margin:0 auto 15px;
 }
 
-.process-card h3 {
-  font-size:15px;
+.step h3{
   color:var(--navy);
+  font-size:14px;
+  margin-bottom:7px;
 }
 
-.process-card p {
-  font-size:12px;
+.step p{
   color:var(--muted);
-  margin-top:5px;
+  font-size:11px;
 }
 
-/* CONTACT FORM */
+/* CONTACT */
 
-.request {
-  background:#fff;
+.contact-section{
+  background:linear-gradient(125deg,#071a35,#12345d);
+  color:white;
 }
 
-.request-box {
-  max-width:800px;
+.contact-section .section-heading h2{
+  color:white;
+}
+
+.contact-section .section-heading p{
+  color:#d1dceb;
+}
+
+.contact-box{
+  background:white;
+  color:var(--text);
+  border-radius:14px;
+  padding:35px;
+  max-width:760px;
   margin:auto;
-  background:#f5f7fa;
-  padding:28px;
-  border:1px solid var(--border);
-  border-radius:12px;
+  box-shadow:0 15px 45px #0003;
 }
 
-.request-box h3 {
-  text-align:center;
-  color:var(--navy);
-  font-size:22px;
-}
-
-.request-box>p {
-  text-align:center;
-  color:var(--muted);
-  font-size:13px;
-  margin:4px 0 20px;
-}
-
-.form-grid {
+.form-grid{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:14px;
+  gap:17px;
 }
 
-.field label {
-  display:block;
-  color:var(--navy);
-  font-size:12px;
-  font-weight:bold;
-  margin-bottom:5px;
+.form-group{
+  margin-bottom:16px;
 }
 
-.field input,
-.field select,
-.field textarea {
-  width:100%;
-  padding:11px;
-  border:1px solid #d7e0ea;
-  border-radius:6px;
-  background:#fff;
-  outline:none;
-}
-
-.field textarea {
-  min-height:115px;
-  resize:vertical;
-}
-
-.wide {
+.form-group.full{
   grid-column:1/-1;
 }
 
-.submit {
+.form-group label{
+  display:block;
+  font-size:12px;
+  font-weight:700;
+  color:var(--navy);
+  margin-bottom:7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
   width:100%;
-  margin-top:15px;
-  background:var(--navy);
-  color:#fff;
-  border:0;
-  border-radius:6px;
+  border:1px solid #dce3ed;
+  background:#fbfcfe;
+  border-radius:7px;
   padding:12px;
-  font-weight:bold;
+  font-family:inherit;
+  font-size:13px;
+  outline:none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+  border-color:var(--blue);
+  box-shadow:0 0 0 3px #1769aa16;
+}
+
+.form-group textarea{
+  min-height:125px;
+  resize:vertical;
+}
+
+.submit-btn{
+  width:100%;
+  border:0;
+  background:var(--gold);
+  color:#10213b;
+  padding:14px;
+  border-radius:7px;
+  font-weight:800;
+  font-size:13px;
   cursor:pointer;
+}
+
+.submit-btn:hover{
+  background:#f3cc6b;
+}
+
+.form-note{
+  color:var(--muted);
+  font-size:10px;
+  margin-top:12px;
+  text-align:center;
 }
 
 /* NOTICE */
 
-.notice {
-  max-width:1120px;
-  margin:0 auto 45px;
-  padding:16px 20px;
-  background:#fff9e9;
-  border:1px solid #ead9a9;
-  border-left:5px solid var(--gold);
+.notice{
+  max-width:900px;
+  margin:30px auto 0;
+  padding:20px;
+  border-left:4px solid var(--gold);
+  background:#ffffff12;
   border-radius:7px;
-  color:#66552e;
+  color:#e1eaf5;
   font-size:12px;
+}
+
+.notice strong{
+  color:var(--gold);
 }
 
 /* FOOTER */
 
-footer {
-  background:var(--navy);
-  color:#fff;
-  padding:35px 20px 18px;
+footer{
+  background:#041226;
+  color:#d4dfec;
+  padding:45px 0 20px;
 }
 
-.footer-inner {
-  max-width:1150px;
-  margin:auto;
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-  flex-wrap:wrap;
+.footer-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:30px;
+  padding-bottom:30px;
 }
 
-.footer-inner h3 {
-  color:var(--gold2);
-  font-size:16px;
+.footer-brand{
+  color:white;
+  font-size:20px;
+  font-weight:800;
+  margin-bottom:10px;
 }
 
-.footer-inner p,
-.footer-inner a {
+.footer-grid p{
   font-size:12px;
-  color:#d5e1ef;
+  color:#aab9cc;
+  max-width:390px;
 }
 
-.footer-inner a {
+.footer-grid h4{
+  color:var(--gold);
+  font-size:13px;
+  margin-bottom:13px;
+}
+
+.footer-grid a{
   display:block;
-  margin:5px 0;
+  font-size:12px;
+  color:#c3d0df;
+  margin:7px 0;
 }
 
-.copyright {
+.footer-grid a:hover{
+  color:var(--gold);
+}
+
+.footer-bottom{
+  border-top:1px solid #ffffff20;
+  padding-top:18px;
   text-align:center;
-  border-top:1px solid #ffffff22;
-  margin:25px auto 0;
-  padding-top:15px;
+  color:#91a2b8;
   font-size:11px;
-  color:#afc0d1;
 }
 
 /* RESPONSIVE */
 
-@media(max-width:850px) {
-  .services-grid {
+@media(max-width:900px){
+  .services-grid{
     grid-template-columns:repeat(2,1fr);
   }
 
-  .process-grid {
+  .package-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .package-card:last-child{
+    grid-column:1/-1;
+  }
+
+  .steps-grid{
     grid-template-columns:repeat(2,1fr);
   }
 }
 
-@media(max-width:600px) {
-  .header-inner {
+@media(max-width:650px){
+  .navbar{
+    min-height:68px;
+  }
+
+  .menu-btn{
+    display:block;
+  }
+
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:68px;
+    left:0;
+    right:0;
+    background:var(--navy);
+    padding:18px 5%;
     flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+    border-top:1px solid #ffffff20;
   }
 
-  nav {
-    justify-content:center;
-    gap:11px;
+  .nav-links.active{
+    display:flex;
   }
 
-  .hero {
-    padding:55px 18px 65px;
+  .hero{
+    padding:70px 0 65px;
   }
 
-  .trust-grid {
+  .trust-grid{
     grid-template-columns:1fr;
+    gap:12px;
   }
 
-  .trust-item {
-    border-right:0;
-    border-bottom:1px solid var(--border);
+  .section{
+    padding:55px 0;
   }
 
   .services-grid,
-  .package-grid {
+  .package-grid,
+  .steps-grid,
+  .footer-grid,
+  .form-grid{
     grid-template-columns:1fr;
   }
 
-  .package.popular {
-    transform:none;
-  }
-
-  .service-photo,
-  .service-visual {
-    height:190px;
-  }
-
-  .form-grid {
-    grid-template-columns:1fr;
-  }
-
-  .wide {
+  .package-card:last-child{
     grid-column:auto;
   }
 
-  .section {
-    padding:50px 15px;
+  .service-image{
+    height:220px;
   }
 
-  .packages-inner {
-    padding:48px 15px;
+  .contact-box{
+    padding:23px 17px;
+  }
+
+  .form-group.full{
+    grid-column:auto;
   }
 }
 </style>
@@ -663,45 +720,56 @@ footer {
 <body>
 
 <header>
-  <div class="header-inner">
-    <a class="brand" href="index.html">
+  <div class="container navbar">
+
+    <a href="index.html" class="brand">
       MD RIFAT AHMED
-      <small>PERSONAL & DIGITAL BUSINESS</small>
+      <span>PERSONAL & DIGITAL BUSINESS</span>
     </a>
 
-    <nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="#services">Services</a>
       <a href="#packages">Packages</a>
-      <a href="#process">How to Order</a>
-      <a href="#request" class="nav-cta">Contact Me</a>
+      <a href="#how-to-order">How to Order</a>
+      <a href="#contact">Contact Me</a>
     </nav>
+
   </div>
 </header>
 
+<main>
+
 <section class="hero">
-  <div class="hero-inner">
-    <span class="eyebrow">PROFESSIONAL DIGITAL SERVICES</span>
+  <div class="container hero-content">
+
+    <div class="hero-tag">PROFESSIONAL DIGITAL SERVICES</div>
 
     <h1>
-      Creative Ideas.
-      <span>Digital Solutions.</span>
-      <br>Professional Support.
+      Creative Ideas.<br>
+      <span>Digital Solutions.</span><br>
+      Professional Support.
     </h1>
 
     <p>
       Reliable digital assistance for individuals, professionals and small businesses.
-      Explore document preparation, data entry, creative design, web solutions and
-      online application assistance. Share your requirements to discuss your project.
+      Explore document preparation, data entry, creative design, web solutions
+      and online application assistance. Share your requirements to discuss your project.
     </p>
 
-    <a class="btn btn-gold" href="#services">Explore My Services →</a>
-    <a class="btn btn-outline" href="#request">Contact Me</a>
+    <div class="hero-actions">
+      <a href="#services" class="btn btn-gold">Explore My Services →</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+
   </div>
 </section>
 
-<div class="trust">
-  <div class="trust-grid">
+<section class="trust-strip">
+  <div class="container trust-grid">
+
     <div class="trust-item">
       <strong>13 Service Categories</strong>
       <span>Multiple digital solutions in one place</span>
@@ -716,327 +784,321 @@ footer {
       <strong>Direct Email Communication</strong>
       <span>Discuss your project requirements</span>
     </div>
+
   </div>
-</div>
+</section>
 
 <section class="section" id="services">
+  <div class="container">
 
-  <div class="section-head">
-    <span class="eyebrow">WHAT I CAN HELP WITH</span>
-    <h2>Explore My Digital Services</h2>
-    <p>
-      Choose a service category, review the available assistance and contact me
-      to discuss your project.
-    </p>
-  </div>
+    <div class="section-heading">
+      <div class="section-label">WHAT I CAN HELP WITH</div>
+      <h2>Explore My Digital Services</h2>
+      <p>
+        Choose a service category, review the available assistance
+        and contact me to discuss your project.
+      </p>
+    </div>
 
-  <div class="services-grid">
+    <div class="services-grid">
 
-    <!-- SERVICE 01 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/05-data-entry-excel.jpg"
-           alt="Data Entry and Excel"
-           loading="lazy">
+      <!-- 01 DATA ENTRY -->
 
-      <div class="service-body">
-        <span class="service-tag">OFFICE PRODUCTIVITY</span>
-        <h3>01. Data Entry & Excel</h3>
-        <p>Accurate data entry and spreadsheet support for organized information.</p>
-        <ul>
-          <li>Data Entry</li>
-          <li>Excel Formatting</li>
-          <li>Basic Spreadsheets</li>
-          <li>Data Organization</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Data Entry & Excel">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <article class="service-card">
+        <img class="service-image"
+        src="images/05-data-entry-excel.jpg"
+        alt="Data Entry and Excel Services"
+        loading="lazy">
 
-    <!-- SERVICE 02 -->
-    <article class="service-card">
-      <div class="service-visual" aria-hidden="true">⌨️</div>
+        <div class="service-body">
+          <div class="service-number">OFFICE PRODUCTIVITY · 01</div>
+          <h3>Data Entry & Excel</h3>
+          <p>Accurate data entry and spreadsheet support for organized information.</p>
+          <ul>
+            <li>Data Entry</li>
+            <li>Excel Formatting</li>
+            <li>Basic Spreadsheets</li>
+            <li>Data Organization</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Data Entry & Excel">Discuss This Service →</a>
+        </div>
+      </article>
 
-      <div class="service-body">
-        <span class="service-tag">DOCUMENT SUPPORT</span>
-        <h3>02. Bengali Typing</h3>
-        <p>Fast and accurate Bengali typing and document preparation.</p>
-        <ul>
-          <li>Bengali Typing</li>
-          <li>Document Preparation</li>
-          <li>Text Formatting</li>
-          <li>Proofreading Support</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Bengali Typing">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <!-- 02 BENGALI TYPING -->
 
-    <!-- SERVICE 03 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/01-graphic-design.jpg"
-           alt="Graphic Design"
-           loading="lazy">
+      <article class="service-card">
+        <img class="service-image"
+        src="images/07-document-design.jpg"
+        alt="Bengali Typing and Document Preparation"
+        loading="lazy">
 
-      <div class="service-body">
-        <span class="service-tag">CREATIVE DESIGN</span>
-        <h3>03. Graphic Design</h3>
-        <p>Creative visual materials for your brand, business and projects.</p>
-        <ul>
-          <li>Logo & Banner Design</li>
-          <li>Business Card</li>
-          <li>Flyer & Poster</li>
-          <li>Branding Materials</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Graphic Design">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+        <div class="service-body">
+          <div class="service-number">DOCUMENT SUPPORT · 02</div>
+          <h3>Bengali Typing</h3>
+          <p>Fast and accurate Bengali typing and document preparation.</p>
+          <ul>
+            <li>Bengali Typing</li>
+            <li>Document Preparation</li>
+            <li>Text Formatting</li>
+            <li>Proofreading Support</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Bengali Typing">Discuss This Service →</a>
+        </div>
+      </article>
 
-    <!-- SERVICE 04 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/02-web-design.jpg"
-           alt="Web Design"
-           loading="lazy">
+      <!-- 03 GRAPHIC DESIGN -->
 
-      <div class="service-body">
-        <span class="service-tag">WEB SOLUTIONS</span>
-        <h3>04. Web Design</h3>
-        <p>Modern and responsive website design for personal and business needs.</p>
-        <ul>
-          <li>Personal Website</li>
-          <li>Business Website</li>
-          <li>Landing Page</li>
-          <li>Portfolio Website</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Web Design">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <article class="service-card">
+        <img class="service-image"
+        src="images/01-graphic-design.jpg"
+        alt="Graphic Design Services"
+        loading="lazy">
 
-    <!-- SERVICE 05 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/04-photo-editing.jpg"
-           alt="Photo Editing"
-           loading="lazy">
+        <div class="service-body">
+          <div class="service-number">CREATIVE DESIGN · 03</div>
+          <h3>Graphic Design</h3>
+          <p>Creative visual materials for your brand, business and projects.</p>
+          <ul>
+            <li>Logo & Banner Design</li>
+            <li>Business Card</li>
+            <li>Flyer & Poster</li>
+            <li>Branding Materials</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Graphic Design">Discuss This Service →</a>
+        </div>
+      </article>
 
-      <div class="service-body">
-        <span class="service-tag">PHOTO SOLUTIONS</span>
-        <h3>05. Photo Editing</h3>
-        <p>Professional image editing and enhancement for different uses.</p>
-        <ul>
-          <li>Photo Retouching</li>
-          <li>Image Cropping</li>
-          <li>Background Editing</li>
-          <li>Image Enhancement</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Photo Editing">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <!-- 04 WEB DESIGN -->
 
-    <!-- SERVICE 06 -->
-    <article class="service-card">
-      <div class="service-visual" aria-hidden="true">🏛️</div>
+      <article class="service-card">
+        <img class="service-image"
+        src="images/02-web-design.jpg"
+        alt="Web Design Services"
+        loading="lazy">
 
-      <div class="service-body">
-        <span class="service-tag">ONLINE APPLICATION SUPPORT</span>
-        <h3>06. Online Application & Government Services</h3>
-        <p>Assistance with selected online applications and digital government-related services.</p>
-        <ul>
-          <li>Land Development Tax (Khajna)</li>
-          <li>Land Mutation (Namjari/Kharij) assistance</li>
-          <li>e-TIN Certificate</li>
-          <li>Online Income Tax Return filing assistance</li>
-        </ul>
-        <a class="service-link" href="#request"
-           data-service="Online Application & Government Services">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+        <div class="service-body">
+          <div class="service-number">WEB SOLUTIONS · 04</div>
+          <h3>Web Design</h3>
+          <p>Modern and responsive website design for personal and business needs.</p>
+          <ul>
+            <li>Personal Website</li>
+            <li>Business Website</li>
+            <li>Landing Page</li>
+            <li>Portfolio Website</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Web Design">Discuss This Service →</a>
+        </div>
+      </article>
 
-    <!-- SERVICE 07 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/07-cv-resume-design.png"
-           alt="CV and Resume Design"
-           loading="lazy">
+      <!-- 05 PHOTO EDITING -->
 
-      <div class="service-body">
-        <span class="service-tag">CAREER DOCUMENTS</span>
-        <h3>07. CV & Resume Design</h3>
-        <p>Professional CV and resume layout for job applications.</p>
-        <ul>
-          <li>CV Formatting</li>
-          <li>Resume Design</li>
-          <li>Information Organization</li>
-          <li>PDF Export</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="CV & Resume Design">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <article class="service-card">
+        <img class="service-image"
+        src="images/04-photo-editing.jpg"
+        alt="Photo Editing Services"
+        loading="lazy">
 
-    <!-- SERVICE 08 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/08-pdf-document-services.png"
-           alt="PDF and Document Services"
-           loading="lazy">
+        <div class="service-body">
+          <div class="service-number">PHOTO SOLUTIONS · 05</div>
+          <h3>Photo Editing</h3>
+          <p>Professional image editing and enhancement for different uses.</p>
+          <ul>
+            <li>Photo Retouching</li>
+            <li>Image Cropping</li>
+            <li>Background Editing</li>
+            <li>Image Enhancement</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Photo Editing">Discuss This Service →</a>
+        </div>
+      </article>
 
-      <div class="service-body">
-        <span class="service-tag">DOCUMENT SOLUTIONS</span>
-        <h3>08. PDF & Document Services</h3>
-        <p>Convert, format and organize PDF and office documents.</p>
-        <ul>
-          <li>PDF Conversion</li>
-          <li>Document Formatting</li>
-          <li>Merge & Organize Files</li>
-          <li>Print-Ready Documents</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="PDF & Document Services">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <!-- 06 GOVERNMENT SERVICES -->
 
-    <!-- SERVICE 09 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/09-powerpoint-presentation.png"
-           alt="PowerPoint Presentation"
-           loading="lazy">
+      <article class="service-card">
+        <img class="service-image"
+        src="images/06-document-design.jpg"
+        alt="Online Application and Document Assistance"
+        loading="lazy">
 
-      <div class="service-body">
-        <span class="service-tag">PRESENTATION DESIGN</span>
-        <h3>09. PowerPoint Presentation</h3>
-        <p>Professional slides and presentation design for clear communication.</p>
-        <ul>
-          <li>PowerPoint Slides</li>
-          <li>Presentation Layout</li>
-          <li>Charts & Visuals</li>
-          <li>Slide Formatting</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="PowerPoint Presentation">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+        <div class="service-body">
+          <div class="service-number">ONLINE APPLICATION SUPPORT · 06</div>
+          <h3>Online Application & Government Services</h3>
+          <p>Assistance with selected online applications and digital government-related services.</p>
+          <ul>
+            <li>Land Development Tax (Khajna)</li>
+            <li>Land Mutation (Namjari/Kharij) Assistance</li>
+            <li>e-TIN Certificate</li>
+            <li>Online Income Tax Return Filing Assistance</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Online Application & Government Services">Discuss This Service →</a>
+        </div>
+      </article>
 
-    <!-- SERVICE 10 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/06-document-design.jpg"
-           alt="Business Document Design"
-           loading="lazy">
+      <!-- 07 CV -->
 
-      <div class="service-body">
-        <span class="service-tag">BUSINESS DOCUMENTS</span>
-        <h3>10. Business Document Design</h3>
-        <p>Clean business letters and professional documents.</p>
-        <ul>
-          <li>Business Letters</li>
-          <li>Reports & Proposals</li>
-          <li>Forms & Templates</li>
-          <li>Document Formatting</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Business Document Design">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <article class="service-card">
+        <img class="service-image"
+        src="images/07-cv-resume-design.png"
+        alt="CV and Resume Design"
+        loading="lazy">
 
-    <!-- SERVICE 11 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/03-social-media-design.jpg"
-           alt="Social Media Design"
-           loading="lazy">
+        <div class="service-body">
+          <div class="service-number">CAREER DOCUMENTS · 07</div>
+          <h3>CV & Resume Design</h3>
+          <p>Professional CV and resume layout for job applications.</p>
+          <ul>
+            <li>CV Formatting</li>
+            <li>Resume Design</li>
+            <li>Information Organization</li>
+            <li>PDF Export</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="CV & Resume Design">Discuss This Service →</a>
+        </div>
+      </article>
 
-      <div class="service-body">
-        <span class="service-tag">SOCIAL MEDIA</span>
-        <h3>11. Social Media Design</h3>
-        <p>Engaging social media graphics for online presence and promotion.</p>
-        <ul>
-          <li>Facebook Cover & Posts</li>
-          <li>YouTube Thumbnails</li>
-          <li>Promotional Graphics</li>
-          <li>Social Media Templates</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Social Media Design">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <!-- 08 PDF -->
 
-    <!-- SERVICE 12 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/12-website-maintenance.jpg"
-           alt="Website Content and Page Setup"
-           loading="lazy">
+      <article class="service-card">
+        <img class="service-image"
+        src="images/08-pdf-document-services.png"
+        alt="PDF and Document Services"
+        loading="lazy">
 
-      <div class="service-body">
-        <span class="service-tag">WEBSITE CONTENT</span>
-        <h3>12. Website Content & Page Setup</h3>
-        <p>Website content entry, page setup and basic content organization.</p>
-        <ul>
-          <li>Page Content Setup</li>
-          <li>Text & Image Placement</li>
-          <li>Basic Page Updates</li>
-          <li>Content Formatting</li>
-        </ul>
-        <a class="service-link" href="#request" data-service="Website Content & Page Setup">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+        <div class="service-body">
+          <div class="service-number">DOCUMENT SOLUTIONS · 08</div>
+          <h3>PDF & Document Services</h3>
+          <p>Convert, format and organize PDF and office documents.</p>
+          <ul>
+            <li>PDF Conversion</li>
+            <li>Document Formatting</li>
+            <li>Merge & Organize Files</li>
+            <li>Print-Ready Documents</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="PDF & Document Services">Discuss This Service →</a>
+        </div>
+      </article>
 
-    <!-- SERVICE 13 -->
-    <article class="service-card">
-      <img class="service-photo"
-           src="images/13-research-information-collection.png"
-           alt="Research and Information Collection"
-           loading="lazy">
+      <!-- 09 POWERPOINT -->
 
-      <div class="service-body">
-        <span class="service-tag">RESEARCH SUPPORT</span>
-        <h3>13. Research & Information Collection</h3>
-        <p>Online research and organized information collection for practical needs.</p>
-        <ul>
-          <li>Web Research</li>
-          <li>Information Collection</li>
-          <li>Data Organization</li>
-          <li>Reference Compilation</li>
-        </ul>
-        <a class="service-link" href="#request"
-           data-service="Research & Information Collection">
-          Discuss This Service →
-        </a>
-      </div>
-    </article>
+      <article class="service-card">
+        <img class="service-image"
+        src="images/09-powerpoint-presentation.png"
+        alt="PowerPoint Presentation Design"
+        loading="lazy">
 
+        <div class="service-body">
+          <div class="service-number">PRESENTATION DESIGN · 09</div>
+          <h3>PowerPoint Presentation</h3>
+          <p>Professional slides and presentation design for clear communication.</p>
+          <ul>
+            <li>PowerPoint Slides</li>
+            <li>Presentation Layout</li>
+            <li>Charts & Visuals</li>
+            <li>Slide Formatting</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="PowerPoint Presentation">Discuss This Service →</a>
+        </div>
+      </article>
+
+      <!-- 10 BUSINESS DOCUMENT -->
+
+      <article class="service-card">
+        <img class="service-image"
+        src="images/06-document-design.png"
+        alt="Business Document Design"
+        loading="lazy">
+
+        <div class="service-body">
+          <div class="service-number">BUSINESS DOCUMENTS · 10</div>
+          <h3>Business Document Design</h3>
+          <p>Clean business letters and professional documents.</p>
+          <ul>
+            <li>Business Letters</li>
+            <li>Reports & Proposals</li>
+            <li>Forms & Templates</li>
+            <li>Document Formatting</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Business Document Design">Discuss This Service →</a>
+        </div>
+      </article>
+
+      <!-- 11 SOCIAL MEDIA -->
+
+      <article class="service-card">
+        <img class="service-image"
+        src="images/03-social-media-design.jpg"
+        alt="Social Media Design"
+        loading="lazy">
+
+        <div class="service-body">
+          <div class="service-number">SOCIAL MEDIA · 11</div>
+          <h3>Social Media Design</h3>
+          <p>Engaging social media graphics for online presence and promotion.</p>
+          <ul>
+            <li>Facebook Cover & Posts</li>
+            <li>YouTube Thumbnails</li>
+            <li>Promotional Graphics</li>
+            <li>Social Media Templates</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Social Media Design">Discuss This Service →</a>
+        </div>
+      </article>
+
+      <!-- 12 WEBSITE CONTENT -->
+
+      <article class="service-card">
+        <img class="service-image"
+        src="images/12-website-maintenance-support.png"
+        alt="Website Content and Page Setup"
+        loading="lazy">
+
+        <div class="service-body">
+          <div class="service-number">WEBSITE CONTENT · 12</div>
+          <h3>Website Content & Page Setup</h3>
+          <p>Website content entry, page setup and basic content organization.</p>
+          <ul>
+            <li>Page Content Setup</li>
+            <li>Text & Image Placement</li>
+            <li>Basic Page Updates</li>
+            <li>Content Formatting</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Website Content & Page Setup">Discuss This Service →</a>
+        </div>
+      </article>
+
+      <!-- 13 RESEARCH -->
+
+      <article class="service-card">
+        <img class="service-image"
+        src="images/13-research-information-collection.png"
+        alt="Research and Information Collection"
+        loading="lazy">
+
+        <div class="service-body">
+          <div class="service-number">RESEARCH SUPPORT · 13</div>
+          <h3>Research & Information Collection</h3>
+          <p>Online research and organized information collection for practical needs.</p>
+          <ul>
+            <li>Web Research</li>
+            <li>Information Collection</li>
+            <li>Data Organization</li>
+            <li>Reference Compilation</li>
+          </ul>
+          <a class="service-link" href="#contact" data-service="Research & Information Collection">Discuss This Service →</a>
+        </div>
+      </article>
+
+    </div>
   </div>
 </section>
 
 <!-- PACKAGES -->
 
-<section class="packages" id="packages">
-  <div class="packages-inner">
+<section class="section packages" id="packages">
+  <div class="container">
 
-    <div class="section-head">
-      <span class="eyebrow">FLEXIBLE SERVICE OPTIONS</span>
+    <div class="section-heading">
+      <div class="section-label">FLEXIBLE SERVICE OPTIONS</div>
       <h2>Choose Your Service Package</h2>
       <p>
         Every project is different. Scope, price, delivery time and revisions
@@ -1046,40 +1108,43 @@ footer {
 
     <div class="package-grid">
 
-      <div class="package">
+      <div class="package-card">
+        <div class="package-tag">FOR SMALL TASKS</div>
         <h3>Basic</h3>
-        <div class="level">FOR SMALL TASKS</div>
         <p>For small and straightforward requirements.</p>
         <ul>
           <li>Small project scope</li>
           <li>Essential service</li>
           <li>Standard communication</li>
+          <li>Delivery time discussed</li>
         </ul>
-        <a href="#request" data-package="Basic">Contact for Price →</a>
+        <a href="#contact" class="btn">Contact for Price →</a>
       </div>
 
-      <div class="package popular">
+      <div class="package-card featured">
+        <div class="package-tag">POPULAR CHOICE</div>
         <h3>Standard</h3>
-        <div class="level">POPULAR CHOICE</div>
         <p>For projects with more requirements and detail.</p>
         <ul>
           <li>Medium project scope</li>
           <li>Progress updates</li>
           <li>Revisions as agreed</li>
+          <li>Delivery time discussed</li>
         </ul>
-        <a href="#request" data-package="Standard">Contact for Price →</a>
+        <a href="#contact" class="btn">Contact for Price →</a>
       </div>
 
-      <div class="package">
+      <div class="package-card">
+        <div class="package-tag">CUSTOM PROJECTS</div>
         <h3>Premium</h3>
-        <div class="level">CUSTOM PROJECTS</div>
         <p>For larger or customized project requirements.</p>
         <ul>
           <li>Full project discussion</li>
           <li>Dedicated communication</li>
           <li>Priority delivery if agreed</li>
+          <li>Custom project scope</li>
         </ul>
-        <a href="#request" data-package="Premium">Contact for Price →</a>
+        <a href="#contact" class="btn">Contact for Price →</a>
       </div>
 
     </div>
@@ -1088,232 +1153,247 @@ footer {
 
 <!-- ORDER PROCESS -->
 
-<section class="section" id="process">
+<section class="section" id="how-to-order">
+  <div class="container">
 
-  <div class="section-head">
-    <span class="eyebrow">YOUR PROJECT JOURNEY</span>
-    <h2>How to Order</h2>
-    <p>A simple process to get your project started.</p>
-  </div>
-
-  <div class="process-grid">
-
-    <div class="process-card">
-      <div class="number">01</div>
-      <h3>Choose a Service</h3>
-      <p>Select the service you need.</p>
+    <div class="section-heading">
+      <div class="section-label">YOUR PROJECT JOURNEY</div>
+      <h2>How to Order</h2>
+      <p>A simple process to get your project started.</p>
     </div>
 
-    <div class="process-card">
-      <div class="number">02</div>
-      <h3>Submit Your Request</h3>
-      <p>Share your name and project details.</p>
-    </div>
+    <div class="steps-grid">
 
-    <div class="process-card">
-      <div class="number">03</div>
-      <h3>Discuss the Details</h3>
-      <p>Confirm scope, price and timeline.</p>
-    </div>
-
-    <div class="process-card">
-      <div class="number">04</div>
-      <h3>Work & Delivery</h3>
-      <p>Work begins after agreement.</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- PROJECT REQUEST -->
-
-<section class="section request" id="request">
-
-  <div class="section-head">
-    <span class="eyebrow">START A PROJECT</span>
-    <h2>Send a Project Request</h2>
-    <p>Complete the form to prepare an email about your project.</p>
-  </div>
-
-  <div class="request-box">
-
-    <h3>Project Inquiry Form</h3>
-    <p>
-      Your email application will open with a prepared message.
-      Please review it before sending.
-    </p>
-
-    <form id="requestForm">
-
-      <div class="form-grid">
-
-        <div class="field">
-          <label for="clientName">Your Name *</label>
-          <input id="clientName" required placeholder="Enter your name">
-        </div>
-
-        <div class="field">
-          <label for="clientEmail">Your Email *</label>
-          <input id="clientEmail" type="email" required placeholder="Enter your email">
-        </div>
-
-        <div class="field">
-          <label for="serviceType">Select a Service *</label>
-
-          <select id="serviceType" required>
-            <option value="">Choose a service</option>
-            <option>Data Entry & Excel</option>
-            <option>Bengali Typing</option>
-            <option>Graphic Design</option>
-            <option>Web Design</option>
-            <option>Photo Editing</option>
-            <option>Online Application & Government Services</option>
-            <option>CV & Resume Design</option>
-            <option>PDF & Document Services</option>
-            <option>PowerPoint Presentation</option>
-            <option>Business Document Design</option>
-            <option>Social Media Design</option>
-            <option>Website Content & Page Setup</option>
-            <option>Research & Information Collection</option>
-            <option>Other / General Inquiry</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label for="packageType">Preferred Package</label>
-
-          <select id="packageType">
-            <option value="Not selected">Select a package</option>
-            <option>Basic</option>
-            <option>Standard</option>
-            <option>Premium</option>
-          </select>
-        </div>
-
-        <div class="field wide">
-          <label for="projectDetails">Project Details *</label>
-          <textarea id="projectDetails" required
-            placeholder="Describe your project and requirements..."></textarea>
-        </div>
-
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Choose a Service</h3>
+        <p>Select the service you need.</p>
       </div>
 
-      <button class="submit" type="submit">
-        Send Project Request →
-      </button>
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Submit Your Request</h3>
+        <p>Share your name and project details.</p>
+      </div>
 
-    </form>
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Discuss the Details</h3>
+        <p>Confirm scope, price and timeline.</p>
+      </div>
 
-    <p style="margin-top:12px;font-size:11px">
-      This form opens your email application. It does not store or
-      automatically send information to a server.
-    </p>
+      <div class="step">
+        <div class="step-number">04</div>
+        <h3>Work & Delivery</h3>
+        <p>Work begins after agreement.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact-section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-label">START A PROJECT</div>
+      <h2>Send a Project Request</h2>
+      <p>Complete the form to prepare an email about your project.</p>
+    </div>
+
+    <div class="contact-box">
+
+      <form id="projectForm">
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="clientName">Your Name *</label>
+            <input type="text" id="clientName" required placeholder="Enter your name">
+          </div>
+
+          <div class="form-group">
+            <label for="clientEmail">Your Email *</label>
+            <input type="email" id="clientEmail" required placeholder="Enter your email">
+          </div>
+
+          <div class="form-group">
+            <label for="service">Select a Service *</label>
+            <select id="service" required>
+              <option value="">Choose a service</option>
+              <option>Data Entry & Excel</option>
+              <option>Bengali Typing</option>
+              <option>Graphic Design</option>
+              <option>Web Design</option>
+              <option>Photo Editing</option>
+              <option>Online Application & Government Services</option>
+              <option>CV & Resume Design</option>
+              <option>PDF & Document Services</option>
+              <option>PowerPoint Presentation</option>
+              <option>Business Document Design</option>
+              <option>Social Media Design</option>
+              <option>Website Content & Page Setup</option>
+              <option>Research & Information Collection</option>
+              <option>Other / General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="package">Preferred Package</label>
+            <select id="package">
+              <option value="">Select a package</option>
+              <option>Basic</option>
+              <option>Standard</option>
+              <option>Premium</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="details">Project Details *</label>
+            <textarea id="details" required placeholder="Describe your project requirements, expected delivery time and any other important information."></textarea>
+          </div>
+
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Send Project Request →
+        </button>
+
+        <p class="form-note">
+          Your email application will open with a prepared message.
+          Please review it before sending.
+        </p>
+
+      </form>
+
+    </div>
+
+    <div class="notice">
+      <strong>Important Notice:</strong>
+      I provide independent digital assistance and am not affiliated with any
+      government office or agency. Government-related applications are subject
+      to official rules, fees and approval. Official fees are separate from
+      service charges. Never share your password, OTP or account PIN.
+      No approval or outcome is guaranteed.
+    </div>
 
   </div>
 </section>
 
-<!-- IMPORTANT NOTICE -->
-
-<div class="notice">
-  <strong>Important Notice:</strong>
-  I provide independent digital assistance and am not affiliated with any
-  government office or agency. Government-related applications are subject
-  to official rules, fees and approval. Official fees are separate from
-  service charges. Never share your password, OTP or account PIN.
-  No approval or outcome is guaranteed.
-</div>
+</main>
 
 <!-- FOOTER -->
 
 <footer>
+  <div class="container">
 
-  <div class="footer-inner">
+    <div class="footer-grid">
 
-    <div>
-      <h3>Md Rifat Ahmed</h3>
-      <p>Professional Digital Services & Creative Solutions</p>
-      <p>Learn • Discover • Improve Skills • Get Things Done</p>
+      <div>
+        <div class="footer-brand">Md Rifat Ahmed</div>
+        <p>
+          Professional Digital Services & Creative Solutions.
+          Supporting individuals and businesses with practical digital assistance.
+          <br><br>
+          Learn • Discover • Improve Skills • Get Things Done
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact Me</a>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:rifatahmedbogra@gmail.com">
+          rifatahmedbogra@gmail.com
+        </a>
+        <a href="index.html">Visit Website</a>
+      </div>
+
     </div>
 
-    <div>
-      <h3>Quick Links</h3>
-      <a href="index.html">Home</a>
-      <a href="#services">Services</a>
-      <a href="#packages">Packages</a>
-      <a href="#request">Contact Me</a>
-    </div>
-
-    <div>
-      <h3>Contact</h3>
-      <a href="mailto:rifatahmedbogra@gmail.com">
-        rifatahmedbogra@gmail.com
-      </a>
-      <a href="https://rifatahmedbogra-png.github.io/rifat-ahmed-website/">
-        Visit Website
-      </a>
+    <div class="footer-bottom">
+      © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
     </div>
 
   </div>
-
-  <div class="copyright">
-    © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
-  </div>
-
 </footer>
 
 <script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+/* MOBILE MENU */
 
-document.querySelectorAll("[data-service]").forEach(function(link) {
-  link.addEventListener("click", function() {
-    document.getElementById("serviceType").value =
-      this.dataset.service;
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function(){
+  const isOpen = navLinks.classList.toggle("active");
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
+});
+
+navLinks.querySelectorAll("a").forEach(function(link){
+  link.addEventListener("click", function(){
+    navLinks.classList.remove("active");
+    menuBtn.setAttribute("aria-expanded", "false");
   });
 });
 
-document.querySelectorAll("[data-package]").forEach(function(link) {
-  link.addEventListener("click", function() {
-    document.getElementById("packageType").value =
-      this.dataset.package;
+/* SERVICE SELECTION */
+
+document.querySelectorAll("[data-service]").forEach(function(link){
+  link.addEventListener("click", function(){
+    document.getElementById("service").value =
+      this.getAttribute("data-service");
   });
 });
 
-document.getElementById("requestForm").addEventListener("submit", function(e) {
+/* PROJECT REQUEST EMAIL */
 
-  e.preventDefault();
+document.getElementById("projectForm").addEventListener("submit", function(event){
+
+  event.preventDefault();
 
   const name = document.getElementById("clientName").value.trim();
   const email = document.getElementById("clientEmail").value.trim();
-  const service = document.getElementById("serviceType").value;
-  const pack = document.getElementById("packageType").value;
-  const details = document.getElementById("projectDetails").value.trim();
+  const service = document.getElementById("service").value;
+  const packageName = document.getElementById("package").value || "Not specified";
+  const details = document.getElementById("details").value.trim();
 
-  if (!name || !email || !service || !details) {
+  if(!name || !email || !service || !details){
     alert("Please complete all required fields.");
     return;
   }
 
-  const subject = encodeURIComponent(
-    "Project Inquiry - " + service
-  );
+  const subject = "Project Inquiry - " + service;
 
-  const body = encodeURIComponent(
+  const body =
     "Hello Md Rifat Ahmed,\n\n" +
-    "I would like to discuss a project.\n\n" +
+    "I would like to discuss a project with you.\n\n" +
     "Name: " + name + "\n" +
     "Email: " + email + "\n" +
     "Service: " + service + "\n" +
-    "Package: " + pack + "\n\n" +
+    "Preferred Package: " + packageName + "\n\n" +
     "Project Details:\n" + details + "\n\n" +
-    "Thank you."
-  );
+    "Thank you.";
 
-  window.location.href =
-    "mailto:rifatahmedbogra@gmail.com?subject=" +
-    subject + "&body=" + body;
+  const mailto =
+    "mailto:rifatahmedbogra@gmail.com" +
+    "?subject=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+
+  window.location.href = mailto;
 
 });
+
+/* FOOTER YEAR */
+
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
