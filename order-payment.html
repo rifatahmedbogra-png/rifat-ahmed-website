@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Order & Payment | Md Rifat Ahmed</title>
-<meta name="description" content="Order professional digital services and pay using bKash, Nagad or Rocket.">
+<meta name="description" content="Order digital services and pay using bKash, Nagad or Rocket.">
 <meta name="theme-color" content="#101b35">
 
 <style>
@@ -17,7 +18,11 @@
  --muted:#718096;
  --border:#e5eaf2;
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*{
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
+}
 body{
  font-family:Arial,Helvetica,sans-serif;
  background:var(--bg);
@@ -39,17 +44,30 @@ a{text-decoration:none}
  gap:15px;
  flex-wrap:wrap;
 }
-.logo{font-size:19px;font-weight:800;color:white}
+.logo{
+ font-size:19px;
+ font-weight:800;
+ color:white;
+}
 .logo span{color:var(--gold)}
-.header a.nav{color:white;font-size:13px}
+.header a.nav{
+ color:white;
+ font-size:13px;
+}
 .hero{
  background:linear-gradient(135deg,var(--navy),var(--blue));
  color:white;
  text-align:center;
  padding:55px 15px;
 }
-.hero h1{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
-.hero p{color:#dce6f5;font-size:14px}
+.hero h1{
+ font-size:clamp(28px,5vw,40px);
+ margin-bottom:8px;
+}
+.hero p{
+ color:#dce6f5;
+ font-size:14px;
+}
 .container{
  width:92%;
  max-width:850px;
@@ -63,8 +81,16 @@ a{text-decoration:none}
  margin-bottom:22px;
  box-shadow:0 10px 30px #101b350b;
 }
-h2{color:var(--navy);font-size:21px;margin-bottom:15px}
-h3{color:var(--navy);font-size:16px;margin-bottom:8px}
+h2{
+ color:var(--navy);
+ font-size:21px;
+ margin-bottom:15px;
+}
+h3{
+ color:var(--navy);
+ font-size:16px;
+ margin-bottom:8px;
+}
 .summary{
  background:#f8f9fc;
  border:1px solid var(--border);
@@ -80,8 +106,14 @@ h3{color:var(--navy);font-size:16px;margin-bottom:8px}
  font-size:14px;
 }
 .summary-row:last-child{border:0}
-.summary-row strong{color:var(--navy);text-align:right}
-.total{font-size:21px;color:#9b7628!important}
+.summary-row strong{
+ color:var(--navy);
+ text-align:right;
+}
+.total{
+ font-size:21px;
+ color:#9b7628!important;
+}
 .payment-grid{
  display:grid;
  grid-template-columns:repeat(3,1fr);
@@ -111,35 +143,49 @@ h3{color:var(--navy);font-size:16px;margin-bottom:8px}
  color:var(--muted);
  font-size:11px;
 }
-.copy-btn{
+.copy-btn,.pay-btn{
  display:block;
  width:100%;
- border:0;
- background:var(--navy);
- color:white;
- padding:10px;
- border-radius:5px;
- font-size:12px;
- font-weight:700;
- cursor:pointer;
- margin-top:10px;
-}
-.copy-btn:hover{background:var(--blue)}
-.pay-btn{
- display:block;
- width:100%;
- margin-top:9px;
  padding:11px 8px;
- background:var(--gold);
- color:var(--navy);
  border-radius:5px;
  font-size:12px;
  font-weight:800;
+ cursor:pointer;
  text-align:center;
+}
+.copy-btn{
+ border:0;
+ background:var(--navy);
+ color:white;
+ margin-top:10px;
+}
+.copy-btn:hover{
+ background:var(--blue);
+}
+.pay-btn{
+ border:0;
+ margin-top:9px;
+ background:var(--gold);
+ color:var(--navy);
 }
 .pay-btn:hover{
  background:var(--navy);
  color:white;
+}
+.payment-status{
+ display:none;
+ background:#eef5ff;
+ border:1px solid #cbdcf5;
+ border-radius:7px;
+ padding:15px;
+ margin-top:18px;
+ font-size:13px;
+ color:#244b83;
+}
+.payment-status strong{
+ display:block;
+ color:var(--navy);
+ margin-bottom:5px;
 }
 .notice{
  background:#fff9e9;
@@ -168,7 +214,10 @@ input,select,textarea{
  background:white;
  color:var(--text);
 }
-textarea{min-height:110px;resize:vertical}
+textarea{
+ min-height:110px;
+ resize:vertical;
+}
 input:focus,select:focus,textarea:focus{
  outline:2px solid #c9a34d66;
  border-color:var(--gold);
@@ -185,7 +234,10 @@ input:focus,select:focus,textarea:focus{
  cursor:pointer;
  margin-top:20px;
 }
-.submit-btn:hover{background:var(--navy);color:white}
+.submit-btn:hover{
+ background:var(--navy);
+ color:white;
+}
 .small-note{
  font-size:12px;
  color:var(--muted);
@@ -228,6 +280,7 @@ input:focus,select:focus,textarea:focus{
 
 <main class="container">
 
+<!-- PACKAGE SUMMARY -->
 <section class="panel">
  <h2>Your Selected Package</h2>
 
@@ -244,27 +297,31 @@ input:focus,select:focus,textarea:focus{
 
   <div class="summary-row">
    <span>Displayed Price</span>
-   <strong class="total" id="priceDisplay">Quotation required</strong>
+   <strong class="total" id="priceDisplay">
+    Quotation required
+   </strong>
   </div>
  </div>
 
  <p class="small-note">
-  The displayed price is a starting price. Please confirm the
-  final amount and project scope before making payment.
+  The displayed price is a starting price. Confirm the final
+  amount and project scope before making payment.
  </p>
 </section>
 
+<!-- PAYMENT METHODS -->
 <section class="panel">
 
  <h2>Choose Your Payment Method</h2>
 
  <p style="font-size:13px;color:#718096;margin-bottom:18px">
-  Select your preferred payment provider. Copy the account number
-  and use the Send Money option in your payment application.
+  Select your preferred payment provider. Your account number
+  will be copied automatically when you click the payment button.
  </p>
 
  <div class="payment-grid">
 
+  <!-- BKASH -->
   <div class="payment-card">
    <strong>bKash</strong>
    <div class="number" id="bkashNumber">01641912076</div>
@@ -275,13 +332,13 @@ input:focus,select:focus,textarea:focus{
     Copy Number
    </button>
 
-   <a class="pay-btn"
-    href="https://www.bkash.com/"
-    target="_blank" rel="noopener">
+   <button class="pay-btn" type="button"
+    onclick="startPayment('bkashNumber','bKash')">
     Pay with bKash →
-   </a>
+   </button>
   </div>
 
+  <!-- NAGAD -->
   <div class="payment-card">
    <strong>Nagad</strong>
    <div class="number" id="nagadNumber">01923070468</div>
@@ -292,55 +349,56 @@ input:focus,select:focus,textarea:focus{
     Copy Number
    </button>
 
-   <a class="pay-btn"
-    href="https://nagad.com.bd/"
-    target="_blank" rel="noopener">
+   <button class="pay-btn" type="button"
+    onclick="startPayment('nagadNumber','Nagad')">
     Pay with Nagad →
-   </a>
+   </button>
   </div>
 
+  <!-- ROCKET -->
   <div class="payment-card">
    <strong>Rocket</strong>
    <div class="number" id="rocketNumber">01641912076</div>
    <small>Personal Account · Send Money</small>
 
    <button class="copy-btn" type="button"
-    onclick="copyNumber('rocketNumber')">
-    Copy Number
+    onclick="startPayment('rocketNumber','Rocket')">
+    Pay with Rocket →
    </button>
 
-   <a class="pay-btn"
-    href="https://www.dutchbanglabank.com/"
-    target="_blank" rel="noopener">
-    Pay with Rocket →
-   </a>
   </div>
 
+ </div>
+
+ <div class="payment-status" id="paymentStatus">
+  <strong id="selectedPaymentTitle">Payment Method Selected</strong>
+  <span id="selectedPaymentText"></span>
  </div>
 
  <div class="notice">
   <strong>Payment Instructions</strong>
 
   <ol class="steps">
-   <li>Choose your preferred payment provider.</li>
-   <li>Copy the correct personal account number.</li>
+   <li>Select your preferred payment provider.</li>
+   <li>Copy the account number using the payment button.</li>
    <li>Open your payment application.</li>
    <li>Select Send Money.</li>
    <li>Enter the account number and agreed amount.</li>
    <li>Verify the recipient name before confirming.</li>
-   <li>Complete the transaction and save your Transaction ID.</li>
+   <li>Complete the transfer and save your Transaction ID.</li>
    <li>Return to this page and submit your order details.</li>
   </ol>
 
   <p style="margin-top:12px">
    <strong>Security Notice:</strong>
    Never share your PIN, OTP or password.
-   Payments are manually verified by the service provider.
+   Payment is manually verified by the service provider.
   </p>
  </div>
 
 </section>
 
+<!-- ORDER FORM -->
 <section class="panel">
 
  <h2>Submit Your Order Details</h2>
@@ -368,7 +426,9 @@ input:focus,select:focus,textarea:focus{
    <option value="bKash">bKash</option>
    <option value="Nagad">Nagad</option>
    <option value="Rocket">Rocket</option>
-   <option value="Not paid yet">Not paid yet - Request a quotation</option>
+   <option value="Not paid yet">
+    Not paid yet - Request a quotation
+   </option>
   </select>
 
   <label for="senderNumber">Sender's Account Number</label>
@@ -469,6 +529,8 @@ document.getElementById("priceDisplay").textContent=priceText;
 document.getElementById("year").textContent=
  new Date().getFullYear();
 
+/* COPY ACCOUNT NUMBER */
+
 window.copyNumber=function(id){
 
  const number=document.getElementById(id).textContent.trim();
@@ -477,17 +539,73 @@ window.copyNumber=function(id){
 
   navigator.clipboard.writeText(number)
    .then(function(){
-    alert("Account number copied successfully.");
+    alert("Account number copied successfully: "+number);
    })
    .catch(function(){
-    alert("Please copy the account number manually: "+number);
+    alert("Please copy this account number manually: "+number);
    });
 
  }else{
-  alert("Please copy the account number manually: "+number);
+  alert("Please copy this account number manually: "+number);
  }
 
 };
+
+/* PAY BUTTON ACTION */
+
+window.startPayment=function(id,provider){
+
+ const number=document.getElementById(id).textContent.trim();
+
+ const method=document.getElementById("paymentMethod");
+ method.value=provider;
+
+ const status=document.getElementById("paymentStatus");
+
+ document.getElementById("selectedPaymentTitle").textContent=
+  provider+" Selected";
+
+ document.getElementById("selectedPaymentText").textContent=
+  "Account Number: "+number+
+  ". The number will be copied if your browser permits clipboard access. Open your "+provider+
+  " app, select Send Money, and verify the recipient before sending.";
+
+ status.style.display="block";
+
+ status.scrollIntoView({
+  behavior:"smooth",
+  block:"nearest"
+ });
+
+ if(navigator.clipboard&&window.isSecureContext){
+
+  navigator.clipboard.writeText(number)
+   .then(function(){
+    alert(
+     provider+" account number copied successfully.\n\n"+
+     "Account Number: "+number+"\n\n"+
+     "Open your "+provider+
+     " app and select Send Money."
+    );
+   })
+   .catch(function(){
+    alert(
+     "Please copy the account number manually: "+number+
+     "\n\nOpen your "+provider+" app and select Send Money."
+    );
+   });
+
+ }else{
+  alert(
+   "Account Number: "+number+
+   "\n\nOpen your "+provider+
+   " app and select Send Money."
+  );
+ }
+
+};
+
+/* ORDER SUBMISSION */
 
 document.getElementById("orderForm")
 .addEventListener("submit",function(event){
@@ -524,7 +642,10 @@ document.getElementById("orderForm")
  }
 
  if(method!=="Not paid yet"&&(!sender||!transaction)){
-  alert("Please enter your sender account number and Transaction ID. If you have not paid yet, select the quotation option.");
+  alert(
+   "Please enter your sender account number and Transaction ID. "+
+   "If you have not paid yet, select the quotation option."
+  );
   return;
  }
 
