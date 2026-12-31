@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Order & Payment | Md Rifat Ahmed</title>
-<meta name="description" content="Order digital services and pay using bKash, Nagad or Rocket.">
+<meta name="description" content="Order professional digital services and pay using bKash, Nagad or Rocket.">
 <meta name="theme-color" content="#101b35">
 
 <style>
@@ -90,20 +90,20 @@ h3{color:var(--navy);font-size:16px;margin-bottom:8px}
 .payment-card{
  border:1px solid var(--border);
  border-radius:8px;
- padding:17px;
+ padding:18px 13px;
  text-align:center;
  background:#fbfcfe;
 }
 .payment-card strong{
  display:block;
  color:var(--navy);
- font-size:18px;
+ font-size:19px;
 }
 .payment-card .number{
  font-size:17px;
  font-weight:800;
  color:#1b3e70;
- margin:8px 0;
+ margin:10px 0;
  word-break:break-word;
 }
 .payment-card small{
@@ -112,29 +112,45 @@ h3{color:var(--navy);font-size:16px;margin-bottom:8px}
  font-size:11px;
 }
 .copy-btn{
+ display:block;
+ width:100%;
  border:0;
  background:var(--navy);
  color:white;
- padding:9px 13px;
- border-radius:4px;
+ padding:10px;
+ border-radius:5px;
  font-size:12px;
+ font-weight:700;
  cursor:pointer;
- margin-top:8px;
+ margin-top:10px;
 }
-.copy-btn:hover{background:var(--gold);color:var(--navy)}
+.copy-btn:hover{background:var(--blue)}
+.pay-btn{
+ display:block;
+ width:100%;
+ margin-top:9px;
+ padding:11px 8px;
+ background:var(--gold);
+ color:var(--navy);
+ border-radius:5px;
+ font-size:12px;
+ font-weight:800;
+ text-align:center;
+}
+.pay-btn:hover{
+ background:var(--navy);
+ color:white;
+}
 .notice{
  background:#fff9e9;
  border-left:4px solid var(--gold);
- padding:15px;
- margin-top:16px;
+ padding:16px;
+ margin-top:18px;
  font-size:13px;
  color:#65532c;
 }
 .notice strong{color:#49380f}
-.steps{
- padding-left:20px;
- font-size:13px;
-}
+.steps{padding-left:20px}
 .steps li{margin:5px 0}
 form label{
  display:block;
@@ -196,14 +212,18 @@ input:focus,select:focus,textarea:focus{
 
 <header class="header">
  <div class="header-inner">
-  <a class="logo" href="index.html">Rifat <span>Digital Services</span></a>
-  <a class="nav" href="service-packages.html">← Back to Packages</a>
+  <a class="logo" href="index.html">
+   Rifat <span>Digital Services</span>
+  </a>
+  <a class="nav" href="service-packages.html">
+   ← Back to Packages
+  </a>
  </div>
 </header>
 
 <section class="hero">
  <h1>Order &amp; Payment</h1>
- <p>Pay using bKash, Nagad or Rocket and submit your order details.</p>
+ <p>Choose your payment method and submit your service order.</p>
 </section>
 
 <main class="container">
@@ -216,10 +236,12 @@ input:focus,select:focus,textarea:focus{
    <span>Service</span>
    <strong id="serviceName">Not selected</strong>
   </div>
+
   <div class="summary-row">
    <span>Package</span>
    <strong id="packageName">Not selected</strong>
   </div>
+
   <div class="summary-row">
    <span>Displayed Price</span>
    <strong class="total" id="priceDisplay">Quotation required</strong>
@@ -227,15 +249,18 @@ input:focus,select:focus,textarea:focus{
  </div>
 
  <p class="small-note">
-  This is a displayed starting price. Confirm the final amount and project scope before sending payment.
+  The displayed price is a starting price. Please confirm the
+  final amount and project scope before making payment.
  </p>
 </section>
 
 <section class="panel">
+
  <h2>Choose Your Payment Method</h2>
 
- <p style="font-size:13px;color:#718096;margin-bottom:17px">
-  Send money to one of the personal account numbers below. Please verify the recipient name in your payment app before confirming.
+ <p style="font-size:13px;color:#718096;margin-bottom:18px">
+  Select your preferred payment provider. Copy the account number
+  and use the Send Money option in your payment application.
  </p>
 
  <div class="payment-grid">
@@ -244,64 +269,98 @@ input:focus,select:focus,textarea:focus{
    <strong>bKash</strong>
    <div class="number" id="bkashNumber">01641912076</div>
    <small>Personal Account · Send Money</small>
-   <button class="copy-btn" type="button" onclick="copyNumber('bkashNumber')">
+
+   <button class="copy-btn" type="button"
+    onclick="copyNumber('bkashNumber')">
     Copy Number
    </button>
+
+   <a class="pay-btn"
+    href="https://www.bkash.com/"
+    target="_blank" rel="noopener">
+    Pay with bKash →
+   </a>
   </div>
 
   <div class="payment-card">
    <strong>Nagad</strong>
    <div class="number" id="nagadNumber">01923070468</div>
    <small>Personal Account · Send Money</small>
-   <button class="copy-btn" type="button" onclick="copyNumber('nagadNumber')">
+
+   <button class="copy-btn" type="button"
+    onclick="copyNumber('nagadNumber')">
     Copy Number
    </button>
+
+   <a class="pay-btn"
+    href="https://nagad.com.bd/"
+    target="_blank" rel="noopener">
+    Pay with Nagad →
+   </a>
   </div>
 
   <div class="payment-card">
    <strong>Rocket</strong>
    <div class="number" id="rocketNumber">01641912076</div>
    <small>Personal Account · Send Money</small>
-   <button class="copy-btn" type="button" onclick="copyNumber('rocketNumber')">
+
+   <button class="copy-btn" type="button"
+    onclick="copyNumber('rocketNumber')">
     Copy Number
    </button>
+
+   <a class="pay-btn"
+    href="https://www.dutchbanglabank.com/"
+    target="_blank" rel="noopener">
+    Pay with Rocket →
+   </a>
   </div>
 
  </div>
 
  <div class="notice">
-  <strong>How to pay</strong>
+  <strong>Payment Instructions</strong>
+
   <ol class="steps">
-   <li>Select your preferred payment app.</li>
-   <li>Choose Send Money.</li>
-   <li>Enter the correct account number shown above.</li>
-   <li>Enter the final agreed amount.</li>
-   <li>Check the recipient name and confirm the transfer in your app.</li>
-   <li>Save your Transaction ID.</li>
+   <li>Choose your preferred payment provider.</li>
+   <li>Copy the correct personal account number.</li>
+   <li>Open your payment application.</li>
+   <li>Select Send Money.</li>
+   <li>Enter the account number and agreed amount.</li>
+   <li>Verify the recipient name before confirming.</li>
+   <li>Complete the transaction and save your Transaction ID.</li>
    <li>Return to this page and submit your order details.</li>
   </ol>
-  <br>
-  <strong>Security:</strong> Never share your PIN, OTP or password.
-  This website does not automatically verify payments.
+
+  <p style="margin-top:12px">
+   <strong>Security Notice:</strong>
+   Never share your PIN, OTP or password.
+   Payments are manually verified by the service provider.
+  </p>
  </div>
+
 </section>
 
 <section class="panel">
- <h2>Submit Your Order</h2>
+
+ <h2>Submit Your Order Details</h2>
 
  <form id="orderForm">
 
-  <label for="customerName">Your Full Name *</label>
-  <input type="text" id="customerName" required maxlength="100"
+  <label for="customerName">Full Name *</label>
+  <input type="text" id="customerName"
+   required maxlength="100"
    placeholder="Enter your full name">
 
-  <label for="customerEmail">Your Email Address *</label>
-  <input type="email" id="customerEmail" required maxlength="150"
+  <label for="customerEmail">Email Address *</label>
+  <input type="email" id="customerEmail"
+   required maxlength="150"
    placeholder="Enter your email address">
 
-  <label for="customerPhone">Your Contact Number *</label>
-  <input type="tel" id="customerPhone" required maxlength="30"
-   placeholder="Your mobile number">
+  <label for="customerPhone">Contact Number *</label>
+  <input type="tel" id="customerPhone"
+   required maxlength="30"
+   placeholder="Enter your contact number">
 
   <label for="paymentMethod">Payment Method *</label>
   <select id="paymentMethod" required>
@@ -309,42 +368,49 @@ input:focus,select:focus,textarea:focus{
    <option value="bKash">bKash</option>
    <option value="Nagad">Nagad</option>
    <option value="Rocket">Rocket</option>
-   <option value="Not paid yet">Not paid yet — Request a quotation</option>
+   <option value="Not paid yet">Not paid yet - Request a quotation</option>
   </select>
 
   <label for="senderNumber">Sender's Account Number</label>
-  <input type="tel" id="senderNumber" maxlength="30"
-   placeholder="Number used to send money">
+  <input type="tel" id="senderNumber"
+   maxlength="30"
+   placeholder="Enter the number used to send money">
 
   <label for="transactionId">Transaction ID</label>
-  <input type="text" id="transactionId" maxlength="100"
-   placeholder="Enter your payment Transaction ID">
+  <input type="text" id="transactionId"
+   maxlength="100"
+   placeholder="Enter your transaction ID">
 
   <label for="projectDetails">Project Details *</label>
-  <textarea id="projectDetails" required maxlength="3000"
-   placeholder="Describe your requirements, deadline and special instructions."></textarea>
+  <textarea id="projectDetails"
+   required maxlength="3000"
+   placeholder="Describe your project requirements, deadline and instructions."></textarea>
 
-  <label for="reference">Additional Reference (optional)</label>
-  <input type="text" id="reference" maxlength="150"
-   placeholder="Any additional information">
+  <label for="reference">Additional Reference</label>
+  <input type="text" id="reference"
+   maxlength="150"
+   placeholder="Optional information">
 
   <button class="submit-btn" type="submit">
    Submit Order by Email →
   </button>
 
   <p class="small-note">
-   Your email application will open with your order information.
-   Review the message and press Send. Your order is not confirmed until payment and project details are checked.
+   Your email application will open with a prepared order message.
+   Review the details and press Send to submit your order.
   </p>
 
  </form>
+
 </section>
 
 <section class="panel">
- <h3>Important Information</h3>
+ <h3>Order Confirmation</h3>
  <p class="small-note">
-  Payment confirmation is manual. A submitted Transaction ID or screenshot is not proof of successful payment. The service provider will check the transaction in the relevant payment account before confirming your order.
-  Government-related service fees, where applicable, are separate. No government approval or decision is guaranteed.
+  Submitting an order does not automatically confirm payment.
+  All transactions are subject to manual verification.
+  The final project scope, price and delivery time must be agreed
+  before work begins.
  </p>
 </section>
 
@@ -356,108 +422,142 @@ input:focus,select:focus,textarea:focus{
 
 <script>
 (function(){
- "use strict";
 
- const serviceNames={
-  "data-entry":"Data Entry & Excel",
-  "bengali-typing":"Bengali Typing",
-  "graphic-design":"Graphic Design",
-  "web-design":"Web Design",
-  "photo-editing":"Photo Editing",
-  "online-services":"Online Application & Government Services",
-  "cv-resume":"CV & Resume Design",
-  "pdf-documents":"PDF & Document Services",
-  "powerpoint":"PowerPoint Presentation",
-  "business-documents":"Business Document Design",
-  "social-media":"Social Media Design",
-  "website-content":"Website Content & Page Setup",
-  "research":"Research & Information Collection"
- };
+"use strict";
 
- const params=new URLSearchParams(window.location.search);
- const serviceId=params.get("service")||"";
- const packageLevel=params.get("package")||"";
- const rawPrice=params.get("price")||"";
- const currency=(params.get("currency")||"bdt").toLowerCase();
+const serviceNames={
+ "data-entry":"Data Entry & Excel",
+ "bengali-typing":"Bengali Typing",
+ "graphic-design":"Graphic Design",
+ "web-design":"Web Design",
+ "photo-editing":"Photo Editing",
+ "online-services":"Online Application & Government Services",
+ "cv-resume":"CV & Resume Design",
+ "pdf-documents":"PDF & Document Services",
+ "powerpoint":"PowerPoint Presentation",
+ "business-documents":"Business Document Design",
+ "social-media":"Social Media Design",
+ "website-content":"Website Content & Page Setup",
+ "research":"Research & Information Collection"
+};
 
- const serviceName=serviceNames[serviceId]||"Custom Project";
- const priceNumber=Number(rawPrice);
- const validPrice=Number.isFinite(priceNumber)&&priceNumber>0&&priceNumber<10000000;
+const params=new URLSearchParams(window.location.search);
 
- const priceText=validPrice
-  ? (currency==="bdt"
+const serviceId=params.get("service")||"";
+const packageLevel=params.get("package")||"";
+const rawPrice=params.get("price")||"";
+const currency=(params.get("currency")||"bdt").toLowerCase();
+
+const serviceName=serviceNames[serviceId]||"Custom Project";
+const priceNumber=Number(rawPrice);
+
+const validPrice=
+ Number.isFinite(priceNumber)&&
+ priceNumber>0&&
+ priceNumber<10000000;
+
+const priceText=validPrice
+ ? (currency==="bdt"
     ?"৳"+priceNumber.toLocaleString("en-US")
     :"$"+priceNumber.toLocaleString("en-US"))
-  :"Quotation required";
+ : "Quotation required";
 
- document.getElementById("serviceName").textContent=serviceName;
- document.getElementById("packageName").textContent=packageLevel||"Custom Request";
- document.getElementById("priceDisplay").textContent=priceText;
- document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("serviceName").textContent=serviceName;
+document.getElementById("packageName").textContent=
+ packageLevel||"Custom Request";
+document.getElementById("priceDisplay").textContent=priceText;
+document.getElementById("year").textContent=
+ new Date().getFullYear();
 
- window.copyNumber=function(id){
-  const element=document.getElementById(id);
-  const number=element.textContent.trim();
+window.copyNumber=function(id){
 
-  if(navigator.clipboard&&window.isSecureContext){
-   navigator.clipboard.writeText(number).then(function(){
-    alert("Number copied: "+number);
-   }).catch(function(){
-    alert("Please copy this number manually: "+number);
+ const number=document.getElementById(id).textContent.trim();
+
+ if(navigator.clipboard&&window.isSecureContext){
+
+  navigator.clipboard.writeText(number)
+   .then(function(){
+    alert("Account number copied successfully.");
+   })
+   .catch(function(){
+    alert("Please copy the account number manually: "+number);
    });
-  }else{
-   alert("Please copy this number manually: "+number);
-  }
- };
 
- document.getElementById("orderForm").addEventListener("submit",function(event){
-  event.preventDefault();
+ }else{
+  alert("Please copy the account number manually: "+number);
+ }
 
-  const name=document.getElementById("customerName").value.trim();
-  const email=document.getElementById("customerEmail").value.trim();
-  const phone=document.getElementById("customerPhone").value.trim();
-  const method=document.getElementById("paymentMethod").value;
-  const sender=document.getElementById("senderNumber").value.trim();
-  const transaction=document.getElementById("transactionId").value.trim();
-  const details=document.getElementById("projectDetails").value.trim();
-  const reference=document.getElementById("reference").value.trim();
+};
 
-  if(!name||!email||!phone||!method||!details){
-   alert("Please complete all required fields.");
-   return;
-  }
+document.getElementById("orderForm")
+.addEventListener("submit",function(event){
 
-  if(method!=="Not paid yet"&&(!sender||!transaction)){
-   alert("Please enter the sender account number and Transaction ID. If you have not paid yet, select the quotation option.");
-   return;
-  }
+ event.preventDefault();
 
-  const subject="New Service Order - "+serviceName+" - "+(packageLevel||"Custom");
+ const name=
+ document.getElementById("customerName").value.trim();
 
-  const body=
-"NEW SERVICE ORDER\n"+
-"================================\n"+
-"Customer Name: "+name+"\n"+
-"Customer Email: "+email+"\n"+
-"Contact Number: "+phone+"\n\n"+
-"Service: "+serviceName+"\n"+
-"Package: "+(packageLevel||"Custom Request")+"\n"+
-"Displayed Price: "+priceText+"\n\n"+
-"Payment Method: "+method+"\n"+
-"Sender Account: "+(sender||"Not provided")+"\n"+
-"Transaction ID: "+(transaction||"Not provided")+"\n\n"+
-"Project Details:\n"+details+"\n\n"+
-"Additional Reference: "+(reference||"None")+"\n\n"+
-"Payment Status: PENDING MANUAL VERIFICATION\n"+
-"Please verify the transaction and confirm the final project scope and price.";
+ const email=
+ document.getElementById("customerEmail").value.trim();
 
-  const mailto=
-   "mailto:rifatahbogra@gmail.com"+
-   "?subject="+encodeURIComponent(subject)+
-   "&body="+encodeURIComponent(body);
+ const phone=
+ document.getElementById("customerPhone").value.trim();
 
-  window.location.href=mailto;
- });
+ const method=
+ document.getElementById("paymentMethod").value;
+
+ const sender=
+ document.getElementById("senderNumber").value.trim();
+
+ const transaction=
+ document.getElementById("transactionId").value.trim();
+
+ const details=
+ document.getElementById("projectDetails").value.trim();
+
+ const reference=
+ document.getElementById("reference").value.trim();
+
+ if(!name||!email||!phone||!method||!details){
+  alert("Please complete all required fields.");
+  return;
+ }
+
+ if(method!=="Not paid yet"&&(!sender||!transaction)){
+  alert("Please enter your sender account number and Transaction ID. If you have not paid yet, select the quotation option.");
+  return;
+ }
+
+ const subject=
+ "New Service Order - "+serviceName+" - "+
+ (packageLevel||"Custom Request");
+
+ const body=
+ "NEW SERVICE ORDER\n"+
+ "================================\n\n"+
+ "Customer Name: "+name+"\n"+
+ "Customer Email: "+email+"\n"+
+ "Contact Number: "+phone+"\n\n"+
+ "Service: "+serviceName+"\n"+
+ "Package: "+(packageLevel||"Custom Request")+"\n"+
+ "Displayed Price: "+priceText+"\n\n"+
+ "Payment Method: "+method+"\n"+
+ "Sender Account: "+(sender||"Not provided")+"\n"+
+ "Transaction ID: "+(transaction||"Not provided")+"\n\n"+
+ "Project Details:\n"+details+"\n\n"+
+ "Additional Reference: "+(reference||"None")+"\n\n"+
+ "Payment Status: PENDING MANUAL VERIFICATION\n"+
+ "Please verify the transaction and confirm the final project scope and price.";
+
+ const mailto=
+ "mailto:rifatahbogra@gmail.com"+
+ "?subject="+encodeURIComponent(subject)+
+ "&body="+encodeURIComponent(body);
+
+ window.location.href=mailto;
+
+});
+
 })();
 </script>
 
