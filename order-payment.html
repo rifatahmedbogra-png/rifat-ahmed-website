@@ -3,1145 +3,261 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Order & Payment Portal | Md Rifat Ahmed</title>
-<meta name="description" content="Place your professional digital service order and submit payment details through bKash, Nagad or Rocket.">
+<title>Order & Payment | Md Rifat Ahmed</title>
+<meta name="description" content="Submit a digital service order and payment reference to Md Rifat Ahmed.">
+<meta name="theme-color" content="#101b35">
 
 <style>
-:root {
-  --navy:#07172f;
-  --navy2:#10294b;
-  --blue:#1d4f91;
-  --gold:#d9ad55;
-  --gold-light:#f5e4b9;
-  --white:#ffffff;
-  --bg:#f3f6fb;
-  --text:#25344a;
-  --muted:#718096;
-  --border:#e5eaf1;
-  --green:#11845b;
-}
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-body {
-  font-family:Arial, Helvetica, sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.6;
-}
-
-a {
-  text-decoration:none;
-}
-
-button,input,select,textarea {
-  font-family:inherit;
-}
-
-/* HEADER */
-
-.header {
-  background:var(--navy);
-  padding:17px 6%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-  flex-wrap:wrap;
-}
-
-.brand {
-  color:white;
-  font-size:21px;
-  font-weight:800;
-  letter-spacing:.5px;
-}
-
-.brand span {
-  color:var(--gold);
-}
-
-.nav {
-  display:flex;
-  align-items:center;
-  gap:25px;
-  flex-wrap:wrap;
-}
-
-.nav a {
-  color:#e5edf8;
-  font-size:13px;
-  font-weight:600;
-  transition:.2s;
-}
-
-.nav a:hover {
-  color:var(--gold);
-}
-
-/* HERO */
-
-.hero {
-  background:
-    radial-gradient(circle at 85% 15%,rgba(217,173,85,.18),transparent 28%),
-    linear-gradient(120deg,#07172f,#12385f);
-  padding:75px 20px 100px;
-  color:white;
-  text-align:center;
-}
-
-.hero-label {
-  display:inline-block;
-  color:var(--gold-light);
-  border:1px solid rgba(217,173,85,.55);
-  padding:7px 19px;
-  border-radius:30px;
-  font-size:11px;
-  letter-spacing:2px;
-  font-weight:bold;
-  margin-bottom:20px;
-}
-
-.hero h1 {
-  font-size:clamp(32px,5vw,51px);
-  line-height:1.17;
-  margin-bottom:17px;
-}
-
-.hero h1 span {
-  color:var(--gold);
-}
-
-.hero p {
-  color:#d5e0ef;
-  max-width:660px;
-  margin:auto;
-  font-size:15px;
-}
-
-/* TRUST STRIP */
-
-.trust-strip {
-  max-width:1050px;
-  margin:-35px auto 0;
-  padding:0 18px;
-  position:relative;
-}
-
-.trust-inner {
-  background:white;
-  padding:20px 25px;
-  border-radius:14px;
-  box-shadow:0 10px 35px rgba(7,23,47,.09);
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  text-align:center;
-  gap:15px;
-}
-
-.trust-item strong {
-  display:block;
-  color:var(--navy);
-  font-size:14px;
-}
-
-.trust-item span {
-  color:var(--muted);
-  font-size:12px;
-}
-
-/* MAIN */
-
-.wrapper {
-  max-width:1100px;
-  margin:35px auto 70px;
-  padding:0 18px;
-}
-
-.layout {
-  display:grid;
-  grid-template-columns:minmax(0,1.65fr) minmax(260px,.85fr);
-  gap:24px;
-  align-items:start;
-}
-
-.panel {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:16px;
-  box-shadow:0 6px 25px rgba(7,23,47,.045);
-  overflow:hidden;
-}
-
-.panel-header {
-  padding:24px 27px;
-  border-bottom:1px solid var(--border);
-  background:#fcfdff;
-}
-
-.panel-header h2 {
-  font-size:21px;
-  color:var(--navy);
-}
-
-.panel-header p {
-  color:var(--muted);
-  font-size:13px;
-  margin-top:4px;
-}
-
-.panel-body {
-  padding:27px;
-}
-
-/* STEPS */
-
-.steps {
-  display:flex;
-  align-items:center;
-  margin-bottom:30px;
-}
-
-.step {
-  display:flex;
-  align-items:center;
-  gap:9px;
-  color:var(--muted);
-  font-size:11px;
-  font-weight:700;
-  white-space:nowrap;
-}
-
-.step-number {
-  width:29px;
-  height:29px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:#eaf0f8;
-  color:var(--blue);
-}
-
-.step.active {
-  color:var(--navy);
-}
-
-.step.active .step-number {
-  background:var(--navy);
-  color:var(--gold);
-}
-
-.step-line {
-  flex:1;
-  height:1px;
-  background:var(--border);
-  margin:0 10px;
-}
-
-/* FORM */
-
-.section {
-  margin-bottom:30px;
-}
-
-.section-title {
-  display:flex;
-  align-items:center;
-  gap:11px;
-  color:var(--navy);
-  font-size:17px;
-  margin-bottom:18px;
-}
-
-.section-title span {
-  width:31px;
-  height:31px;
-  border-radius:9px;
-  display:grid;
-  place-items:center;
-  background:#edf3fb;
-  color:var(--blue);
-  font-size:13px;
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:17px;
-}
-
-.field.full {
-  grid-column:1/-1;
-}
-
-.field label {
-  display:block;
-  font-size:13px;
-  font-weight:700;
-  color:#34445b;
-  margin-bottom:7px;
-}
-
-.field input,
-.field select,
-.field textarea {
-  width:100%;
-  padding:13px 14px;
-  border:1px solid #dce3ed;
-  border-radius:9px;
-  background:#fff;
-  color:var(--text);
-  font-size:14px;
-  outline:none;
-  transition:.2s;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-  border-color:var(--blue);
-  box-shadow:0 0 0 3px rgba(29,79,145,.09);
-}
-
-.field textarea {
-  min-height:110px;
-  resize:vertical;
-}
-
-/* PAYMENT CARDS */
-
-.payment-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-}
-
-.payment-card {
-  display:block;
-  border:1.5px solid var(--border);
-  border-radius:12px;
-  padding:16px 10px;
-  text-align:center;
-  cursor:pointer;
-  transition:.2s;
-  background:white;
-}
-
-.payment-card:hover {
-  border-color:var(--gold);
-  transform:translateY(-2px);
-}
-
-.payment-card:has(input:checked) {
-  border-color:var(--blue);
-  background:#f0f5fc;
-  box-shadow:0 0 0 2px rgba(29,79,145,.06);
-}
-
-.payment-card input {
-  accent-color:var(--blue);
-  margin-bottom:9px;
-}
-
-.payment-logo {
-  font-size:17px;
-  font-weight:900;
-  display:block;
-}
-
-.bkash {color:#c52268;}
-.nagad {color:#ef6b22;}
-.rocket {color:#753b9e;}
-
-.payment-card small {
-  color:var(--muted);
-  font-size:10px;
-}
-
-/* PAYMENT INFO */
-
-.payment-info {
-  margin-top:17px;
-  background:#f8fafc;
-  border:1px solid var(--border);
-  padding:19px;
-  border-radius:12px;
-}
-
-.payment-info h3 {
-  color:var(--navy);
-  font-size:15px;
-  margin-bottom:7px;
-}
-
-.payment-info p {
-  color:var(--muted);
-  font-size:12px;
-}
-
-.account-number {
-  font-size:25px;
-  font-weight:900;
-  color:var(--green);
-  letter-spacing:1px;
-  margin:10px 0;
-  overflow-wrap:anywhere;
-}
-
-.copy-btn {
-  border:1px solid #cbd7e7;
-  background:white;
-  padding:8px 13px;
-  border-radius:7px;
-  color:var(--blue);
-  font-size:12px;
-  font-weight:bold;
-  cursor:pointer;
-}
-
-.copy-btn:hover {
-  background:var(--navy);
-  color:white;
-}
-
-.hidden {
-  display:none;
-}
-
-/* CHECKBOX */
-
-.terms {
-  display:flex;
-  align-items:flex-start;
-  gap:9px;
-  font-size:12px;
-  color:var(--muted);
-  margin:20px 0;
-}
-
-.terms input {
-  margin-top:4px;
-  accent-color:var(--blue);
-}
-
-/* BUTTON */
-
-.submit-btn {
-  width:100%;
-  padding:16px;
-  background:linear-gradient(110deg,#123c6a,#07172f);
-  border:0;
-  border-radius:10px;
-  color:white;
-  font-size:14px;
-  font-weight:800;
-  letter-spacing:.5px;
-  cursor:pointer;
-  transition:.25s;
-}
-
-.submit-btn:hover {
-  background:linear-gradient(110deg,#d9ad55,#bd8c36);
-  color:#07172f;
-  transform:translateY(-2px);
-}
-
-/* SIDEBAR */
-
-.summary {
-  position:sticky;
-  top:20px;
-}
-
-.summary-top {
-  background:linear-gradient(135deg,#07172f,#163c67);
-  color:white;
-  padding:24px;
-}
-
-.summary-top small {
-  color:#c9d6e8;
-  font-size:12px;
-}
-
-.summary-top h2 {
-  font-size:20px;
-  margin-top:4px;
-}
-
-.summary-body {
-  padding:23px;
-}
-
-.summary-row {
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  padding:12px 0;
-  border-bottom:1px solid var(--border);
-  font-size:13px;
-}
-
-.summary-row span {
-  color:var(--muted);
-}
-
-.summary-row strong {
-  color:var(--navy);
-  text-align:right;
-  overflow-wrap:anywhere;
-}
-
-.total-box {
-  background:#f3f7fc;
-  border-radius:10px;
-  padding:17px;
-  margin-top:18px;
-}
-
-.total-box span {
-  color:var(--muted);
-  font-size:12px;
-}
-
-.total-box strong {
-  display:block;
-  color:var(--navy);
-  font-size:25px;
-  margin-top:3px;
-  overflow-wrap:anywhere;
-}
-
-.summary-note {
-  font-size:11px;
-  color:var(--muted);
-  margin-top:15px;
-}
-
-.support-box {
-  background:white;
-  padding:22px;
-  margin-top:18px;
-  border:1px solid var(--border);
-  border-radius:13px;
-}
-
-.support-box h3 {
-  color:var(--navy);
-  font-size:16px;
-}
-
-.support-box p {
-  font-size:12px;
-  color:var(--muted);
-  margin:8px 0 13px;
-}
-
-.support-box a {
-  color:var(--blue);
-  font-weight:700;
-  font-size:13px;
-}
-
-/* NOTICE */
-
-.notice {
-  background:#fff8e9;
-  border-left:4px solid var(--gold);
-  border-radius:8px;
-  padding:14px;
-  margin-top:20px;
-  font-size:11px;
-  color:#715a2c;
-}
-
-/* FOOTER */
-
-.footer {
-  background:#06152c;
-  color:#d3ddec;
-  padding:40px 20px;
-  text-align:center;
-}
-
-.footer strong {
-  color:var(--gold);
-}
-
-.footer p {
-  font-size:12px;
-  margin:5px 0;
-}
-
-.footer a {
-  color:var(--gold);
-}
-
-/* MOBILE */
-
-@media(max-width:850px) {
-  .layout {
-    grid-template-columns:1fr;
-  }
-
-  .summary {
-    position:static;
-  }
-}
-
-@media(max-width:600px) {
-  .header {
-    justify-content:center;
-    text-align:center;
-  }
-
-  .nav {
-    justify-content:center;
-    gap:13px;
-  }
-
-  .hero {
-    padding:55px 17px 80px;
-  }
-
-  .trust-inner {
-    grid-template-columns:1fr;
-    gap:14px;
-  }
-
-  .panel-body {
-    padding:19px 15px;
-  }
-
-  .panel-header {
-    padding:20px 17px;
-  }
-
-  .grid {
-    grid-template-columns:1fr;
-  }
-
-  .field.full {
-    grid-column:auto;
-  }
-
-  .payment-grid {
-    grid-template-columns:1fr;
-  }
-
-  .steps {
-    gap:5px;
-  }
-
-  .step {
-    font-size:9px;
-    gap:5px;
-  }
-
-  .step-number {
-    width:25px;
-    height:25px;
-  }
-
-  .step-line {
-    margin:0 3px;
-  }
-}
+:root{--navy:#101b35;--blue:#244b83;--gold:#c9a34d;--bg:#f5f7fb;--text:#26344b;--muted:#718096;--border:#e5eaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{text-decoration:none}
+.header{background:var(--navy);padding:18px 4%;color:white}
+.header-inner{max-width:1050px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:19px;font-weight:800;color:white}
+.logo span{color:var(--gold)}
+.header a.nav{color:white;font-size:13px}
+.hero{background:linear-gradient(135deg,var(--navy),var(--blue));color:white;text-align:center;padding:55px 15px}
+.hero h1{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.hero p{color:#dce6f5;font-size:14px}
+.container{width:92%;max-width:850px;margin:35px auto 65px}
+.panel{background:white;border:1px solid var(--border);border-radius:10px;padding:27px;margin-bottom:22px;box-shadow:0 10px 30px #101b350b}
+h2{color:var(--navy);font-size:21px;margin-bottom:15px}
+h3{color:var(--navy);font-size:16px;margin-bottom:8px}
+.summary{background:#f8f9fc;border:1px solid var(--border);border-radius:7px;padding:17px}
+.summary-row{display:flex;justify-content:space-between;gap:15px;padding:7px 0;border-bottom:1px solid var(--border);font-size:14px}
+.summary-row:last-child{border:0}
+.summary-row strong{color:var(--navy);text-align:right}
+.total{font-size:21px;color:#9b7628!important}
+.payment-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.payment-card{border:1px solid var(--border);border-radius:8px;padding:17px;text-align:center;background:#fbfcfe}
+.payment-card strong{display:block;color:var(--navy);font-size:18px}
+.payment-card .number{font-size:17px;font-weight:800;color:#1b3e70;margin:8px 0;word-break:break-word}
+.payment-card small{display:block;color:var(--muted);font-size:11px}
+.copy-btn{border:0;background:var(--navy);color:white;padding:8px 13px;border-radius:4px;font-size:12px;cursor:pointer}
+.copy-btn:hover{background:var(--gold);color:var(--navy)}
+.notice{background:#fff9e9;border-left:4px solid var(--gold);padding:15px;margin-top:16px;font-size:13px;color:#65532c}
+.notice strong{color:#49380f}
+form label{display:block;font-weight:700;color:var(--navy);font-size:13px;margin:14px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d7deea;border-radius:5px;font:14px Arial;background:white;color:var(--text)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid #c9a34d66;border-color:var(--gold)}
+.submit-btn{width:100%;border:0;border-radius:5px;padding:15px;background:var(--gold);color:var(--navy);font-weight:800;font-size:15px;cursor:pointer;margin-top:20px}
+.submit-btn:hover{background:var(--navy);color:white}
+.small-note{font-size:12px;color:var(--muted);margin-top:10px}
+.footer{background:#0b1429;color:#aebbd0;text-align:center;padding:25px 15px;font-size:12px}
+@media(max-width:650px){.payment-grid{grid-template-columns:1fr}.panel{padding:19px}.summary-row{font-size:12px}.header-inner{justify-content:center}.hero{padding:42px 15px}}
 </style>
 </head>
 
 <body>
-
 <header class="header">
-  <a href="index.html" class="brand">
-    RIFAT <span>AHMED</span>
-  </a>
-
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="graphic-web-design.html">Services</a>
-    <a href="service-packages.html">Packages</a>
-    <a href="graphic-web-design.html#contact">Contact</a>
-  </nav>
+<div class="header-inner">
+<a class="logo" href="index.html">Rifat <span>Digital Services</span></a>
+<a class="nav" href="service-packages.html">← Back to Packages</a>
+</div>
 </header>
 
 <section class="hero">
-  <div class="hero-label">PROFESSIONAL ORDER PORTAL</div>
-  <h1>Let's Start Your <span>Project</span></h1>
-  <p>
-    Choose your digital service, share your requirements
-    and submit your payment details through your preferred
-    payment method.
-  </p>
+<h1>Order &amp; Payment</h1>
+<p>Submit your project details and payment reference.</p>
 </section>
 
-<div class="trust-strip">
-  <div class="trust-inner">
-    <div class="trust-item">
-      <strong>Professional Support</strong>
-      <span>Clear project communication</span>
-    </div>
-    <div class="trust-item">
-      <strong>Flexible Payment</strong>
-      <span>bKash, Nagad & Rocket</span>
-    </div>
-    <div class="trust-item">
-      <strong>Order Verification</strong>
-      <span>Manual payment review</span>
-    </div>
-  </div>
-</div>
-
-<main class="wrapper">
-
-<div class="layout">
+<main class="container">
 
 <section class="panel">
-
-  <div class="panel-header">
-    <h2>Place Your Order</h2>
-    <p>Complete the information below to submit your order request.</p>
-  </div>
-
-  <div class="panel-body">
-
-    <div class="steps">
-      <div class="step active">
-        <span class="step-number">1</span>
-        <span>ORDER</span>
-      </div>
-      <div class="step-line"></div>
-      <div class="step active">
-        <span class="step-number">2</span>
-        <span>PAYMENT</span>
-      </div>
-      <div class="step-line"></div>
-      <div class="step active">
-        <span class="step-number">3</span>
-        <span>SUBMIT</span>
-      </div>
-    </div>
-
-    <form id="orderForm">
-
-      <div class="section">
-        <h3 class="section-title">
-          <span>01</span> Service Selection
-        </h3>
-
-        <div class="grid">
-
-          <div class="field">
-            <label for="service">Select Your Service *</label>
-            <select id="service" required>
-              <option value="">Choose a service</option>
-              <option>Data Entry & Excel</option>
-              <option>Bengali Typing</option>
-              <option>Graphic Design</option>
-              <option>Web Design</option>
-              <option>Photo Editing</option>
-              <option>Online Application & Government Services</option>
-              <option>CV & Resume Design</option>
-              <option>PDF & Document Services</option>
-              <option>PowerPoint Presentation</option>
-              <option>Business Document Design</option>
-              <option>Social Media Design</option>
-              <option>Website Content & Page Setup</option>
-              <option>Research & Information Collection</option>
-              <option>Other / General Inquiry</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="package">Select Package *</label>
-            <select id="package" required>
-              <option value="">Choose a package</option>
-              <option>Basic</option>
-              <option>Standard</option>
-              <option>Premium</option>
-            </select>
-          </div>
-
-          <div class="field full">
-            <label for="price">Package Price *</label>
-            <input id="price" type="text"
-              placeholder="Example: BDT 1,000 or USD 10"
-              required>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="section">
-        <h3 class="section-title">
-          <span>02</span> Customer Details
-        </h3>
-
-        <div class="grid">
-
-          <div class="field">
-            <label for="name">Full Name *</label>
-            <input id="name" type="text"
-              placeholder="Your full name" required>
-          </div>
-
-          <div class="field">
-            <label for="email">Email Address *</label>
-            <input id="email" type="email"
-              placeholder="Your email address" required>
-          </div>
-
-          <div class="field full">
-            <label for="phone">Contact Number *</label>
-            <input id="phone" type="tel"
-              placeholder="Your mobile number" required>
-          </div>
-
-          <div class="field full">
-            <label for="details">Project Requirements *</label>
-            <textarea id="details"
-              placeholder="Describe your project and requirements..."
-              required></textarea>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="section">
-        <h3 class="section-title">
-          <span>03</span> Payment Method
-        </h3>
-
-        <div class="payment-grid">
-
-          <label class="payment-card">
-            <input type="radio" name="payment" value="bKash" required>
-            <span class="payment-logo bkash">bKash</span>
-            <small>Personal Account</small>
-          </label>
-
-          <label class="payment-card">
-            <input type="radio" name="payment" value="Nagad">
-            <span class="payment-logo nagad">NAGAD</span>
-            <small>Personal Account</small>
-          </label>
-
-          <label class="payment-card">
-            <input type="radio" name="payment" value="Rocket">
-            <span class="payment-logo rocket">ROCKET</span>
-            <small>Personal Account</small>
-          </label>
-
-        </div>
-
-        <div class="payment-info" id="paymentInfo">
-          <h3>Payment Instructions</h3>
-          <p>Please select a payment method to display the payment details.</p>
-        </div>
-      </div>
-
-      <div class="section">
-        <h3 class="section-title">
-          <span>04</span> Payment Verification Details
-        </h3>
-
-        <div class="grid">
-
-          <div class="field">
-            <label for="sender">Sender Mobile Number *</label>
-            <input id="sender" type="tel"
-              placeholder="Payment sender number" required>
-          </div>
-
-          <div class="field">
-            <label for="trx">Transaction ID *</label>
-            <input id="trx" type="text"
-              placeholder="Enter Transaction ID" required>
-          </div>
-
-        </div>
-      </div>
-
-      <label class="terms">
-        <input type="checkbox" id="confirm" required>
-        <span>
-          I confirm that the information provided is correct.
-          I understand that my order will be reviewed after
-          payment verification.
-        </span>
-      </label>
-
-      <button class="submit-btn" type="submit">
-        SUBMIT ORDER REQUEST →
-      </button>
-
-      <p style="text-align:center;font-size:11px;color:#718096;margin-top:12px;">
-        Submitting opens your email application. You must review
-        and send the prepared email.
-      </p>
-
-    </form>
-
-  </div>
+<h2>Your Selected Package</h2>
+<div class="summary">
+<div class="summary-row"><span>Service</span><strong id="serviceName">Not selected</strong></div>
+<div class="summary-row"><span>Package</span><strong id="packageName">Not selected</strong></div>
+<div class="summary-row"><span>Displayed Price</span><strong class="total" id="priceDisplay">Please select a package</strong></div>
+</div>
+<p class="small-note">The displayed amount is a starting price. Final scope and price must be agreed with the service provider before payment.</p>
 </section>
 
-<aside>
+<section class="panel">
+<h2>Payment Methods</h2>
+<p style="font-size:13px;color:#718096;margin-bottom:17px">Choose one of the following personal payment accounts. Use the Send Money option in your payment app.</p>
 
-  <div class="panel summary">
-
-    <div class="summary-top">
-      <small>YOUR ORDER OVERVIEW</small>
-      <h2>Order Summary</h2>
-    </div>
-
-    <div class="summary-body">
-
-      <div class="summary-row">
-        <span>Service</span>
-        <strong id="sumService">Not selected</strong>
-      </div>
-
-      <div class="summary-row">
-        <span>Package</span>
-        <strong id="sumPackage">Not selected</strong>
-      </div>
-
-      <div class="summary-row">
-        <span>Payment</span>
-        <strong id="sumPayment">Not selected</strong>
-      </div>
-
-      <div class="total-box">
-        <span>Package Price</span>
-        <strong id="sumPrice">Not entered</strong>
-      </div>
-
-      <p class="summary-note">
-        Final project scope, delivery time and any additional
-        charges will be discussed and confirmed before work begins.
-      </p>
-
-    </div>
-  </div>
-
-  <div class="support-box">
-    <h3>Need Assistance?</h3>
-    <p>
-      Have questions about a service or package?
-      Contact us before placing your order.
-    </p>
-    <a href="mailto:rifatahbogra@gmail.com">
-      Email Support →
-    </a>
-  </div>
-
-  <div class="notice">
-    <strong>Payment Security</strong><br>
-    Never share your PIN, OTP or password.
-    Only submit the Transaction ID and sender number.
-    Payment confirmation is subject to manual verification.
-    Official government fees, where applicable, are separate.
-  </div>
-
-</aside>
-
+<div class="payment-grid">
+<div class="payment-card">
+<strong>bKash</strong>
+<div class="number" id="bkashNumber">01641912076</div>
+<small>Personal Account · Send Money</small>
+<button class="copy-btn" type="button" onclick="copyNumber('bkashNumber')">Copy Number</button>
 </div>
+
+<div class="payment-card">
+<strong>Nagad</strong>
+<div class="number" id="nagadNumber">01923070468</div>
+<small>Personal Account · Send Money</small>
+<button class="copy-btn" type="button" onclick="copyNumber('nagadNumber')">Copy Number</button>
+</div>
+
+<div class="payment-card">
+<strong>Rocket</strong>
+<div class="number" id="rocketNumber">01641912076</div>
+<small>Personal Account · Send Money</small>
+<button class="copy-btn" type="button" onclick="copyNumber('rocketNumber')">Copy Number</button>
+</div>
+</div>
+
+<div class="notice">
+<strong>Important payment instructions</strong><br>
+1. Confirm the correct recipient name in your payment app before sending money.<br>
+2. Select Send Money, not Cash Out or Merchant Payment.<br>
+3. Keep your transaction ID after a successful transfer.<br>
+4. Never share your PIN, OTP or password with anyone.<br>
+5. Payment is not automatically verified by this website. Your order remains pending until the transaction is checked manually.
+</div>
+</section>
+
+<section class="panel">
+<h2>Submit Your Order Details</h2>
+
+<form id="orderForm">
+<label for="customerName">Your Full Name *</label>
+<input type="text" id="customerName" required maxlength="100" placeholder="Enter your full name">
+
+<label for="customerEmail">Your Email Address *</label>
+<input type="email" id="customerEmail" required maxlength="150" placeholder="Enter your email address">
+
+<label for="customerPhone">Your Contact Number</label>
+<input type="tel" id="customerPhone" maxlength="30" placeholder="Your phone number">
+
+<label for="paymentMethod">Payment Method *</label>
+<select id="paymentMethod" required>
+<option value="">Select payment method</option>
+<option value="bKash">bKash</option>
+<option value="Nagad">Nagad</option>
+<option value="Rocket">Rocket</option>
+<option value="Not paid yet">Not paid yet — Request a quotation first</option>
+</select>
+
+<label for="senderNumber">Sender's Account Number</label>
+<input type="tel" id="senderNumber" maxlength="30" placeholder="Number used to send money">
+
+<label for="transactionId">Transaction ID (if payment sent)</label>
+<input type="text" id="transactionId" maxlength="100" placeholder="Enter transaction ID">
+
+<label for="projectDetails">Project Details *</label>
+<textarea id="projectDetails" required maxlength="3000" placeholder="Describe your requirements, files, deadline and any special instructions."></textarea>
+
+<label for="reference">Additional Reference (optional)</label>
+<input type="text" id="reference" maxlength="150" placeholder="Any additional information">
+
+<button class="submit-btn" type="submit">Prepare Order Email →</button>
+<p class="small-note">This button opens your email application with a prepared order message. You must review and press Send in your email app. No order is automatically submitted or confirmed by this page.</p>
+</form>
+</section>
+
+<section class="panel">
+<h3>Before You Submit</h3>
+<p class="small-note">Please make sure your service, package and project details are correct. Do not send passwords, OTPs, payment PINs or unnecessary identity documents. For government-related assistance, official fees are separate and no approval or government decision is guaranteed.</p>
+</section>
+
 </main>
 
 <footer class="footer">
-  <strong>MD RIFAT AHMED</strong>
-  <p>Professional Digital Services | Creative Design | Web Solutions</p>
-  <p>Email: <a href="mailto:rifatahbogra@gmail.com">rifatahbogra@gmail.com</a></p>
-  <p style="margin-top:15px;">
-    © <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
-  </p>
+© <span id="year"></span> Md Rifat Ahmed. All Rights Reserved.
 </footer>
 
 <script>
-const accounts = {
-  bKash: {
-    number:"01641912076",
-    description:"Send Money to this bKash Personal Account."
-  },
-  Nagad: {
-    number:"01923070468",
-    description:"Send Money to this Nagad Personal Account."
-  },
-  Rocket: {
-    number:"01641912076",
-    description:"Use the Rocket Personal Account option. Verify the account details in your Rocket app before sending."
-  }
+(function(){
+"use strict";
+
+const serviceNames={
+"data-entry":"Data Entry & Excel",
+"bengali-typing":"Bengali Typing",
+"graphic-design":"Graphic Design",
+"web-design":"Web Design",
+"photo-editing":"Photo Editing",
+"online-services":"Online Application & Government Services",
+"cv-resume":"CV & Resume Design",
+"pdf-documents":"PDF & Document Services",
+"powerpoint":"PowerPoint Presentation",
+"business-documents":"Business Document Design",
+"social-media":"Social Media Design",
+"website-content":"Website Content & Page Setup",
+"research":"Research & Information Collection"
 };
 
-const $ = id => document.getElementById(id);
+const params=new URLSearchParams(window.location.search);
+const serviceId=params.get("service")||"";
+const packageLevel=params.get("package")||"";
+const rawPrice=params.get("price")||"";
+const currency=(params.get("currency")||"usd").toLowerCase();
 
-function updateSummary() {
-  $("sumService").textContent =
-    $("service").value || "Not selected";
+const serviceName=serviceNames[serviceId]||"Custom Project";
+const priceNumber=Number(rawPrice);
+const validPrice=Number.isFinite(priceNumber)&&priceNumber>0&&priceNumber<10000000;
 
-  $("sumPackage").textContent =
-    $("package").value || "Not selected";
+const priceText=validPrice
+ ? (currency==="bdt"?"৳"+priceNumber.toLocaleString("en-US"):"$"+priceNumber.toLocaleString("en-US"))
+ : "Quotation required";
 
-  $("sumPrice").textContent =
-    $("price").value.trim() || "Not entered";
+document.getElementById("serviceName").textContent=serviceName;
+document.getElementById("packageName").textContent=packageLevel||"Custom Request";
+document.getElementById("priceDisplay").textContent=priceText;
+document.getElementById("year").textContent=new Date().getFullYear();
 
-  const selected = document.querySelector(
-    'input[name="payment"]:checked'
-  );
-
-  $("sumPayment").textContent =
-    selected ? selected.value : "Not selected";
-}
-
-["service","package","price"].forEach(id => {
-  $(id).addEventListener("input",updateSummary);
-  $(id).addEventListener("change",updateSummary);
-});
-
-document.querySelectorAll('input[name="payment"]').forEach(radio => {
-  radio.addEventListener("change",function() {
-    const method = this.value;
-    const account = accounts[method];
-
-    $("paymentInfo").innerHTML = `
-      <h3>${method} Personal Payment</h3>
-      <p>${account.description}</p>
-      <div class="account-number">${account.number}</div>
-      <button class="copy-btn" type="button" id="copyNumber">
-        Copy Payment Number
-      </button>
-      <p style="margin-top:12px;">
-        After sending the payment, enter your sender number
-        and Transaction ID in the form.
-      </p>
-    `;
-
-    $("copyNumber").addEventListener("click",function() {
-      const number = account.number;
-
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(number).then(() => {
-          this.textContent = "Copied!";
-        }).catch(() => {
-          window.prompt("Copy payment number:",number);
-        });
-      } else {
-        window.prompt("Copy payment number:",number);
-      }
-    });
-
-    updateSummary();
+window.copyNumber=function(id){
+ const number=document.getElementById(id).textContent;
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(number).then(function(){
+   alert("Number copied: "+number);
+  }).catch(function(){
+   alert("Please copy this number manually: "+number);
   });
+ }else{
+  alert("Please copy this number manually: "+number);
+ }
+};
+
+document.getElementById("orderForm").addEventListener("submit",function(event){
+ event.preventDefault();
+
+ const name=document.getElementById("customerName").value.trim();
+ const email=document.getElementById("customerEmail").value.trim();
+ const phone=document.getElementById("customerPhone").value.trim();
+ const method=document.getElementById("paymentMethod").value;
+ const sender=document.getElementById("senderNumber").value.trim();
+ const transaction=document.getElementById("transactionId").value.trim();
+ const details=document.getElementById("projectDetails").value.trim();
+ const reference=document.getElementById("reference").value.trim();
+
+ if(!name||!email||!method||!details){
+  alert("Please complete all required fields.");
+  return;
+ }
+
+ if(method!=="Not paid yet"&&!transaction){
+  const proceed=confirm("You have not entered a Transaction ID. Continue as a payment-pending order?");
+  if(!proceed)return;
+ }
+
+ const subject="New Service Order - "+serviceName+" - "+(packageLevel||"Custom");
+ const body=
+"NEW SERVICE ORDER\n"+
+"------------------------------\n"+
+"Customer Name: "+name+"\n"+
+"Customer Email: "+email+"\n"+
+"Contact Number: "+(phone||"Not provided")+"\n\n"+
+"Service: "+serviceName+"\n"+
+"Package: "+(packageLevel||"Custom Request")+"\n"+
+"Displayed Price: "+priceText+"\n"+
+"Payment Method: "+method+"\n"+
+"Sender Account: "+(sender||"Not provided")+"\n"+
+"Transaction ID: "+(transaction||"Not provided")+"\n\n"+
+"Project Details:\n"+details+"\n\n"+
+"Additional Reference: "+(reference||"None")+"\n\n"+
+"Payment Status: PENDING MANUAL VERIFICATION\n"+
+"Please verify the payment and confirm the final project scope and price before starting work.";
+
+const mailto="mailto:rifatahbogra@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+window.location.href=mailto;
 });
-
-// Read package information passed from service-packages.html.
-const params = new URLSearchParams(location.search);
-
-const requestedService = params.get("service");
-const requestedPackage = params.get("package");
-const requestedPrice = params.get("price");
-const requestedCurrency = params.get("currency");
-
-function selectIfAvailable(element,value) {
-  if (!value) return;
-
-  const option = Array.from(element.options).find(
-    item => item.value.toLowerCase() === value.toLowerCase()
-  );
-
-  if (option) element.value = option.value;
-}
-
-selectIfAvailable($("service"),requestedService);
-selectIfAvailable($("package"),requestedPackage);
-
-if (requestedPrice) {
-  const safePrice = requestedPrice.replace(/[^\d.,]/g,"");
-  if (safePrice) {
-    $("price").value =
-      requestedCurrency
-        ? requestedCurrency.toUpperCase() + " " + safePrice
-        : safePrice;
-  }
-}
-
-updateSummary();
-
-$("orderForm").addEventListener("submit",function(event) {
-  event.preventDefault();
-
-  const selected = document.querySelector(
-    'input[name="payment"]:checked'
-  );
-
-  if (!selected) {
-    alert("Please select a payment method.");
-    return;
-  }
-
-  const method = selected.value;
-  const account = accounts[method];
-
-  const serviceName = $("service").value;
-  const packageName = $("package").value;
-  const priceValue = $("price").value.trim();
-  const customerName = $("name").value.trim();
-  const customerEmail = $("email").value.trim();
-  const customerPhone = $("phone").value.trim();
-  const projectDetails = $("details").value.trim();
-  const senderNumber = $("sender").value.trim();
-  const transactionId = $("trx").value.trim();
-
-  const subject = "New Order Request - " + serviceName;
-
-  const body = `
-NEW ORDER REQUEST
-=========================
-
-CUSTOMER INFORMATION
-
-Name: ${customerName}
-Email: ${customerEmail}
-Contact: ${customerPhone}
-
-ORDER INFORMATION
-
-Service: ${serviceName}
-Package: ${packageName}
-Package Price: ${priceValue}
-
-PAYMENT INFORMATION
-
-Payment Method: ${method} Personal
-Payment Account: ${account.number}
-Sender Number: ${senderNumber}
-Transaction ID: ${transactionId}
-
-PROJECT REQUIREMENTS
-
-${projectDetails}
-
-=========================
-PAYMENT STATUS: PENDING MANUAL VERIFICATION
-
-Please verify payment before confirming the order.
-`;
-
-  const mailto =
-    "mailto:rifatahbogra@gmail.com"
-    + "?subject=" + encodeURIComponent(subject)
-    + "&body=" + encodeURIComponent(body);
-
-  window.location.href = mailto;
-});
-
-$("year").textContent = new Date().getFullYear();
+})();
 </script>
-
 </body>
 </html>
