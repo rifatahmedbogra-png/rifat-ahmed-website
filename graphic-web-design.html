@@ -122,7 +122,34 @@ header{
 
 /* HERO WITH COVER PHOTO */
 
-.hero
+.hero{
+  background:
+    linear-gradient(125deg,rgba(7,26,53,.82),rgba(16,46,85,.72)),
+    url("images/professional-digital-services-cover.png") center center / cover no-repeat;
+  color:white;
+  padding:95px 0 85px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-content{
+  max-width:790px;
+  text-align:center;
+  margin:auto;
+}
+
+.hero-tag{
+  display:inline-block;
+  color:var(--gold);
+  border:1px solid #e6b84a66;
+  background:#e6b84a12;
+  border-radius:30px;
+  padding:7px 18px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:23px;
+}
 
 .hero h1{
   font-size:clamp(32px,5vw,54px);
