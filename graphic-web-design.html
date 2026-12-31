@@ -37,9 +37,7 @@
   box-sizing:border-box;
 }
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth;}
 
 body{
   font-family:'Inter',Arial,sans-serif;
@@ -48,10 +46,7 @@ body{
   line-height:1.7;
 }
 
-a{
-  text-decoration:none;
-  color:inherit;
-}
+a{text-decoration:none;color:inherit;}
 
 .container{
   width:min(1160px,92%);
@@ -105,9 +100,7 @@ header{
   transition:.3s;
 }
 
-.nav-links a:hover{
-  color:var(--gold);
-}
+.nav-links a:hover{color:var(--gold);}
 
 .menu-btn{
   display:none;
@@ -120,7 +113,7 @@ header{
   cursor:pointer;
 }
 
-/* HERO WITH COVER PHOTO */
+/* HERO */
 
 .hero{
   background:
@@ -158,9 +151,7 @@ header{
   font-weight:800;
 }
 
-.hero h1 span{
-  color:var(--gold);
-}
+.hero h1 span{color:var(--gold);}
 
 .hero p{
   color:#d5e1ef;
@@ -234,9 +225,7 @@ header{
 
 /* SECTION */
 
-.section{
-  padding:75px 0;
-}
+.section{padding:75px 0;}
 
 .section-heading{
   text-align:center;
@@ -353,15 +342,11 @@ header{
   font-size:12px;
 }
 
-.service-link:hover{
-  color:#b18420;
-}
+.service-link:hover{color:#b18420;}
 
 /* PACKAGES */
 
-.packages{
-  background:#eaf0f7;
-}
+.packages{background:#eaf0f7;}
 
 .package-grid{
   display:grid;
@@ -424,6 +409,32 @@ header{
   color:white;
 }
 
+.package-card .btn:hover{
+  background:var(--blue);
+  transform:translateY(-2px);
+}
+
+.package-details-link{
+  text-align:center;
+  margin-top:35px;
+}
+
+.package-details-link a{
+  display:inline-block;
+  background:var(--gold);
+  color:#10213b;
+  padding:14px 28px;
+  border-radius:7px;
+  font-size:13px;
+  font-weight:800;
+  transition:.3s;
+}
+
+.package-details-link a:hover{
+  background:#f3cc6b;
+  transform:translateY(-2px);
+}
+
 /* ORDER STEPS */
 
 .steps-grid{
@@ -471,13 +482,9 @@ header{
   color:white;
 }
 
-.contact-section .section-heading h2{
-  color:white;
-}
+.contact-section .section-heading h2{color:white;}
 
-.contact-section .section-heading p{
-  color:#d1dceb;
-}
+.contact-section .section-heading p{color:#d1dceb;}
 
 .contact-box{
   background:white;
@@ -495,13 +502,9 @@ header{
   gap:17px;
 }
 
-.form-group{
-  margin-bottom:16px;
-}
+.form-group{margin-bottom:16px;}
 
-.form-group.full{
-  grid-column:1/-1;
-}
+.form-group.full{grid-column:1/-1;}
 
 .form-group label{
   display:block;
@@ -548,9 +551,7 @@ header{
   cursor:pointer;
 }
 
-.submit-btn:hover{
-  background:#f3cc6b;
-}
+.submit-btn:hover{background:#f3cc6b;}
 
 .form-note{
   color:var(--muted);
@@ -572,9 +573,7 @@ header{
   font-size:12px;
 }
 
-.notice strong{
-  color:var(--gold);
-}
+.notice strong{color:var(--gold);}
 
 /* FOOTER */
 
@@ -617,9 +616,7 @@ footer{
   margin:7px 0;
 }
 
-.footer-grid a:hover{
-  color:var(--gold);
-}
+.footer-grid a:hover{color:var(--gold);}
 
 .footer-bottom{
   border-top:1px solid #ffffff20;
@@ -632,31 +629,16 @@ footer{
 /* RESPONSIVE */
 
 @media(max-width:900px){
-  .services-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .package-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .package-card:last-child{
-    grid-column:1/-1;
-  }
-
-  .steps-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .package-grid{grid-template-columns:1fr 1fr;}
+  .package-card:last-child{grid-column:1/-1;}
+  .steps-grid{grid-template-columns:repeat(2,1fr);}
 }
 
 @media(max-width:650px){
-  .navbar{
-    min-height:68px;
-  }
+  .navbar{min-height:68px;}
 
-  .menu-btn{
-    display:block;
-  }
+  .menu-btn{display:block;}
 
   .nav-links{
     display:none;
@@ -672,22 +654,16 @@ footer{
     border-top:1px solid #ffffff20;
   }
 
-  .nav-links.active{
-    display:flex;
-  }
+  .nav-links.active{display:flex;}
 
-  .hero{
-    padding:70px 0 65px;
-  }
+  .hero{padding:70px 0 65px;}
 
   .trust-grid{
     grid-template-columns:1fr;
     gap:12px;
   }
 
-  .section{
-    padding:55px 0;
-  }
+  .section{padding:55px 0;}
 
   .services-grid,
   .package-grid,
@@ -697,21 +673,13 @@ footer{
     grid-template-columns:1fr;
   }
 
-  .package-card:last-child{
-    grid-column:auto;
-  }
+  .package-card:last-child{grid-column:auto;}
 
-  .service-image{
-    height:220px;
-  }
+  .service-image{height:220px;}
 
-  .contact-box{
-    padding:23px 17px;
-  }
+  .contact-box{padding:23px 17px;}
 
-  .form-group.full{
-    grid-column:auto;
-  }
+  .form-group.full{grid-column:auto;}
 }
 </style>
 </head>
@@ -731,7 +699,7 @@ footer{
     <nav class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="#services">Services</a>
-      <a href="#packages">Packages</a>
+      <a href="service-packages.html">Service Packages</a>
       <a href="#how-to-order">How to Order</a>
       <a href="#contact">Contact Me</a>
     </nav>
@@ -760,6 +728,7 @@ footer{
 
     <div class="hero-actions">
       <a href="#services" class="btn btn-gold">Explore My Services →</a>
+      <a href="service-packages.html" class="btn btn-outline">View Service Packages →</a>
       <a href="#contact" class="btn btn-outline">Contact Me</a>
     </div>
 
@@ -801,124 +770,73 @@ footer{
 
     <div class="services-grid">
 
-      <!-- 01 DATA ENTRY -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/05-data-entry-excel.jpg"
-        alt="Data Entry and Excel Services"
-        loading="lazy">
-
+        <img class="service-image" src="images/05-data-entry-excel.jpg" alt="Data Entry and Excel Services" loading="lazy">
         <div class="service-body">
           <div class="service-number">OFFICE PRODUCTIVITY · 01</div>
           <h3>Data Entry & Excel</h3>
           <p>Accurate data entry and spreadsheet support for organized information.</p>
           <ul>
-            <li>Data Entry</li>
-            <li>Excel Formatting</li>
-            <li>Basic Spreadsheets</li>
-            <li>Data Organization</li>
+            <li>Data Entry</li><li>Excel Formatting</li><li>Basic Spreadsheets</li><li>Data Organization</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Data Entry & Excel">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 02 BENGALI TYPING -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/07-document-design.jpg"
-        alt="Bengali Typing and Document Preparation"
-        loading="lazy">
-
+        <img class="service-image" src="images/07-document-design.jpg" alt="Bengali Typing and Document Preparation" loading="lazy">
         <div class="service-body">
           <div class="service-number">DOCUMENT SUPPORT · 02</div>
           <h3>Bengali Typing</h3>
           <p>Fast and accurate Bengali typing and document preparation.</p>
           <ul>
-            <li>Bengali Typing</li>
-            <li>Document Preparation</li>
-            <li>Text Formatting</li>
-            <li>Proofreading Support</li>
+            <li>Bengali Typing</li><li>Document Preparation</li><li>Text Formatting</li><li>Proofreading Support</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Bengali Typing">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 03 GRAPHIC DESIGN -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/01-graphic-design.jpg"
-        alt="Graphic Design Services"
-        loading="lazy">
-
+        <img class="service-image" src="images/01-graphic-design.jpg" alt="Graphic Design Services" loading="lazy">
         <div class="service-body">
           <div class="service-number">CREATIVE DESIGN · 03</div>
           <h3>Graphic Design</h3>
           <p>Creative visual materials for your brand, business and projects.</p>
           <ul>
-            <li>Logo & Banner Design</li>
-            <li>Business Card</li>
-            <li>Flyer & Poster</li>
-            <li>Branding Materials</li>
+            <li>Logo & Banner Design</li><li>Business Card</li><li>Flyer & Poster</li><li>Branding Materials</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Graphic Design">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 04 WEB DESIGN -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/02-web-design.jpg"
-        alt="Web Design Services"
-        loading="lazy">
-
+        <img class="service-image" src="images/02-web-design.jpg" alt="Web Design Services" loading="lazy">
         <div class="service-body">
           <div class="service-number">WEB SOLUTIONS · 04</div>
           <h3>Web Design</h3>
           <p>Modern and responsive website design for personal and business needs.</p>
           <ul>
-            <li>Personal Website</li>
-            <li>Business Website</li>
-            <li>Landing Page</li>
-            <li>Portfolio Website</li>
+            <li>Personal Website</li><li>Business Website</li><li>Landing Page</li><li>Portfolio Website</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Web Design">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 05 PHOTO EDITING -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/04-photo-editing.jpg"
-        alt="Photo Editing Services"
-        loading="lazy">
-
+        <img class="service-image" src="images/04-photo-editing.jpg" alt="Photo Editing Services" loading="lazy">
         <div class="service-body">
           <div class="service-number">PHOTO SOLUTIONS · 05</div>
           <h3>Photo Editing</h3>
           <p>Professional image editing and enhancement for different uses.</p>
           <ul>
-            <li>Photo Retouching</li>
-            <li>Image Cropping</li>
-            <li>Background Editing</li>
-            <li>Image Enhancement</li>
+            <li>Photo Retouching</li><li>Image Cropping</li><li>Background Editing</li><li>Image Enhancement</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Photo Editing">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 06 GOVERNMENT SERVICES -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/06-document-design.jpg"
-        alt="Online Application and Document Assistance"
-        loading="lazy">
-
+        <img class="service-image" src="images/06-document-design.jpg" alt="Online Application and Document Assistance" loading="lazy">
         <div class="service-body">
           <div class="service-number">ONLINE APPLICATION SUPPORT · 06</div>
           <h3>Online Application & Government Services</h3>
@@ -933,155 +851,92 @@ footer{
         </div>
       </article>
 
-      <!-- 07 CV -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/07-cv-resume-design.png"
-        alt="CV and Resume Design"
-        loading="lazy">
-
+        <img class="service-image" src="images/07-cv-resume-design.png" alt="CV and Resume Design" loading="lazy">
         <div class="service-body">
           <div class="service-number">CAREER DOCUMENTS · 07</div>
           <h3>CV & Resume Design</h3>
           <p>Professional CV and resume layout for job applications.</p>
           <ul>
-            <li>CV Formatting</li>
-            <li>Resume Design</li>
-            <li>Information Organization</li>
-            <li>PDF Export</li>
+            <li>CV Formatting</li><li>Resume Design</li><li>Information Organization</li><li>PDF Export</li>
           </ul>
           <a class="service-link" href="#contact" data-service="CV & Resume Design">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 08 PDF -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/08-pdf-document-services.png"
-        alt="PDF and Document Services"
-        loading="lazy">
-
+        <img class="service-image" src="images/08-pdf-document-services.png" alt="PDF and Document Services" loading="lazy">
         <div class="service-body">
           <div class="service-number">DOCUMENT SOLUTIONS · 08</div>
           <h3>PDF & Document Services</h3>
           <p>Convert, format and organize PDF and office documents.</p>
           <ul>
-            <li>PDF Conversion</li>
-            <li>Document Formatting</li>
-            <li>Merge & Organize Files</li>
-            <li>Print-Ready Documents</li>
+            <li>PDF Conversion</li><li>Document Formatting</li><li>Merge & Organize Files</li><li>Print-Ready Documents</li>
           </ul>
           <a class="service-link" href="#contact" data-service="PDF & Document Services">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 09 POWERPOINT -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/09-powerpoint-presentation.png"
-        alt="PowerPoint Presentation Design"
-        loading="lazy">
-
+        <img class="service-image" src="images/09-powerpoint-presentation.png" alt="PowerPoint Presentation Design" loading="lazy">
         <div class="service-body">
           <div class="service-number">PRESENTATION DESIGN · 09</div>
           <h3>PowerPoint Presentation</h3>
           <p>Professional slides and presentation design for clear communication.</p>
           <ul>
-            <li>PowerPoint Slides</li>
-            <li>Presentation Layout</li>
-            <li>Charts & Visuals</li>
-            <li>Slide Formatting</li>
+            <li>PowerPoint Slides</li><li>Presentation Layout</li><li>Charts & Visuals</li><li>Slide Formatting</li>
           </ul>
           <a class="service-link" href="#contact" data-service="PowerPoint Presentation">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 10 BUSINESS DOCUMENT -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/06-document-design.png"
-        alt="Business Document Design"
-        loading="lazy">
-
+        <img class="service-image" src="images/06-document-design.png" alt="Business Document Design" loading="lazy">
         <div class="service-body">
           <div class="service-number">BUSINESS DOCUMENTS · 10</div>
           <h3>Business Document Design</h3>
           <p>Clean business letters and professional documents.</p>
           <ul>
-            <li>Business Letters</li>
-            <li>Reports & Proposals</li>
-            <li>Forms & Templates</li>
-            <li>Document Formatting</li>
+            <li>Business Letters</li><li>Reports & Proposals</li><li>Forms & Templates</li><li>Document Formatting</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Business Document Design">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 11 SOCIAL MEDIA -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/03-social-media-design.jpg"
-        alt="Social Media Design"
-        loading="lazy">
-
+        <img class="service-image" src="images/03-social-media-design.jpg" alt="Social Media Design" loading="lazy">
         <div class="service-body">
           <div class="service-number">SOCIAL MEDIA · 11</div>
           <h3>Social Media Design</h3>
           <p>Engaging social media graphics for online presence and promotion.</p>
           <ul>
-            <li>Facebook Cover & Posts</li>
-            <li>YouTube Thumbnails</li>
-            <li>Promotional Graphics</li>
-            <li>Social Media Templates</li>
+            <li>Facebook Cover & Posts</li><li>YouTube Thumbnails</li><li>Promotional Graphics</li><li>Social Media Templates</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Social Media Design">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 12 WEBSITE CONTENT -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/12-website-maintenance-support.png"
-        alt="Website Content and Page Setup"
-        loading="lazy">
-
+        <img class="service-image" src="images/12-website-maintenance-support.png" alt="Website Content and Page Setup" loading="lazy">
         <div class="service-body">
           <div class="service-number">WEBSITE CONTENT · 12</div>
           <h3>Website Content & Page Setup</h3>
           <p>Website content entry, page setup and basic content organization.</p>
           <ul>
-            <li>Page Content Setup</li>
-            <li>Text & Image Placement</li>
-            <li>Basic Page Updates</li>
-            <li>Content Formatting</li>
+            <li>Page Content Setup</li><li>Text & Image Placement</li><li>Basic Page Updates</li><li>Content Formatting</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Website Content & Page Setup">Discuss This Service →</a>
         </div>
       </article>
 
-      <!-- 13 RESEARCH -->
-
       <article class="service-card">
-        <img class="service-image"
-        src="images/13-research-information-collection.png"
-        alt="Research and Information Collection"
-        loading="lazy">
-
+        <img class="service-image" src="images/13-research-information-collection.png" alt="Research and Information Collection" loading="lazy">
         <div class="service-body">
           <div class="service-number">RESEARCH SUPPORT · 13</div>
           <h3>Research & Information Collection</h3>
           <p>Online research and organized information collection for practical needs.</p>
           <ul>
-            <li>Web Research</li>
-            <li>Information Collection</li>
-            <li>Data Organization</li>
-            <li>Reference Compilation</li>
+            <li>Web Research</li><li>Information Collection</li><li>Data Organization</li><li>Reference Compilation</li>
           </ul>
           <a class="service-link" href="#contact" data-service="Research & Information Collection">Discuss This Service →</a>
         </div>
@@ -1117,7 +972,7 @@ footer{
           <li>Standard communication</li>
           <li>Delivery time discussed</li>
         </ul>
-        <a href="#contact" class="btn">Contact for Price →</a>
+        <a href="service-packages.html" class="btn">Explore Basic Packages →</a>
       </div>
 
       <div class="package-card featured">
@@ -1130,7 +985,7 @@ footer{
           <li>Revisions as agreed</li>
           <li>Delivery time discussed</li>
         </ul>
-        <a href="#contact" class="btn">Contact for Price →</a>
+        <a href="service-packages.html" class="btn">Explore Standard Packages →</a>
       </div>
 
       <div class="package-card">
@@ -1143,10 +998,15 @@ footer{
           <li>Priority delivery if agreed</li>
           <li>Custom project scope</li>
         </ul>
-        <a href="#contact" class="btn">Contact for Price →</a>
+        <a href="service-packages.html" class="btn">Explore Premium Packages →</a>
       </div>
 
     </div>
+
+    <div class="package-details-link">
+      <a href="service-packages.html">View All 13 Services & 39 Packages →</a>
+    </div>
+
   </div>
 </section>
 
@@ -1304,15 +1164,13 @@ footer{
         <h4>Quick Links</h4>
         <a href="index.html">Home</a>
         <a href="#services">Services</a>
-        <a href="#packages">Packages</a>
+        <a href="service-packages.html">Service Packages</a>
         <a href="#contact">Contact Me</a>
       </div>
 
       <div>
         <h4>Contact</h4>
-        <a href="mailto:rifatahmedbogra@gmail.com">
-          rifatahmedbogra@gmail.com
-        </a>
+        <a href="mailto:rifatahmedbogra@gmail.com">rifatahmedbogra@gmail.com</a>
         <a href="index.html">Visit Website</a>
       </div>
 
